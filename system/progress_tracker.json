@@ -1,10 +1,10 @@
 {
   "current_subject_index": 0,
   "current_type_index": 0,
-  "current_chapter": 3,
+  "current_chapter": 4,
   "status": "in_progress",
-  "total_chapters_generated": 2,
-  "last_completed_task": "Account_Part1 | MCQ | Chapter 2",
-  "last_model_used": "gemini-3.8-flash",
-  "last_updated_utc": "2026-12-25T11:32:57.349275+00:00"
+  "total_chapters_generated": 3,
+  "last_completed_task": "Account_Part1 | MCQ | Chapter 3",
+  "last_model_used": "gemini-4-helium",
+  "last_updated_utc": "2026-12-25T13:45:32.404353+00:00"
 }
