@@ -1,0 +1,59 @@
+name: Std 11 Commerce Curriculum Auto-Generator
+
+on:
+  schedule:
+    - cron: '0 1,3,6,8,11,13,15,18,20,22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: std11-commerce-curriculum-generator
+  cancel-in-progress: false
+
+jobs:
+  generate-curriculum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Google GenAI SDK
+        run: |
+          python -m pip install --upgrade pip
+          pip install --upgrade google-genai
+
+      - name: Run Std 11 Commerce Generator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_qa.py
+
+      - name: Commit and Push Verified JS Database
+        run: |
+          git config user.name "Std11-Commerce-AI-Bot"
+          git config user.email "bot@njclasses.in"
+
+          git add Std11_Commerce/ system/progress_tracker.json
+
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No new changes to commit."
+            exit 0
+          fi
+
+          TASK_INFO=$(python -c "import json; d=json.load(open('system/progress_tracker.json', encoding='utf-8')); print(d.get('last_completed_task') or 'Curriculum update')")
+          git commit -m "Auto-update Std 11 Commerce: ${TASK_INFO}"
+
+          git pull --rebase origin "${{ github.ref_name }}" || true
+          git push origin HEAD:"${{ github.ref_name }}"
+          
