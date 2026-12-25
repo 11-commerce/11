@@ -790,19 +790,20 @@ CRITICAL REQUIREMENTS:
             f"Generate EXACTLY {target_min} Board-Level Business Letter questions (વાણિજ્યિક પત્રલેખન - 5 Marks) relevant to Chapter {chapter} ({chapter_name}).\n"
             f"{BUSINESS_LETTER_RULES}"
         )
-    elif qtype_id == "Grammar":
+        elif qtype_id == "Grammar":
         type_specific_rules = (
             f"Generate EXACTLY {target_min} Grammar (વ્યાકરણ) questions linked to Chapter {chapter} ({chapter_name}) and GSEB Std 11 syllabus.\n"
             "- Cover syllabus-aligned grammar topics (Gujarati: સંધિ, સમાસ, જોડણી, અલંકાર, છંદ, ક્રિયાવિશેષણ, કૃદંત, નિપાત, રૂઢિપ્રયોગ, કહેવત, વાક્યરૂપાંતર; English: Tenses, Active-Passive, Direct-Indirect, Functions, Transformation, Synthesis, Editing, Conjunctions, Prepositions).\n"
             "- Inside `answer`: give <b>સાચો જવાબ / Correct Answer</b> + <b>વ્યાકરણના નિયમની સ્પષ્ટ સમજૂતી (Rule Explanation)</b> + mandatory NJ Classes shortcut trick."
         )
-     elif qtype_id == "Writing":
+    elif qtype_id == "Writing":
         type_specific_rules = (
             f"Generate EXACTLY {target_min} Board-Level Writing Section (લેખન વિભાગ - 5 Marks) tasks connected to Chapter {chapter} themes and GSEB Std 11 syllabus.\n"
             "- Gujarati: નિબંધ, વિચારવિસ્તાર, અહેવાલ લેખન, અરજી/પત્ર લેખન, સંક્ષેપીકરણ.\n"
             "- English: Email Writing, Report Writing, Speech Writing, Essay Writing, Information Transfer / Application.\n"
             "- Provide complete, model full-mark responses (250-350+ words with proper format boxes/headings) inside the NJ Classes card."
         )
+
 
     domain_rules = ""
     if subj_id in ("Account_Part1", "Account_Part2"):
