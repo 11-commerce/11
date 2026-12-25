@@ -19,15 +19,14 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-          cache: 'pip'
 
       - name: Install Google GenAI SDK
         run: |
@@ -44,6 +43,7 @@ jobs:
           git config user.name "Std11-Commerce-AI-Bot"
           git config user.email "bot@njclasses.in"
 
+          mkdir -p Std11_Commerce
           git add Std11_Commerce/ system/progress_tracker.json
 
           if [ -z "$(git status --porcelain)" ]; then
