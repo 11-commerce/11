@@ -1,10 +1,10 @@
 {
   "current_subject_index": 0,
   "current_type_index": 1,
-  "current_chapter": 9,
+  "current_chapter": 10,
   "status": "in_progress",
-  "total_chapters_generated": 19,
-  "last_completed_task": "Account_Part1 | Jodaka | Chapter 8",
+  "total_chapters_generated": 20,
+  "last_completed_task": "Account_Part1 | Jodaka | Chapter 9",
   "last_model_used": "gemini-4-hydrogen",
-  "last_updated_utc": "2026-12-27T06:34:42.898450+00:00"
+  "last_updated_utc": "2026-12-27T08:39:04.327111+00:00"
 }
