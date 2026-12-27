@@ -155,5 +155,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉપાર્જન (Accrual)<br><b>સમજૂતી:</b> વેપારી ધોરણે એટલે કે <b>ઉપાર્જન આધારિત (Accrual Basis)</b> હિસાબી પદ્ધતિમાં, વ્યવહારની આવક-ખર્ચની નોંધણી રોકડ વ્યવહાર થાય ત્યારે નહીં, પરંતુ જે સમયગાળાનો તે ખર્ચ કે આવક હોય ત્યારે જ કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ આધાર = માત્ર રોકડ નોંધાય | ઉપાર્જન આધાર = રોકડ + ઉધાર (ચાલુ વર્ષના બધા જ વ્યવહારો નોંધાય)!</p></div>"
       }
     ]
+  },
+  "2": {
+    "chapter": 2,
+    "chapter_name": "વ્યવહારોની દ્વિ-અસર અને ખાતાના પ્રકાર",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "ધંધાકીય વ્યવહાર એટલે બે કે વધુ વ્યક્તિઓ વચ્ચે ________ અથવા સેવાની રોકડમાં કે ઉધારમાં થતી ફેરબદલી. (વસ્તુ, મૂડી, નફા)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વસ્તુ<br><b>સમજૂતી:</b> ધંધાકીય વ્યવહારમાં હંમેશા બે કે તેથી વધુ પક્ષકારો વચ્ચે વસ્તુ (માલ કે મિલકત) અથવા સેવાની આપ-લે રોકડમાં કે ઉધારમાં (શાખ પર) થતી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધંધો હંમેશા 'વસ્તુ કે સેવા'નો જ વેપાર કરે છે, તેથી વ્યવહારમાં ફેરબદલી પણ વસ્તુ કે સેવાની જ થાય!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "જે વ્યવહારનું નાણામાં મૂલ્ય આંકી શકાતું નથી તેને ________ વ્યવહાર કહે છે. (આર્થિક, બિન-આર્થિક, ઉધાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બિન-આર્થિક<br><b>સમજૂતી:</b> બિન-આર્થિક વ્યવહારો (Non-economic Transactions) નું નાણાકીય મૂલ્ય માપી શકાતું ન હોવાથી તેની હિસાબી ચોપડે કોઈ નોંધ કરવામાં આવતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં 'નાણું કે રૂપિયા' નું મૂલ્ય ન હોય ત્યાં 'બિન-આર્થિક' ટીક કરવું અને ચોપડે નોંધ ન કરવી.</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "માલ કે મિલકતની ખરીદી કે વેચાણનો ઓર્ડર આપવો કે મળવો એ ________ વ્યવહાર ગણાય છે. (રોકડ, ઉધાર, બિન-આર્થિક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બિન-આર્થિક<br><b>સમજૂતી:</b> માત્ર ઓર્ડર આપવાથી કે મળવાથી માલ કે નાણાંની કોઈ વાસ્તવિક ફેરબદલી થતી નથી, તેથી તે બિન-આર્થિક વ્યવહાર ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઓર્ડર આપ્યો', 'ઓર્ડર મળ્યો', 'મીટિંગ ગોઠવી' કે 'આયોજન કર્યું' આવે એટલે આંખ બંધ કરીને બિન-આર્થિક લખી દેવું!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "જો વ્યવહારમાં વ્યક્તિના નામનો ઉલ્લેખ હોય પરંતુ 'રોકડ' કે 'ચેક' શબ્દનો ઉલ્લેખ ન હોય, તો તે ________ વ્યવહાર ગણાય છે. (રોકડ, ઉધાર, બિન-આર્થિક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br><b>સમજૂતી:</b> વ્યવહારમાં વ્યક્તિનું નામ આપેલું હોય અને નાણાંની ચૂકવણી કે વસૂલાત રોકડ કે ચેકથી થઈ હોવાનો ઉલ્લેખ ન હોય, તો તે શાખ પરનો એટલે કે ઉધાર વ્યવહાર (Credit Transaction) ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માત્ર 'વ્યક્તિનું નામ' હાજર અને 'રોકડ/ચેક' ગાયબ = 100% ઉધાર વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "મહેશને ₹ 10,000 નો માલ રોકડેથી વેચ્યો – આ ________ વ્યવહાર છે. (રોકડ, ઉધાર, બિન-આર્થિક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રોકડ<br><b>સમજૂતી:</b> આ વ્યવહારમાં વ્યક્તિના નામ (મહેશ) ની સાથે 'રોકડેથી' શબ્દનો સ્પષ્ટ ઉલ્લેખ હોવાથી નાણાં તરત જ મળી જાય છે, તેથી તે રોકડ વ્યવહાર (Cash Transaction) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામની સાથે 'રોકડ/રોકડેથી' કે 'ચેક' શબ્દ આવે એટલે વ્યક્તિનું નામ ભૂલી જવું અને રોકડ વ્યવહાર જ ગણવો.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "ધંધામાં હિસાબો લખવાની દ્વિ-નોંધી (Double Entry) પદ્ધતિ મુજબ દરેક આર્થિક વ્યવહારની ઓછામાં ઓછી ________ અસર થાય છે. (એક, બે, ત્રણ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બે<br><b>સમજૂતી:</b> દ્વિ-નોંધી નામા પદ્ધતિના સિદ્ધાંત મુજબ દરેક આર્થિક વ્યવહારની બે ખાતા પર અસર થાય છે: એક ખાતે ઉધાર (Debit) અને બીજા ખાતે જમા (Credit).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'દ્વિ-અસર' અને 'દ્વિ-નોંધી' માં 'દ્વિ' નો અર્થ જ 'બે' થાય છે — એક ઉધાર અને એક જમા!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "ધંધાકીય વ્યવહારની પ્રથમ અસર એટલે ઉધાર અને બીજી અસર એટલે ________. (જમા, બાકી, સરવાળો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br><b>સમજૂતી:</b> હિસાબી પદ્ધતિમાં કોઈ પણ વ્યવહારમાં એક ખાતાને ઉધાર (Debit) અસર આપવામાં આવે છે, તો તેની સામે બીજા ખાતાને સમાન રકમથી જમા (Credit) અસર આપવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામાના બે પાયાના સ્તંભ યાદ રાખો — 'ઉધાર (Debit)' અને 'જમા (Credit)'.</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "નામાની પરંપરાગત પદ્ધતિ મુજબ ખાતાના મુખ્ય ________ પ્રકાર પાડવામાં આવે છે. (બે, ત્રણ, ચાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ત્રણ<br><b>સમજૂતી:</b> ખાતાના મુખ્ય ત્રણ પ્રકાર પાડવામાં આવે છે: (1) વ્યક્તિ ખાતાં (Personal Accounts), (2) માલ-મિલકત ખાતાં (Real Accounts) અને (3) ઊપજ-ખર્ચ ખાતાં (Nominal Accounts).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વ્ય-મા-ઊ' સૂત્ર યાદ રાખો — વ્યક્તિ, માલ-મિલકત અને ઊપજ-ખર્ચ એમ કુલ 3 પ્રકાર!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "'બેંક ઓફ બરોડાનું ખાતું' એ ________ પ્રકારનું ખાતું છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વ્યક્તિ<br><b>સમજૂતી:</b> બેંક એ કાયદા દ્વારા અસ્તિત્વમાં આવેલી કૃત્રિમ વ્યક્તિ (Artificial Legal Person) છે, તેથી બેંક ઓફ બરોડાનું ખાતું 'વ્યક્તિ ખાતું' ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક, કંપની, શાળા, મંડળ કે દુકાન — આ બધી કૃત્રિમ વ્યક્તિઓ છે, તેથી હંમેશા 'વ્યક્તિ ખાતું' આવે (માલ-મિલકત નહીં)!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "ધંધાના માલિકનું 'મૂડી ખાતું' (Capital Account) અને 'ઉપાડ ખાતું' (Drawings Account) એ ________ ખાતાનો પ્રકાર છે. (માલ-મિલકત, ઊપજ-ખર્ચ, વ્યક્તિ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વ્યક્તિ<br><b>સમજૂતી:</b> મૂડી ખાતું અને ઉપાડ ખાતું ધંધાના માલિકનું પ્રતિનિધિત્વ કરે છે અને માલિક જીવંત વ્યક્તિ હોવાથી તે બંને વ્યક્તિ ખાતાં (Personal Accounts) ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મૂડી' અને 'ઉપાડ' સીધા માલિક સાથે જોડાયેલા છે અને માલિક એક વ્યક્તિ છે, એટલે ખાતું પણ વ્યક્તિ ખાતું!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ચૂકવવાનો બાકી પગાર (Outstanding Salary) એ ________ ખાતું ગણાય છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વ્યક્તિ<br><b>સમજૂતી:</b> માત્ર 'પગાર' એ ઊપજ-ખર્ચ ખાતું છે, પરંતુ 'ચૂકવવાનો બાકી પગાર' એ કર્મચારી (વ્યક્તિ) ને ચૂકવવાનું બાકી દેવું દર્શાવતું પ્રતિનિધિત્વ વ્યક્તિ ખાતું (Representative Personal Account) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈ પણ ખર્ચ કે આવકની આગળ 'ચૂકવવાનું બાકી' કે 'અગાઉથી' શબ્દ લાગે એટલે તે ઊપજ-ખર્ચ મટીને સીધું 'વ્યક્તિ ખાતું' બની જાય છે!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "અગાઉથી ચૂકવેલ ભાડું (Prepaid Rent) એ ________ ખાતાના પ્રકારમાં આવે છે. (માલ-મિલકત, વ્યક્તિ, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વ્યક્તિ<br><b>સમજૂતી:</b> અગાઉથી ચૂકવેલ ભાડું એ મકાનમાલિક (વ્યક્તિ) પાસેથી લેણું દર્શાવતું પ્રતિનિધિત્વ વ્યક્તિ ખાતું છે, તેથી તે વ્યક્તિ ખાતાના પ્રકારમાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અગાઉથી ચૂકવેલ' કે 'મળવાનું બાકી' = લેણું, અને લેણાં-દેવાંનાં તમામ ખાતાં હંમેશા 'વ્યક્તિ ખાતાં' હોય છે.</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "'પાઘડી ખાતું' (Goodwill Account) એ ________ ખાતાનો પ્રકાર છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> માલ-મિલકત<br><b>સમજૂતી:</b> પાઘડી એ ધંધાની અદૃશ્ય મિલકત (Intangible Asset) છે અને તમામ દૃશ્ય કે અદૃશ્ય મિલકતોનાં ખાતાં માલ-મિલકત ખાતામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત દેખાય (જમીન, મકાન) કે ન દેખાય (પાઘડી, પેટન્ટ) — બધી જ મિલકતો એટલે 'માલ-મિલકત ખાતું'!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "'રોકડ ખાતું' (Cash Account) એ ________ ખાતામાં સમાવિષ્ટ થાય છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> માલ-મિલકત<br><b>સમજૂતી:</b> રોકડ એ ધંધાની ચાલુ દૃશ્ય મિલકત (Current Tangible Asset) હોવાથી રોકડ ખાતાનો સમાવેશ માલ-મિલકત ખાતામાં થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાસ યાદ રાખજો — 'રોકડ ખાતું' એ માલ-મિલકત ખાતું છે, જ્યારે 'બેંક ખાતું' એ વ્યક્તિ ખાતું છે!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "માલનું ખરીદ ખાતું અને વેચાણ ખાતું એ ________ પ્રકારના ખાતાં છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> માલ-મિલકત<br><b>સમજૂતી:</b> ખરીદ, વેચાણ, ખરીદ પરત અને વેચાણ પરત એ બધા ધંધાના માલની આવક-જાવક દર્શાવતા ખાતાં હોવાથી તે માલ-મિલકત ખાતાના પ્રકારમાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં માલ આવે કે જાય (ખરીદી, વેચાણ, પરત, આગથી બળેલ માલ) — તે બધા જ 'માલ-મિલકત ખાતાં' ગણાય!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "વ્યક્તિ ખાતાનો ઉધાર-જમાનો નિયમ: ________ ખાતે ઉધાર, આપનાર ખાતે જમા. (લેનાર, ખર્ચ, આવનાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> લેનાર<br><b>સમજૂતી:</b> વ્યક્તિ ખાતાના નિયમ મુજબ જે વ્યક્તિ ધંધા પાસેથી લાભ લેનાર (Receiver) હોય તેના ખાતે ઉધાર અને જે વ્યક્તિ ધંધાને લાભ આપનાર (Giver) હોય તેના ખાતે જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન નિયમ-1: 'લેનાર ઉધાર, આપનાર જમા' (Debit the Receiver, Credit the Giver).</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "માલ-મિલકત ખાતાનો નિયમ: આવે તો ઉધાર, ________ તો જમા. (જાય, ઘટે, લાભ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જાય<br><b>સમજૂતી:</b> માલ-મિલકત ખાતાના નિયમ મુજબ ધંધામાં માલ, રોકડ કે મિલકત આવે (Comes in) તો ઉધાર અને ધંધામાંથી બહાર જાય (Goes out) તો જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન નિયમ-2: 'આવે તે ઉધાર, જાય તે જમા' — માત્ર માલ, રોકડ અને મિલકત માટે જ!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "ઊપજ-ખર્ચ ખાતાનો નિયમ: ખર્ચ કે નુકસાન ઉધાર અને ________ જમા. (આપનાર, ઊપજ કે લાભ, જાય તે)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઊપજ કે લાભ<br><b>સમજૂતી:</b> ઊપજ-ખર્ચ ખાતાના નિયમ મુજબ ધંધાના તમામ ખર્ચાઓ કે નુકસાન ઉધાર થાય છે અને તમામ ઊપજ (આવક) કે લાભ જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન નિયમ-3: 'ખર્ચ-નુકસાન ઉધાર, ઊપજ-લાભ જમા' (Debit all Expenses/Losses, Credit all Incomes/Gains).</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "'મળેલ વટાવ ખાતું' (Discount Received Account) એ ________ ખાતાનો પ્રકાર છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઊપજ-ખર્ચ<br><b>સમજૂતી:</b> મળેલ વટાવ એ ધંધા માટે એક પ્રકારનો લાભ કે ઊપજ હોવાથી તેનો સમાવેશ ઊપજ-ખર્ચ ખાતામાં થાય છે અને તે જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વટાવ 'આપેલો' હોય તો ખર્ચ અને 'મળેલો' હોય તો લાભ — પણ બંનેના પ્રકાર તો 'ઊપજ-ખર્ચ' જ!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "'ઘાલખાધ ખાતું' (Bad Debts Account) એ ધંધા માટે નુકસાન હોવાથી તે ________ ખાતું છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઊપજ-ખર્ચ<br><b>સમજૂતી:</b> દેવાદાર પાસેથી લેવાની થતી રકમ ડૂબી જાય ત્યારે તેને ઘાલખાધ કહે છે; તે ધંધાનું નુકસાન હોવાથી ઊપજ-ખર્ચ ખાતું ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઘાલખાધ' એટલે નુકસાન = ઊપજ-ખર્ચ ખાતે ઉધાર; અને 'ઘાલખાધ પરત' એટલે લાભ = ઊપજ-ખર્ચ ખાતે જમા!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "મિલકત પરનો 'ઘસારો' (Depreciation) એ ________ પ્રકારનું ખાતું ગણાય છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઊપજ-ખર્ચ<br><b>સમજૂતી:</b> ઘસારો એ મિલકતના ઉપયોગને કારણે તેના મૂલ્યમાં થતો ઘટાડો છે, જે ધંધા માટે બિન-રોકડ ખર્ચ હોવાથી ઊપજ-ખર્ચ ખાતું ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત એ 'માલ-મિલકત ખાતું' છે, પણ મિલકત પર ગણાતો 'ઘસારો' એ ધંધાનો ખર્ચ હોવાથી 'ઊપજ-ખર્ચ ખાતું' છે!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "ધંધામાં ₹ 50,000 રોકડા લાવી ધંધો શરૂ કર્યો, આ વ્યવહારમાં ________ ખાતું ઉધાર થશે. (મૂડી, રોકડ, ધંધાના માલિકનું)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રોકડ<br><b>સમજૂતી:</b> ધંધામાં રોકડ આવે છે (માલ-મિલકત ખાતાના નિયમ મુજબ આવે તે ઉધાર), તેથી રોકડ ખાતું ઉધાર થશે અને માલિક આપનાર હોવાથી મૂડી ખાતું જમા થશે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધંધામાં જે રોકડ કે મિલકત આવે તે હંમેશા 'ઉધાર' અને માલિકનું 'મૂડી ખાતું' હંમેશા જમા!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "રમેશ પાસેથી ₹ 8,000 નો માલ ઉધાર ખરીદ્યો, આ વ્યવહારમાં ________ ખાતું જમા થશે. (ખરીદ, રોકડ, રમેશ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રમેશ<br><b>સમજૂતી:</b> માલ ધંધામાં આવે છે તેથી ખરીદ ખાતે ઉધાર થશે, અને ઉધાર વ્યવહારમાં રમેશ માલ આપનાર (વ્યક્તિ) હોવાથી રમેશ ખાતે જમા થશે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર ખરીદીમાં 'ખરીદ ખાતું' હંમેશા ઉધાર થાય અને માલ આપનાર વેપારીનું ખાતું જમા થાય!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "દુકાન ભાડાના ₹ 3,000 રોકડા ચૂકવ્યા, આ વ્યવહારમાં ________ ખાતું ઉધાર થશે. (દુકાન ભાડા, રોકડ, માલ-મિલકત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દુકાન ભાડા<br><b>સમજૂતી:</b> દુકાન ભાડું એ ધંધાનો ખર્ચ હોવાથી ઊપજ-ખર્ચ ખાતાના નિયમ મુજબ દુકાન ભાડા ખાતે ઉધાર અને રોકડ જાય છે તેથી રોકડ ખાતે જમા થશે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈ પણ ખર્ચ રોકડમાં ચૂકવો ત્યારે ખર્ચનું નામ ઉધાર અને રોકડ ખાતું જમા!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "₹ 15,000 બેંકમાં ભર્યા, આ વ્યવહારમાં ________ ખાતું ઉધાર થશે. (રોકડ, બેંક, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બેંક<br><b>સમજૂતી:</b> બેંકમાં રોકડ ભરવાથી બેંક (કૃત્રિમ વ્યક્તિ) લાભ લેનાર બને છે તેથી બેંક ખાતે ઉધાર થાય છે અને ધંધામાંથી રોકડ જાય છે તેથી રોકડ ખાતે જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકમાં પૈસા ભરીએ તો 'બેંક લેનાર = ઉધાર', અને બેંકમાંથી ઉપાડીએ તો 'બેંક આપનાર = જમા'!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ધંધાનો માલિક પોતાના અંગત વપરાશ માટે ₹ 2,000 નો માલ લઈ જાય, તો ________ ખાતું જમા થશે. (ઉપાડ, ખરીદ, વેચાણ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદ<br><b>સમજૂતી:</b> માલિક લેનાર હોવાથી 'ઉપાડ ખાતે ઉધાર' થશે, પરંતુ ધંધામાંથી માલ વેચાણ સિવાય અન્ય રીતે જતો હોવાથી 'ખરીદ ખાતું' જમા થાય છે (વેચાણ ખાતું નહીં).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ સિવાય બીજી કોઈ પણ રીતે માલ જાય (ઉપાડ, ધર્માદો, જાહેરાત, આગ, ચોરી) ત્યારે હંમેશા 'ખરીદ ખાતે જમા' કરવું!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "ધંધામાં ₹ 20,000 નું ફર્નિચર ખરીદ્યું, અહીં ફર્નિચર એ ________ પ્રકારનું ખાતું છે. (માલ-મિલકત, ઊપજ-ખર્ચ, વ્યક્તિ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> માલ-મિલકત<br><b>સમજૂતી:</b> ફર્નિચર એ ધંધાની સ્થિર દૃશ્ય મિલકત (Fixed Tangible Asset) છે, તેથી ફર્નિચર ખાતું માલ-મિલકત ખાતાના પ્રકારમાં આવે છે (નોંધ: અહીં ખરીદ ખાતે નહીં પણ ફર્નિચર ખાતે ઉધાર થશે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'માલ' ખરીદીએ તો ખરીદ ખાતું, પણ 'મિલકત' (ફર્નિચર, યંત્ર, મકાન) ખરીદીએ તો તે મિલકતનું જ ખાતું આવે અને તે 'માલ-મિલકત' પ્રકારનું હોય!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "કોઈ પણ ધંધાકીય વ્યવહારમાં ઉધાર અને જમા રકમનો સરવાળો હંમેશા ________ હોય છે. (અલગ, સરખો, બમણો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સરખો<br><b>સમજૂતી:</b> દ્વિ-નોંધી પદ્ધતિના નિયમ મુજબ દરેક વ્યવહારમાં જેટલી રકમથી ઉધાર અસર આપવામાં આવે છે, તેટલી જ રકમથી જમા અસર આપવામાં આવે છે; તેથી બંનેનો સરવાળો હંમેશા સરખો રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામાનો સનાતન સિદ્ધાંત — 'ઉધાર (Debit) = જમા (Credit)' હંમેશા 100% સરખા જ હોય!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "બેંકમાંથી રૂપિયા ઉપાડ્યા હોય ત્યારે ધંધામાં રોકડ આવે છે અને બેંક ________ બને છે. (લેનાર, આપનાર, ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આપનાર<br><b>સમજૂતી:</b> જ્યારે બેંકમાંથી રોકડ ઉપાડવામાં આવે છે ત્યારે ધંધામાં રોકડ આવે છે (રોકડ ખાતે ઉધાર) અને બેંક નાણાં આપનાર (વ્યક્તિ) બને છે (બેંક ખાતે જમા).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકમાંથી પૈસા કાઢીએ એટલે આપણને પૈસા 'બેંક આપે છે', તેથી બેંક = આપનાર (જમા)!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "પેટન્ટ (Patent), ટ્રેડમાર્ક અને કોપીરાઈટ જેવી અદૃશ્ય મિલકતોનાં ખાતાં ________ ખાતાના પ્રકારમાં આવે છે. (વ્યક્તિ, માલ-મિલકત, ઊપજ-ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> માલ-મિલકત<br><b>સમજૂતી:</b> પાઘડી, પેટન્ટ, ટ્રેડમાર્ક અને કોપીરાઈટ એ ધંધાની અદૃશ્ય મિલકતો (Intangible Assets) છે અને તમામ મિલકતો માલ-મિલકત ખાતાના પ્રકારમાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પા-પે-ટ્રે-કો' (પાઘડી, પેટન્ટ, ટ્રેડમાર્ક, કોપીરાઈટ) = ચારેય અદૃશ્ય મિલકતો = માલ-મિલકત ખાતું!</p></div>"
+      }
+    ]
   }
 };
