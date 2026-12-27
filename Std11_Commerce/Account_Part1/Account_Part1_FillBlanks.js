@@ -312,5 +312,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> માલ-મિલકત<br><b>સમજૂતી:</b> પાઘડી, પેટન્ટ, ટ્રેડમાર્ક અને કોપીરાઈટ એ ધંધાની અદૃશ્ય મિલકતો (Intangible Assets) છે અને તમામ મિલકતો માલ-મિલકત ખાતાના પ્રકારમાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પા-પે-ટ્રે-કો' (પાઘડી, પેટન્ટ, ટ્રેડમાર્ક, કોપીરાઈટ) = ચારેય અદૃશ્ય મિલકતો = માલ-મિલકત ખાતું!</p></div>"
       }
     ]
+  },
+  "3": {
+    "chapter": 3,
+    "chapter_name": "વસ્તુઓ અને સેવાઓ કર (GST) : પરિચય",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "ભારતમાં વસ્તુઓ અને સેવાઓ કર (GST) નો અમલ ________ ના રોજથી કરવામાં આવ્યો છે. (1 એપ્રિલ 2017, 1 જુલાઈ 2017, 1 જાન્યુઆરી 2018)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> 1 જુલાઈ 2017<br>ભારત સરકાર દ્વારા 'એક રાષ્ટ્ર, એક કર' ના સિદ્ધાંત હેઠળ 1 જુલાઈ, 2017 ની મધ્યરાત્રિથી દેશભરમાં વસેક (GST) નો અમલ શરૂ કરવામાં આવ્યો હતો.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જુલાઈ-17' યાદ રાખો — C.A. દિવસ (1 જુલાઈ) ના રોજ જ GST દિવસ ઉજવાય છે!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "GST નું પૂરું નામ ________ (Goods and Services Tax) છે. (વસ્તુઓ અને સેવાઓ કર, સામાન્ય વેચાણ કર, રાજ્ય વેચાણ કર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વસ્તુઓ અને સેવાઓ કર<br>GST એટલે Goods and Services Tax, જેને ગુજરાતીમાં 'વસ્તુઓ અને સેવાઓ કર' અથવા ટૂંકમાં 'વસેક' કહેવામાં આવે છે, કારણ કે તે વસ્તુઓ અને સેવાઓ બંનેના પૂરવઠા પર લાગુ પડે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): G = વસ્તુ (Goods), S = સેવા (Services), T = કર (Tax) — આ ત્રણ શબ્દોથી 'વસેક' બને છે.</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "વસ્તુઓ અને સેવાઓ કર (GST) એ ________ સૂત્ર પર આધારિત કર પ્રણાલી છે. (એક રાજ્ય-એક કર, એક રાષ્ટ્ર-એક કર, બે રાષ્ટ્ર-એક કર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> એક રાષ્ટ્ર-એક કર<br>અગાઉના અનેક વિવિધ પરોક્ષ વેરાઓને દૂર કરીને સમગ્ર દેશમાં એકસમાન કર વ્યવસ્થા લાવવા માટે 'એક રાષ્ટ્ર, એક કર' (One Nation, One Tax) ના સૂત્ર સાથે GST લાગુ કરાયો છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આખો દેશ એક અને કર પણ એક — એટલે 'એક રાષ્ટ્ર, એક કર'.</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "વસેક (GST) એ સરકાર દ્વારા વસૂલવામાં આવતો ________ કર (Indirect Tax) છે. (પ્રત્યક્ષ, પરોક્ષ, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પરોક્ષ<br>જે કરનો બોજ અન્ય વ્યક્તિ (ગ્રાહક) પર તબદીલ કરી શકાય તેને પરોક્ષ કર કહેવાય છે. GST વેપારી પાસેથી ગ્રાહક દ્વારા ચૂકવાય છે, તેથી તે પરોક્ષ કર છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે કર બિલમાં ઉમેરીને ગ્રાહક પાસેથી લેવાય તે હંમેશા 'પરોક્ષ કર' હોય છે.</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "એક જ રાજ્ય કે કેન્દ્રશાસિત પ્રદેશની અંદર થતા વસ્તુઓ કે સેવાઓના પૂરવઠાને ________ પૂરવઠો કહેવાય છે. (આંતરરાજ્ય, રાજ્ય અંદરનો (Intra-state), આંતરરાષ્ટ્રીય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રાજ્ય અંદરનો (Intra-state)<br>જ્યારે ખરીદનાર અને વેચનાર બંને એક જ રાજ્યની સરહદની અંદર હોય (જેમ કે અમદાવાદથી સુરત), ત્યારે તે વ્યવહારને રાજ્ય અંદરનો પૂરવઠો કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Intra એટલે 'અંદર' (એક જ રાજ્યમાં) અને Inter એટલે 'બહાર' (બીજા રાજ્યમાં).</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "રાજ્યની અંદરના પૂરવઠા (Intra-state Supply) પર ________ વસૂલવામાં આવે છે. (માત્ર IGST, CGST અને SGST, UTGST અને IGST)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> CGST અને SGST<br>એક જ રાજ્યમાં થતા વ્યવહાર પર કુલ GST ના અડધા-અડધા ભાગ પ્રમાણે કેન્દ્રીય વસેક (CGST) અને રાજ્ય વસેક (SGST) એમ બંને કર લાગે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્યની અંદર = બે ભાઈઓ સરખો ભાગ પાડે (CGST 50% + SGST 50%).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "બે અલગ-અલગ રાજ્યો વચ્ચે થતા પૂરવઠા (Inter-state Supply) પર ________ વસૂલવામાં આવે છે. (CGST, SGST, IGST)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> IGST<br>જ્યારે વસ્તુ કે સેવાનો પૂરવઠો એક રાજ્યમાંથી બીજા રાજ્યમાં (જેમ કે ગુજરાતથી મહારાષ્ટ્ર) થાય, ત્યારે સંકલિત વસેક એટલે કે IGST (Integrated GST) વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Inter-state માં 'I' આવે છે, તેથી કર પણ 'I' એટલે કે IGST જ લાગે!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "કેન્દ્રશાસિત પ્રદેશની અંદરના પૂરવઠા પર CGST ઉપરાંત ________ વસૂલવામાં આવે છે. (SGST, UTGST, IGST)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> UTGST<br>જે કેન્દ્રશાસિત પ્રદેશમાં પોતાની વિધાનસભા ન હોય ત્યાં રાજ્ય વસેક (SGST) ને બદલે કેન્દ્રશાસિત પ્રદેશ વસેક (UTGST - Union Territory GST) વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્યમાં SGST અને કેન્દ્રશાસિત પ્રદેશ (Union Territory) માં UTGST!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "સંકલિત વસેક (IGST) ની રકમ ________ દ્વારા વસૂલ કરવામાં આવે છે. (રાજ્ય સરકાર, કેન્દ્ર સરકાર, સ્થાનિક સ્વરાજ્યની સંસ્થા)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કેન્દ્ર સરકાર<br>આંતરરાજ્ય વ્યવહારો અને આયાત પર લાગતો IGST કેન્દ્ર સરકાર દ્વારા એકત્રિત કરવામાં આવે છે અને ત્યારબાદ નિયમાનુસાર વપરાશ કરનાર રાજ્યને તેનો હિસ્સો ફાળવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): CGST અને IGST બંને કેન્દ્ર સરકારના ખિસ્સામાં જાય છે!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "રાજ્ય વસેક (SGST) નો હિસ્સો ________ ને પ્રાપ્ત થાય છે. (કેન્દ્ર સરકાર, રાજ્ય સરકાર, વિદેશ મંત્રાલય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રાજ્ય સરકાર<br>SGST એટલે State Goods and Services Tax, જે રાજ્યની અંદરના વ્યવહારો પર વસૂલવામાં આવે છે અને તે સીધો જે-તે રાજ્ય સરકારને મળે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): S એટલે State (રાજ્ય) — એટલે SGST રાજ્ય સરકારને જ મળે.</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ભારતમાં વસ્તુઓ અને સેવાઓ કર (GST) ના દરનો મહત્તમ સ્લેબ ________ % છે. (18, 28, 35)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> 28<br>ભારતમાં GST ના મુખ્ય પાંચ દર (સ્લેબ) નિર્ધારિત કરવામાં આવ્યા છે: 0%, 5%, 12%, 18% અને 28%. જેમાં 28% એ મહત્તમ દર છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 0, 5, 12, 18, 28 — મોજશોખ અને લક્ઝરી વસ્તુઓ પર સૌથી વધુ 28% GST લાગે.</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "જો કોઈ વસ્તુ પર કુલ GST નો દર 18% હોય, તો રાજ્ય અંદરના વ્યવહારમાં CGST નો દર ________ % ગણાશે. (18, 9, 6)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> 9<br>રાજ્ય અંદરના પૂરવઠામાં કુલ GST (18%) ના બે સરખા ભાગ પડે છે: 9% CGST અને 9% SGST (9% + 9% = 18%).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્યની અંદરનો વ્યવહાર એટલે કુલ GST ÷ 2 (18 ÷ 2 = 9%).</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "માલ કે સેવાની ખરીદી વખતે વેપારી દ્વારા ચૂકવવામાં આવતા GST ને ________ કહેવાય છે. (જાવક પૂરતી વસેક, આવક પૂરતી વસેક, વધારાનો વસેક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આવક પૂરતી વસેક<br>ખરીદી કરતી વખતે ધંધામાં માલ કે સેવાની 'આવક' (Inward) થતી હોવાથી તેના પર ચૂકવેલ વસેકને આવક પૂરતી વસેક (Input GST) કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદીમાં માલ 'આવે' (In) એટલે Input (આવક પૂરતી) વસેક!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "માલ કે સેવાના વેચાણ વખતે વેપારી દ્વારા ગ્રાહક પાસેથી વસૂલ કરવામાં આવતા GST ને ________ કહેવાય છે. (આવક પૂરતી વસેક, જાવક પૂરતી વસેક, કેન્દ્રીય વસેક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જાવક પૂરતી વસેક<br>વેચાણ કરતી વખતે ધંધામાંથી માલ કે સેવાની 'જાવક' (Outward) થતી હોવાથી ગ્રાહક પાસેથી ઉઘરાવેલ વસેકને જાવક પૂરતી વસેક (Output GST) કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણમાં માલ 'જાય' (Out) એટલે Output (જાવક પૂરતી) વસેક!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "માલની ખરીદી કે ખર્ચની ચૂકવણી વખતે આવક પૂરતી વસેક (Input GST) ખાતું ________ કરવામાં આવે છે. (ઉધાર, જમા, બંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>ખરીદી વખતે ચૂકવેલ Input GST ની રકમ વેપારીને જાવક પૂરતી વસેક સામે મજરે (Credit) મળવાની હોવાથી તે ધંધાની મિલકત/લેણું ગણાય છે, તેથી તેનું ખાતું ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી ખાતું ઉધાર થાય, તો તેની સાથેનો Input GST પણ હંમેશા ઉધાર (મિત્ર) જ થાય!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "માલના વેચાણ કે આવકની પ્રાપ્તિ વખતે જાવક પૂરતી વસેક (Output GST) ખાતું ________ કરવામાં આવે છે. (ઉધાર, જમા, રદ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>વેચાણ વખતે ગ્રાહક પાસેથી વસૂલેલ Output GST સરકારને ચૂકવવાનો હોવાથી તે ધંધાનું દેવું (જવાબદારી) છે, તેથી Output GST ખાતું જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ ખાતું જમા થાય, તો તેની સાથેનો Output GST પણ હંમેશા જમા (મિત્ર) જ થાય!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "ખરીદેલ માલ પરત (ખરીદ પરત) કરવામાં આવે ત્યારે આવક પૂરતી વસેક (Input GST) ખાતું ________ કરવામાં આવે છે. (ઉધાર, જમા, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ખરીદી વખતે Input GST ઉધાર થયો હોય છે; જ્યારે તે માલ પરત થાય ત્યારે તેટલા પ્રમાણમાં વસેકની અસર રદ કરવા માટે Input GST ખાતું જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદ પરત ખાતું જમા થાય, એટલે Input GST પણ જમા!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "વેચેલ માલ ગ્રાહક તરફથી પરત (વેચાણ પરત) આવે ત્યારે જાવક પૂરતી વસેક (Output GST) ખાતું ________ કરવામાં આવે છે. (ઉધાર, જમા, સ્થગિત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>વેચાણ વખતે Output GST જમા થયો હોય છે; વેચાણ પરત વખતે સરકારને ચૂકવવાની જવાબદારી ઘટતી હોવાથી Output GST ખાતું ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ પરત ખાતું ઉધાર થાય, એટલે Output GST પણ ઉધાર!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ધંધામાંથી માલિક દ્વારા અંગત વપરાશ માટે માલ ઉપાડવામાં આવે ત્યારે આવક પૂરતી વસેક (Input GST) ખાતું ________ થાય છે. (ઉધાર, જમા, બમણું)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>વેચાણ સિવાય અન્ય કોઈ રીતે (ઉપાડ, જાહેરાત, ધર્માદા કે આગથી નુકસાન) માલ જાય ત્યારે ખરીદી પર મેળવેલ Input Tax Credit રદ થાય છે, તેથી Input GST જમા કરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપાડ/ધર્માદા/આગથી માલ જાય એટલે ખરીદ ખાતું જમા થાય અને તેની સાથે Input GST પણ જમા થાય!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "IGST નું પૂરું નામ ________ વસ્તુઓ અને સેવાઓ કર (Integrated Goods and Services Tax) છે. (આંતરરાષ્ટ્રીય, સંકલિત, વ્યક્તિગત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સંકલિત<br>IGST એટલે Integrated Goods and Services Tax, જેને ગુજરાતીમાં 'સંકલિત વસ્તુઓ અને સેવાઓ કર' કહે છે, જેમાં CGST અને SGST બંનેનો સંયુક્ત સમાવેશ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Integrated = એકત્રિત/સંકલિત (CGST + SGST નો સરવાળો એટલે સંકલિત વસેક).</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "વસેક (GST) હેઠળ નોંધાયેલા વેપારીને આપવામાં આવતો GSTIN નંબર ________ અંકો/અક્ષરોનો હોય છે. (10, 12, 15)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> 15<br>GSTIN (Goods and Services Tax Identification Number) એ PAN પર આધારિત 15 અક્ષરો/અંકોનો યુનિક ઓળખ નંબર છે, જેના પ્રથમ 2 અંકો રાજ્યનો કોડ દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): PAN માં 10 અક્ષરો + 5 વધારાના અંકો/અક્ષરો = કુલ 15 અંકનો GSTIN!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "વસેક (GST) એ ________ આધારિત (Destination-based) કર પ્રણાલી છે. (ઉત્પાદન, વપરાશ, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વપરાશ<br>GST વપરાશ આધારિત કર હોવાથી જે રાજ્યમાં વસ્તુ કે સેવાનો અંતિમ વપરાશ થાય છે, તે રાજ્ય સરકારને SGST/IGST નો કર મહેસૂલી હિસ્સો મળે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલ જ્યાં 'વપરાય' (Destination), કરની આવક ત્યાં જ જાય!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "ભારતમાં લાગુ કરાયેલ વસેક (GST) માં ________ કરનો સમાવેશ કરવામાં આવ્યો નથી. (સેવા કર, આબકારી જકાત, આવકવેરો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આવકવેરો<br>GST માં માત્ર પરોક્ષ વેરાઓ (જેમ કે વેટ, સેવા કર, આબકારી જકાત) ને સમાવાયા છે. આવકવેરો (Income Tax) એ પ્રત્યક્ષ કર હોવાથી તેનો સમાવેશ GST માં થતો નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST માત્ર 'પરોક્ષ કર' નો સમૂહ છે — 'પ્રત્યક્ષ કર' (આવકવેરો) તેમાં ન આવે.</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "વિદેશમાંથી માલની આયાત (Import) કરવામાં આવે ત્યારે તેના પર ________ લાગુ પડે છે. (માત્ર CGST, માત્ર SGST, IGST)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> IGST<br>વસેકના નિયમ મુજબ ભારતની બહારથી કરવામાં આવતી વસ્તુઓ કે સેવાઓની આયાતને આંતરરાજ્ય પૂરવઠો (Inter-state Supply) ગણીને તેના પર IGST વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્યની બહાર કે દેશની બહાર (આયાત) = હંમેશા IGST!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "માલની ખરીદી કે વેચાણ પર વેપારી વટાવ (Trade Discount) ________ કર્યા પછીની ચોખ્ખી રકમ પર વસેક ગણવામાં આવે છે. (ઉમેર્યા, બાદ, ગુણ્યા)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બાદ<br>ચોપડે વેપારી વટાવની નોંધ થતી નથી અને તે બિલમાં મૂળ કિંમતમાંથી સીધો ઘટાડવામાં આવે છે, તેથી હંમેશા વેપારી વટાવ બાદ કર્યા પછીની રકમ પર જ GST ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સૌથી પહેલા વેપારી વટાવ બાદ કરો, પછી જ વધેલી ચોખ્ખી રકમ પર GST ની ગણતરી કરો!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ધંધા માટે ચૂકવેલ આવક પૂરતી વસેક (Input GST) ની મજરે મળવાપાત્ર રકમ ધંધાની ________ ગણાય છે. (મિલકત, જવાબદારી, ખોટ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મિલકત<br>વેપારીએ ખરીદી વખતે ચૂકવેલ Input GST ભવિષ્યમાં Output GST ની જવાબદારી સામે મજરે (Credit) મળવાપાત્ર હોવાથી તે ધંધા માટે ચાલુ મિલકત (Asset) ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Input GST એટલે સરકાર પાસેથી મજરે લેવાની રકમ (લેણું) = મિલકત (Asset)!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "ગ્રાહક પાસેથી વસૂલેલ જાવક પૂરતી વસેક (Output GST) ની રકમ ધંધાની ________ ગણાય છે. (મિલકત, જવાબદારી, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જવાબદારી<br>વેચાણ વખતે ગ્રાહક પાસેથી ઉઘરાવેલ Output GST વેપારીની પોતાની આવક નથી, પરંતુ તે સરકારને જમા કરાવવાની રકમ હોવાથી તે ધંધાની ચાલુ જવાબદારી (Liability) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Output GST સરકારને ચૂકવવાનો બાકી છે (દેવું) = જવાબદારી (Liability)!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "વસેક પરિષદ (GST Council) ના અધ્યક્ષ ________ હોય છે. (વડાપ્રધાન, કેન્દ્રીય નાણામંત્રી, રિઝર્વ બેંકના ગવર્નર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કેન્દ્રીય નાણામંત્રી<br>ભારતીય બંધારણની કલમ 279A મુજબ રચાયેલ વસેક પરિષદ (GST Council) ની અધ્યક્ષતા દેશના કેન્દ્રીય નાણામંત્રી કરે છે અને રાજ્યોના નાણામંત્રીઓ તેના સભ્ય હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કર અને નાણાંની પરિષદનો વડો હંમેશા 'નાણામંત્રી' (Finance Minister) જ હોય!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "વસેક (GST) હેઠળ વસ્તુઓના વર્ગીકરણ માટે ________ કોડનો ઉપયોગ કરવામાં આવે છે. (SAC, HSN, PAN)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> HSN<br>વસ્તુઓ (Goods) ની આંતરરાષ્ટ્રીય સ્તરે એકસમાન ઓળખ અને વર્ગીકરણ માટે HSN (Harmonized System of Nomenclature) કોડ તથા સેવાઓ માટે SAC કોડ વપરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): S એટલે Services માટે 'SAC' અને બાકી બધી વસ્તુઓ (Goods) માટે 'HSN'!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "વસેક (GST) ના અમલથી અગાઉની કર પ્રણાલીમાં રહેલી ________ ની અસર (Cascading Effect) દૂર થઈ છે. (કર પર કર, કર મુક્તિ, સબસિડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કર પર કર<br>અગાઉ ઉત્પાદનથી વેચાણ સુધી દરેક તબક્કે અગાઉ ચૂકવેલ કર પર ફરીથી કર લાગતો હતો (Cascading Effect). GST માં Input Tax Credit મળવાથી 'કર પર કર' ની આ અસર નાબૂદ થઈ છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Cascading Effect નો સીધો અર્થ જ 'કર પર કર' (Tax on Tax) થાય છે — જે GST એ દૂર કર્યો!</p></div>"
+      }
+    ]
   }
 };
