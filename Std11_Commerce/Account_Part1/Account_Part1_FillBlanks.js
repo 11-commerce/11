@@ -469,5 +469,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કર પર કર<br>અગાઉ ઉત્પાદનથી વેચાણ સુધી દરેક તબક્કે અગાઉ ચૂકવેલ કર પર ફરીથી કર લાગતો હતો (Cascading Effect). GST માં Input Tax Credit મળવાથી 'કર પર કર' ની આ અસર નાબૂદ થઈ છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Cascading Effect નો સીધો અર્થ જ 'કર પર કર' (Tax on Tax) થાય છે — જે GST એ દૂર કર્યો!</p></div>"
       }
     ]
+  },
+  "4": {
+    "chapter": 4,
+    "chapter_name": "આમનોંધ",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "અંગ્રેજી શબ્દ 'Journal' એ મૂળ ________ ભાષાના શબ્દ પરથી ઊતરી આવ્યો છે. (લેટિન, ફ્રેન્ચ, ગ્રીક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ફ્રેન્ચ<br><b>સમજૂતી:</b> અંગ્રેજી શબ્દ 'Journal' એ ફ્રેન્ચ ભાષાના શબ્દ 'Jour' પરથી બનેલો છે. રોજબરોજના નાણાકીય વ્યવહારોની નોંધ જે ચોપડામાં થાય છે તેને જર્નલ એટલે કે આમનોંધ કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'J' ફોર Journal અને 'J' ફોર Jour — જે મૂળ ફ્રેન્ચ ભાષાનો શબ્દ છે!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "ફ્રેન્ચ ભાષાના શબ્દ 'Jour' નો અર્થ ________ થાય છે. (દિવસ, મહિનો, વર્ષ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દિવસ<br><b>સમજૂતી:</b> 'Jour' નો અર્થ 'દિવસ' થાય છે, જેના પરથી 'Journal' શબ્દ બન્યો છે. આથી આમનોંધ એ ધંધાના દૈનિક વ્યવહારો નોંધવાનો ચોપડો છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Jour = દિવસ (Day) = દૈનિક વ્યવહારોની નોંધ એટલે આમનોંધ.</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "આમનોંધ એ નામાના હિસાબો લખવાનો ________ ચોપડો છે. (મૂળ, ગૌણ, અંતિમ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂળ<br><b>સમજૂતી:</b> ધંધાનો કોઈ પણ આર્થિક વ્યવહાર બને ત્યારે તેની સૌપ્રથમ નોંધ આમનોંધમાં થતી હોવાથી તેને મૂળ અથવા પાયાનો ચોપડો (Book of Original Entry) કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેની શરૂઆત આમનોંધથી થાય તે હંમેશા 'મૂળ' કે 'પાયાનો' ચોપડો જ હોય!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "આમનોંધમાં આર્થિક વ્યવહારો ________ ક્રમમાં નોંધવામાં આવે છે. (રકમના, તારીખના, ખાતાના)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> તારીખના<br><b>સમજૂતી:</b> આમનોંધમાં દરેક વ્યવહાર જેમ-જેમ બને તેમ કાળક્રમાનુસાર (Chronological Order) એટલે કે તારીખના ક્રમમાં નોંધવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધનું પહેલું ખાનું જ 'તારીખ' છે, તેથી વ્યવહારો હંમેશા તારીખના ક્રમમાં જ લખાય.</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "આમનોંધના પ્રમાણભૂત નમૂનામાં કુલ ________ ખાનાં દોરવામાં આવે છે. (ચાર, પાંચ, છ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પાંચ<br><b>સમજૂતી:</b> આમનોંધના નમૂનામાં કુલ 5 ખાનાં હોય છે: (1) તારીખ, (2) વિગત, (3) ખા.પા. (ખાતાવહી પાના નંબર), (4) ઉધાર (₹) અને (5) જમા (₹).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હાથની 5 આંગળીઓ યાદ રાખો: તારીખ, વિગત, ખા.પા., ઉધાર, જમા = કુલ 5 ખાનાં.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "આમનોંધના નમૂનામાં 'ખા.પા.' (L.F.) નો અર્થ ________ થાય છે. (ખાતાવહી પાના નંબર, ખરીદ પાના નંબર, ખાસ પાના નંબર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાતાવહી પાના નંબર<br><b>સમજૂતી:</b> 'ખા.પા.' એટલે ખાતાવહી પાના નંબર (Ledger Folio - L.F.). તે દર્શાવે છે કે આમનોંધમાં નોંધેલ ખાતાની ખતવણી ખાતાવહીના કયા પાના પર કરવામાં આવી છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખા.પા. = 'ખા' એટલે ખાતાવહી અને 'પા' એટલે પાના નંબર (L.F. - Ledger Folio).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "આમનોંધના 'ખા.પા.' ના ખાનામાં પાના નંબર ________ કરતી વખતે લખવામાં આવે છે. (આમનોંધ, ખતવણી, કાચું સરવૈયું)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખતવણી<br><b>સમજૂતી:</b> આમનોંધ લખતી વખતે 'ખા.પા.' નું ખાનું ખાલી રાખવામાં આવે છે; જ્યારે ખાતાવહીમાં ખતવણી (Posting) કરવામાં આવે ત્યારે તે પાના નંબર ત્યાં લખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં સુધી ખાતાવહીમાં 'ખતવણી' ન થાય ત્યાં સુધી ખા.પા. નંબર મળે જ નહીં!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "આમનોંધમાં દરેક વ્યવહારની નીચે કૌંસમાં લખાતી ટૂંકી સમજૂતીને ________ કહેવામાં આવે છે. (બાબતજે, શીર્ષક, ટિપ્પણી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બાબતજે<br><b>સમજૂતી:</b> આમનોંધની નીચે કૌંસમાં લખાતી ટૂંકી સમજૂતીને 'બાબતજે' (Narration) કહે છે, જે વ્યવહારનો હેતુ અને વિગત સરળતાથી સમજાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વ્યવહાર કઈ 'બાબત' અંગેનો છે 'જે' સમજાવે તે 'બાબતજે' (Narration).</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "એક જ તારીખે એક કરતાં વધુ વ્યવહારોમાં એક ખાતું સમાન હોય ત્યારે તેને ભેગા કરીને લખાતી નોંધને ________ આમનોંધ કહે છે. (સાદી, સંયુક્ત, મિશ્ર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સંયુક્ત<br><b>સમજૂતી:</b> જ્યારે એક જ તારીખે બનેલા બે કે તેથી વધુ વ્યવહારોમાં કોઈ એક ખાતું સામાન્ય (Common) હોય, ત્યારે સમય અને જગ્યા બચાવવા સંયુક્ત આમનોંધ (Compound Journal Entry) લખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બે કે વધુ વ્યવહારોનું 'સંયોજન' થાય એટલે 'સંયુક્ત આમનોંધ' બને!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "ધંધાનો માલિક ધંધામાં રોકડ, માલ કે મિલકત લાવે ત્યારે ________ ખાતું જમા કરવામાં આવે છે. (ઉપાડ, મૂડી, રોકડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> માલિક ધંધામાં કંઈ પણ લાવે તે 'મૂડી' (Capital) ગણાય છે. માલિક આપનાર હોવાથી વ્યક્તિ ખાતાના નિયમ મુજબ 'આપનાર ખાતે જમા' એટલે મૂડી ખાતું જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિક ધંધામાં લાવે = મૂડી (હંમેશા જમા), માલિક ધંધામાંથી લઈ જાય = ઉપાડ (હંમેશા ઉધાર).</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ધંધાનો માલિક અંગત વપરાશ માટે ધંધામાંથી રોકડ કે માલ લઈ જાય ત્યારે ________ ખાતું ઉધારવામાં આવે છે. (મૂડી, ઉપાડ, ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉપાડ<br><b>સમજૂતી:</b> માલિક અંગત ઉપયોગ માટે ધંધામાંથી રોકડ કે માલ લઈ જાય તો તે લાભ લેનાર બને છે, તેથી વ્યક્તિ ખાતાના નિયમ મુજબ 'લેનાર ખાતે ઉધાર' એટલે ઉપાડ ખાતું ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અંગત' શબ્દ દેખાય એટલે તરત જ 'ઉપાડ ખાતે ઉધાર' યાદ કરી લેવું!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "માલિકના જીવન વીમા પ્રીમિયમ (Life Insurance Premium) ના ₹ 3,000 ધંધામાંથી ચૂકવ્યા હોય ત્યારે ________ ખાતું ઉધાર થાય છે. (વીમા પ્રીમિયમ, ઉપાડ, ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉપાડ<br><b>સમજૂતી:</b> જીવન વીમા પ્રીમિયમ એ ધંધાનો ખર્ચ નથી પરંતુ માલિકનો અંગત ખર્ચ છે. તેથી તેની ચુકવણી ધંધામાંથી થાય ત્યારે ઉપાડ ખાતું ઉધારવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધંધાનો વીમો = વીમા પ્રીમિયમ ખાતે ઉધાર; માલિકનો જીવન વીમો = ઉપાડ ખાતે ઉધાર.</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "માલિકે ધંધામાંથી ₹ 2,500 નો માલ અંગત વપરાશ માટે લીધો, આ વ્યવહારમાં ________ ખાતું જમા થશે. (વેચાણ, ખરીદ, ઉપાડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદ<br><b>સમજૂતી:</b> જ્યારે ધંધામાંથી માલ વેચાણ સિવાય અન્ય કોઈ રીતે (જેમ કે ઉપાડ, ધર્માદા, જાહેરાત, આગ કે ચોરીથી) જાય ત્યારે હંમેશા ખરીદ ખાતું જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ સિવાય કોઈ પણ રીતે માલ ધંધામાંથી જાય એટલે 'ખરીદ ખાતે જમા' પાક્કું!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "ધંધા માટે ₹ 15,000 નું ફર્નિચર રોકડેથી ખરીદ્યું, આ વ્યવહારમાં ________ ખાતું ઉધાર થાય છે. (ખરીદ, ફર્નિચર, રોકડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ફર્નિચર<br><b>સમજૂતી:</b> ફર્નિચર એ ધંધાની મિલકત (માલ નહીં) છે. માલ-મિલકત ખાતાના નિયમ મુજબ 'આવે તે ઉધાર' હોવાથી ફર્નિચર ખાતું ઉધાર થશે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'માલ' ખરીદીએ તો જ 'ખરીદ ખાતું' ઉધારાય; મિલકત ખરીદીએ તો 'મિલકતના નામનું' ખાતું ઉધારાય!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "નવું યંત્ર ખરીદતી વખતે ચૂકવેલ ગોઠવણી ખર્ચ (Installation Charges) ________ ખાતે ઉધારવામાં આવે છે. (મજૂરી, યંત્ર, પરચૂરણ ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> યંત્ર<br><b>સમજૂતી:</b> કોઈ પણ મિલકત ખરીદતી વખતે તેને ઉપયોગમાં લેવા લાયક બનાવવા માટે થતો ખર્ચ (જેમ કે દલાલી, ભાડું, ગોઠવણી ખર્ચ) એ મૂડી ખર્ચ હોવાથી જે-તે મિલકત ખાતે જ ઉધારાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નવી મિલકત + તેનો ગોઠવણી ખર્ચ = બધું જ મિલકતના ખાતે ઉધાર!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "________ વટાવની ચોપડે કોઈ જ નોંધ કરવામાં આવતી નથી, પરંતુ ચોખ્ખી રકમથી જ આમનોંધ લખાય છે. (રોકડ, વેપારી, ખાસ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વેપારી<br><b>સમજૂતી:</b> વેપારી વટાવ (Trade Discount) એ છાપેલી કિંમત પર સીધો બાદ અપાતો વટાવ છે, તેથી તેની હિસાબી ચોપડે અલગ નોંધ થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેપારી વટાવ = માત્ર બિલમાંથી બાદ કરો, ચોપડે નોંધશો નહીં; રોકડ વટાવ = ચોપડે અવશ્ય નોંધો!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "દેવાદાર પાસેથી નિયત સમય કરતાં વહેલાં કે તાત્કાલિક નાણાં મેળવવા માટે આપવામાં આવતા વટાવને ________ વટાવ કહે છે. (વેપારી, રોકડ, જથ્થાબંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રોકડ<br><b>સમજૂતી:</b> રોકડ વ્યવહારને પ્રોત્સાહન આપવા અને ઝડપથી નાણાં વસૂલ કરવા માટે અપાતા વટાવને રોકડ વટાવ (Cash Discount) કહે છે, જેની ચોપડે નોંધ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં 'રોકડ' કે 'ચેક' ની ચુકવણી હોય ત્યાં જ 'રોકડ વટાવ' જન્મે છે!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "ઉધાર ખરીદેલ માલમાંથી નુકસાનીવાળો માલ વેપારીને પરત કરવામાં આવે ત્યારે ________ ખાતું જમા કરવામાં આવે છે. (ખરીદ, ખરીદ પરત, વેચાણ પરત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદ પરત<br><b>સમજૂતી:</b> ખરીદેલો માલ પરત કરતાં માલ ધંધામાંથી બહાર જાય છે, તેથી માલ-મિલકતના નિયમ મુજબ ખરીદ પરત (Purchase Return) ખાતું જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદ = ઉધાર, તો ખરીદ પરત = હંમેશા જમા (ઊલટું)!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ગ્રાહકને વેચેલો માલ ગ્રાહક પાસેથી પરત આવે ત્યારે ________ ખાતું ઉધાર કરવામાં આવે છે. (વેચાણ, વેચાણ પરત, ખરીદ પરત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વેચાણ પરત<br><b>સમજૂતી:</b> વેચેલો માલ પરત આવવાથી માલ ધંધામાં પાછો આવે છે, તેથી માલ-મિલકતના નિયમ મુજબ 'આવે તે ઉધાર' એટલે વેચાણ પરત ખાતું ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ = જમા, તો વેચાણ પરત = હંમેશા ઉધાર (ઊલટું)!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "ધર્માદામાં આપેલ માલ કે નમૂના તરીકે મફત વહેંચેલ માલના વ્યવહારમાં ________ ખાતું જમા થાય છે. (વેચાણ, ખરીદ, જાહેરાત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદ<br><b>સમજૂતી:</b> ધર્માદા કે નમૂના તરીકે માલ આપવાથી માલનો સ્ટોક પડતર કિંમતે ઘટે છે અને તે વેચાણ નથી, તેથી ખરીદ ખાતું જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધર્માદા, જાહેરાત, ઉપાડ, આગ કે ચોરી = આ પાંચેયમાં 'ખરીદ ખાતે જમા' આવે!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "આગથી ₹ 5,000 નો માલ બળી ગયો અને વીમા કંપનીએ પૂરેપૂરો દાવો મંજૂર કર્યો, તો ________ ખાતું ઉધાર થશે. (આગથી થયેલ નુકસાન, વીમા કંપની, ખરીદ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વીમા કંપની<br><b>સમજૂતી:</b> વીમા કંપનીએ પૂરેપૂરી રકમનો દાવો મંજૂર કર્યો હોવાથી ધંધાને કોઈ નુકસાન થતું નથી અને વીમા કંપની પાસેથી રકમ લેણી થાય છે, તેથી વીમા કંપની ખાતે ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેટલી રકમ વીમા કંપની આપે = વીમા કંપની ખાતે ઉધાર; જે ન મળે = નુકસાન ખાતે ઉધાર!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "દેવાદાર નાદાર જાહેર થવાથી તેની પાસેથી જે રકમ કાયમ માટે વસૂલ ન થઈ શકે તેને ________ કહેવામાં આવે છે. (વટાવ, ઘાલખાધ, ખોટ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઘાલખાધ<br><b>સમજૂતી:</b> ઉધાર વેચાણના જે નાણાં દેવાદાર પાસેથી ડૂબી જાય કે કાયમ માટે ન મળે તેને ધંધાનું નુકસાન એટલે કે ઘાલખાધ (Bad Debts) કહે છે, જે ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેવાદાર પાસેથી નાણાં ડૂબે = ઘાલખાધ ખાતે ઉધાર (ધંધાનું નુકસાન).</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "અગાઉ માંડી વાળેલ ઘાલખાધની રકમ ભવિષ્યમાં પાછી મળે ત્યારે ________ ખાતું જમા કરવામાં આવે છે. (દેવાદાર, ઘાલખાધ, ઘાલખાધ પરત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઘાલખાધ પરત<br><b>સમજૂતી:</b> અગાઉ માંડી વાળેલી ઘાલખાધની રકમ પાછી મળે ત્યારે તે ધંધાની ઉપજ/લાભ ગણાય છે, તેથી ઉપજ-ખર્ચના નિયમ મુજબ ઘાલખાધ પરત ખાતું જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ડૂબેલા પૈસા પાછા આવે ત્યારે વ્યક્તિનું નામ નહીં, પણ 'ઘાલખાધ પરત ખાતે જમા' લખાય!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "મજૂરીના ₹ 1,200 રમેશને ચૂકવ્યા, આ વ્યવહારમાં ________ ખાતું ઉધાર કરવામાં આવે છે. (રમેશ, મજૂરી, રોકડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મજૂરી<br><b>સમજૂતી:</b> આ રોકડ ખર્ચનો વ્યવહાર છે. રોકડ ખર્ચ ચૂકવતી વખતે જે-તે વ્યક્તિના નામનું નહીં પરંતુ ખર્ચના નામનું (મજૂરી) ખાતું ઉધારવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પગાર, ભાડું કે મજૂરી જેવા ખર્ચ ચૂકવીએ ત્યારે વ્યક્તિનું નામ ભૂલી જાઓ — માત્ર ખર્ચ ખાતે ઉધાર કરો!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "બેંકમાં ₹ 20,000 રોકડા ભરી ખાતું ખોલાવ્યું, આ વ્યવહારમાં ________ ખાતું ઉધાર થશે. (રોકડ, બેંક, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બેંક<br><b>સમજૂતી:</b> બેંક એ કૃત્રિમ વ્યક્તિ ખાતું છે. બેંકમાં નાણાં ભરતાં બેંક લાભ લેનાર બને છે, તેથી 'લેનાર ખાતે ઉધાર' નિયમ મુજબ બેંક ખાતું ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકમાં પૈસા વધે = બેંક ઉધાર; બેંકમાંથી પૈસા ઘટે = બેંક જમા!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "બેંકે ગ્રાહકના ખાતામાં વ્યાજ જમા કર્યું ત્યારે વેપારીના ચોપડે ________ ખાતું જમા કરવામાં આવે છે. (બેંક, બેંક વ્યાજ, બેંક ચાર્જિસ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બેંક વ્યાજ<br><b>સમજૂતી:</b> બેંકે ખાતામાં વ્યાજ જમા કર્યું એટલે વેપારીની બેંક સિલક વધી (બેંક ખાતે ઉધાર) અને બેંક વ્યાજ એ વેપારીની ઉપજ હોવાથી 'બેંક વ્યાજ ખાતે જમા' થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક વ્યાજ આપે = આપણી ઉપજ (જમા); બેંક ચાર્જિસ કાપે = આપણો ખર્ચ (ઉધાર)!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "કાયમી મિલકત પર ગણવામાં આવતો ઘસારો (Depreciation) એ ધંધાનો બિન-રોકડ ________ છે. (ખર્ચ, ઉપજ, દેવું)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખર્ચ<br><b>સમજૂતી:</b> મિલકતના વપરાશને કારણે તેની કિંમતમાં થતો ઘટાડો એટલે ઘસારો. તેમાં રોકડ જતી નથી પરંતુ તે ધંધાનો મહેસૂલી ખર્ચ હોવાથી ઉધારાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘસારો = ખર્ચ = હંમેશા ઉધાર (ઘસારા ખાતે ઉધાર તે મિલકત ખાતે જમા)!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "ધંધાના માલિકનો આવકવેરો (Income Tax) ધંધામાંથી ચૂકવવામાં આવે તો તે માલિકનો ________ ખર્ચ ગણાય છે. (ધંધાકીય, અંગત, વહીવટી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> અંગત<br><b>સમજૂતી:</b> એકાકી વેપારીનો આવકવેરો તેની અંગત આવક પર લાગતો હોવાથી તે અંગત ખર્ચ ગણાય છે અને તેની ચુકવણી 'ઉપાડ ખાતે' ઉધારવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Income Tax અને Life Insurance — આ બંને માલિકના 'અંગત' ખર્ચ છે એટલે ઉપાડ ખાતે ઉધારાય!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "આમનોંધ લખતી વખતે એક પાનું ભરાઈ જાય ત્યારે તેના અંતે ઉધાર અને જમાનો સરવાળો કરીને ________ લખવામાં આવે છે. (સરવાળો આગળથી લાવ્યા, સરવાળો આગળ લઈ ગયા, કુલ સરવાળો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સરવાળો આગળ લઈ ગયા<br><b>સમજૂતી:</b> પાનાના અંતે કરાયેલો સરવાળો બીજા પાનાની શરૂઆતમાં લઈ જવાનો હોવાથી પાનાના અંતે 'સરવાળો આગળ લઈ ગયા (Total c/f)' અને નવા પાનાની શરૂઆતમાં 'સરવાળો આગળથી લાવ્યા (Total b/f)' લખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાનું પૂરું થાય ત્યારે 'લઈ ગયા (c/f)' અને નવું પાનું શરૂ થાય ત્યારે 'લાવ્યા (b/f)'!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "રાજ્યની અંદર (Intra-state) માલની ખરીદી પર ચૂકવવામાં આવતો GST ________ ખાતે ઉધારવામાં આવે છે. (આવક પૂરતી CGST અને SGST, જાવક પૂરતી CGST અને SGST, આવક પૂરતી IGST)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આવક પૂરતી CGST અને SGST<br><b>સમજૂતી:</b> રાજ્યની અંદર ખરીદી વખતે કેન્દ્ર (CGST) અને રાજ્ય (SGST) નો કર અડધો-અડધ લાગે છે. ખરીદી પર ચૂકવેલો GST 'આવક પૂરતી' (Input GST) તરીકે ઉધારાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી = આવક પૂરતી (Input) ઉધાર; વેચાણ = જાવક પૂરતી (Output) જમા; રાજ્યની અંદર = CGST + SGST!</p></div>"
+      }
+    ]
   }
 };
