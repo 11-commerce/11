@@ -2023,5 +2023,230 @@ var Std11_Com_Account_Part1_Jodaka = [
       "(c) કાચું સરવૈયું (Trial Balance)"
     ],
     "ans": "(1) - (c), (2) - (b)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) કાચું સરવૈયું (Trial Balance)",
+      "(2) ઉપલક ખાતું (Suspense Account)"
+    ],
+    "colB": [
+      "(a) હંગામી ખાતું (Temporary Account)",
+      "(b) ગાણિતિક ચોકસાઈ દર્શાવતું પત્રક (Statement)",
+      "(c) વાર્ષિક હિસાબોનું ખાતું (Final Account)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) ઉપાડ ખાતું (Drawings Account)",
+      "(2) મૂડી ખાતું (Capital Account)"
+    ],
+    "colB": [
+      "(a) હંમેશાં જમા બાકી (Always Credit Balance)",
+      "(b) હંમેશાં ઉધાર બાકી (Always Debit Balance)",
+      "(c) શૂન્ય બાકી (Nil Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) ખરીદ માલ પરત ખાતું (Purchase Return Account)",
+      "(2) વેચાણ માલ પરત ખાતું (Sales Return Account)"
+    ],
+    "colB": [
+      "(a) ઉધાર બાકી (Debit Balance)",
+      "(b) જમા બાકી (Credit Balance)",
+      "(c) નફા-નુકસાન બાકી (P&L Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) ગ્રાહકો / દેવાદારોનું ખાતું (Debtors Account)",
+      "(2) વેપારીઓ / લેણદારોનું ખાતું (Creditors Account)"
+    ],
+    "colB": [
+      "(a) જમા બાકી - દેવું (Credit Balance - Liability)",
+      "(b) ઉધાર બાકી - લેણું (Debit Balance - Asset)",
+      "(c) ઉપજ બાકી (Revenue Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) મળેલ વટાવ ખાતું (Discount Received Account)",
+      "(2) આપેલ વટાવ ખાતું (Discount Allowed Account)"
+    ],
+    "colB": [
+      "(a) ઉધાર બાકી - ખર્ચ (Debit Balance - Expense)",
+      "(b) જમા બાકી - આવક (Credit Balance - Income)",
+      "(c) મિલકત બાકી (Asset Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) ઘાલખાધ ખાતું (Bad Debts Account)",
+      "(2) ઘાલખાધ અનામત ખાતું (Bad Debts Reserve Account)"
+    ],
+    "colB": [
+      "(a) જમા બાકી - જોગવાઈ (Credit Balance - Provision)",
+      "(b) ઉધાર બાકી - નુકસાન (Debit Balance - Loss)",
+      "(c) લેણાં બાકી (Receivable Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) કાચું સરવૈયું તૈયાર કરવાની પદ્ધતિઓ (Methods)",
+      "(2) કાચું સરવૈયું તૈયાર કરવાનાં સ્વરૂપ (Forms)"
+    ],
+    "colB": [
+      "(a) પત્રક સ્વરૂપ અને ખાતા સ્વરૂપ (Statement & Account Form)",
+      "(b) સરવાળા પદ્ધતિ અને બાકી પદ્ધતિ (Total & Balance Method)",
+      "(c) દેશીનામા પદ્ધતિ અને દ્વિનોંધી પદ્ધતિ (Systems of Accounting)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) લેણીહૂંડી ખાતું (Bills Receivable Account)",
+      "(2) દેવીહૂંડી ખાતું (Bills Payable Account)"
+    ],
+    "colB": [
+      "(a) જમા બાકી (Credit Balance)",
+      "(b) ઉધાર બાકી (Debit Balance)",
+      "(c) આખર માલ સ્ટોક બાકી (Closing Stock Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) ચૂકવવાના બાકી ખર્ચા (Outstanding Expenses)",
+      "(2) અગાઉથી ચૂકવેલ ખર્ચા (Prepaid Expenses)"
+    ],
+    "colB": [
+      "(a) ઉધાર બાકી - લેણું (Debit Balance - Asset)",
+      "(b) જમા બાકી - દેવું (Credit Balance - Liability)",
+      "(c) મહેસૂલી ખર્ચ (Revenue Expenditure)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) બેંક સિલક (Bank Balance)",
+      "(2) બેંક ઓવરડ્રાફ્ટ (Bank Overdraft)"
+    ],
+    "colB": [
+      "(a) કાચા સરવૈયાની જમા બાકી (Credit Balance in Trial Balance)",
+      "(b) કાચા સરવૈયાની ઉધાર બાકી (Debit Balance in Trial Balance)",
+      "(c) કાચા સરવૈયામાં ન દર્શાવાય (Not shown in Trial Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) સામાન્ય અનામત ખાતું (General Reserve Account)",
+      "(2) સરકારી જામીનગીરીમાં રોકાણો (Investments in Securities)"
+    ],
+    "colB": [
+      "(a) ઉધાર બાકી - મિલકત (Debit Balance - Asset)",
+      "(b) જમા બાકી - અનામત (Credit Balance - Reserve)",
+      "(c) ઉપજ બાકી - નફો (Income Balance)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) કાચું સરવૈયું ન મળે ત્યારે (When Trial Balance differs)",
+      "(2) કાચા સરવૈયાના બંને બાજુના સરવાળા મળે ત્યારે (When Trial Balance tallies)"
+    ],
+    "colB": [
+      "(a) હિસાબોની ગાણિતિક ચોકસાઈ સાબિત થાય છે (Proves Arithmetical Accuracy)",
+      "(b) તફાવત ઉપલક ખાતે મુકાય છે (Difference transferred to Suspense A/c)",
+      "(c) તમામ હિસાબી ભૂલો પકડાઈ ગઈ છે (All accounting errors detected)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) શરૂઆતનો માલ સ્ટોક (Opening Stock)",
+      "(2) વેચાણ ખાતું (Sales Account)"
+    ],
+    "colB": [
+      "(a) જમા બાકી (Credit Balance)",
+      "(b) ઉધાર બાકી (Debit Balance)",
+      "(c) કોઈ અસર નહીં (No Entry)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) અગાઉથી મળેલ આવક (Income Received in Advance)",
+      "(2) મળવાની બાકી આવક (Accrued Income)"
+    ],
+    "colB": [
+      "(a) ઉધાર બાકી - લેણું (Debit Balance - Asset)",
+      "(b) જમા બાકી - દેવું (Credit Balance - Liability)",
+      "(c) આખરનો સ્ટોક (Closing Stock)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
+  },
+  {
+    "chapter": 10,
+    "marks": 2,
+    "q": "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+    "colA": [
+      "(1) યંત્રો પર ઘસારો (Depreciation on Machinery)",
+      "(2) ઘસારા ફંડ ખાતું (Depreciation Fund Account)"
+    ],
+    "colB": [
+      "(a) જમા બાકી (Credit Balance)",
+      "(b) ઉધાર બાકી (Debit Balance)",
+      "(c) અવાસ્તવિક મિલકત (Fictitious Asset)"
+    ],
+    "ans": "(1) - (b), (2) - (a)"
   }
 ];
