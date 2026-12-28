@@ -1411,5 +1411,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પાકા સરવૈયા<br>વર્ષના અંતે ઉપજ-ખર્ચના ખાતાઓ વેપાર ખાતે કે નફા-નુકસાન ખાતે લઈ જઈ બંધ કરવામાં આવે છે, જ્યારે વ્યક્તિના અને માલ-મિલકતના ખાતાઓની બાકી આગળના વર્ષે લઈ જવાની હોવાથી તેને પાકા સરવૈયા (Balance Sheet) માં દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપજ-ખર્ચ → વેપાર/ન.નુ. ખાતે; વ્યક્તિ-મિલકત → પાકા સરવૈયામાં!</p></div>"
       }
     ]
+  },
+  "10": {
+    "chapter": 10,
+    "chapter_name": "કાચું સરવૈયું",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "કાચું સરવૈયું એ ખાતું નથી પરંતુ ________ છે. (પત્રક, અહેવાલ, નોંધણી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પત્રક (Statement)<br><b>સમજૂતી:</b> કાચું સરવૈયું એ ખાતાવહીના ખાતાઓની ગાણિતિક ચોકસાઈ ચકાસવા માટે ચોક્કસ તારીખે તૈયાર કરવામાં આવતું એક પત્રક છે, કોઈ ખાતું નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો - 'ખાતું બંધ થાય, પણ પત્રક સરભર થાય!' કાચું સરવૈયું અને પાકું સરવૈયું બંને પત્રકો (Statements) છે, ખાતા નથી.</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "કાચું સરવૈયું તૈયાર કરવાનો મુખ્ય હેતુ હિસાબોની ________ ચોકસાઈ તપાસવાનો છે. (ગાણિતિક, કાનૂની, સૈદ્ધાંતિક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ગાણિતિક (Arithmetical)<br><b>સમજૂતી:</b> કાચા સરવૈયાની બંને બાજુના સરવાળા સરખા થવાથી ખાતાવહીમાં ખતવણી અને બાકી શોધવાની ગાણિતિક ચોકસાઈ સાબિત થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાચું સરવૈયું માત્ર અંકગણિતની સાચી ગણતરી (ગાણિતિક ચોકસાઈ) દર્શાવે છે, સંપૂર્ણ ભૂલરહિતતાની ખાતરી આપતું નથી.</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "ધંધાના માલિકનું ઉપાડ ખાતું હંમેશાં ________ બાકી દર્શાવે છે. (જમા, ઉધાર, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> ઉપાડ એ માલિક દ્વારા ધંધામાંથી અંગત વપરાશ માટે લીધેલ રોકડ કે માલ છે, જે માલિકનું લેણું/મૂડીમાં ઘટાડો સૂચવે છે, તેથી તેની હંમેશાં ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મૂડી જમા તો ઉપાડ ઉધાર!' - માલિક આપનાર હોય ત્યારે મૂડી જમા, લેનાર હોય ત્યારે ઉપાડ ઉધાર.</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "વેપારી માટે મૂડી ખાતું સામાન્ય રીતે ________ બાકી દર્શાવે છે. (ઉધાર, જમા, અસ્થિર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા (Credit Balance)<br><b>સમજૂતી:</b> મૂડી એ ધંધાનું માલિક પ્રત્યેનું આંતરિક દેવું છે. ધંધાકીય એકમના સિદ્ધાંત મુજબ માલિક ધંધાને નાણાં આપનાર હોવાથી મૂડી ખાતાની જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તમામ દેવાં અને જવાબદારીઓની હંમેશાં 'જમા બાકી' (Credit Balance) જ હોય.</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "કાચું સરવૈયું તૈયાર કરવાની મુખ્ય ________ પદ્ધતિઓ પ્રચલિત છે. (બે, ત્રણ, ચાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બે (Two)<br><b>સમજૂતી:</b> કાચું સરવૈયું તૈયાર કરવાની મુખ્ય બે પદ્ધતિઓ છે: (૧) સરવાળાની પદ્ધતિ (Total Method) અને (૨) બાકીઓની પદ્ધતિ (Balance Method). વ્યવહારમાં બાકીઓની પદ્ધતિ વધુ પ્રચલિત છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મુખ્ય પદ્ધતિઓ ૨ (સરવાળા પદ્ધતિ અને બાકી પદ્ધતિ). જો ત્રીજી ગણાય તો તે સંયુક્ત પદ્ધતિ છે, પરંતુ મુખ્ય ૨ પદ્ધતિઓ માન્ય છે.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "કાચું સરવૈયું ખાતા સ્વરૂપે તૈયાર કરવામાં આવે ત્યારે તેની ડાબી બાજુને ________ બાજુ કહે છે. (જમા, ઉધાર, મિલકત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit side)<br><b>સમજૂતી:</b> ખાતા સ્વરૂપના કાચા સરવૈયામાં બે બાજુ હોય છે: ડાબી બાજુ ઉધાર બાકીઓ અને જમણી બાજુ જમા બાકીઓ દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામાનો સનાતન નિયમ: ડાબો હાથ = ઉધાર (Dr.), જમણો હાથ = જમા (Cr.).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "ધંધાના તમામ પ્રકારના ખર્ચા અને નુકસાનની હંમેશાં ________ બાકી હોય છે. (જમા, ઉધાર, તટસ્થ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> ઉપજ-ખર્ચ ખાતાના નિયમ મુજબ 'ખર્ચ કે નુકસાન ઉધારો', તેથી પગાર, ભાડું, વ્યાજ કે ઘાલખાધ જેવા તમામ ખર્ચ-નુકસાનની ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઉ' પરથી ઉધાર અને 'ઉ' પરથી ઉપાડ તથા ખર્ચ/નુકસાન હંમેશાં ઉધાર!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "દેવાદારોનું ખાતું હંમેશાં ________ બાકી દર્શાવે છે. (ઉધાર, જમા, સરભર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> દેવાદારો એ ગ્રાહકો છે જેમની પાસેથી ધંધાએ નાણાં લેવાના છે. લેણું એ ધંધાની ચાલુ મિલકત હોવાથી તેની હંમેશાં ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'લેણું = ઉધાર' (દેવાદારો/લેણીહૂંડી) અને 'દેવું = જમા' (લેણદારો/દેવીહૂંડી).</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "લેણદારોનું ખાતું કાચા સરવૈયામાં ________ દર્શાવે છે. (ઉધાર બાકી, જમા બાકી, મિલકત બાકી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા બાકી (Credit Balance)<br><b>સમજૂતી:</b> લેણદારો એ ધંધાનું પરચૂરણ દેવું (Liability) છે, જે ભવિષ્યમાં ચૂકવવાનું હોવાથી તેની જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જમા બાજુ = જવાબદારી' - તમામ પ્રકારનાં દેવાં હંમેશાં જમા બાજુ લખાય.</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "વેચાણ-પરત ખાતાની હંમેશાં ________ બાકી હોય છે. (જમા, ઉધાર, અનિશ્ચિત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> વેચાણ ખાતાની જમા બાકી હોય છે, તેથી વેચેલો માલ પરત આવે ત્યારે માલ ધંધામાં આવતો હોવાથી વેચાણ-પરત ખાતું ઉધાર બાકી દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી = ઉધાર ➔ ખરીદ પરત = જમા; વેચાણ = જમા ➔ વેચાણ પરત = ઉધાર!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ખરીદ-પરત ખાતાની કાચા સરવૈયામાં ________ બાકી હોય છે. (જમા, ઉધાર, બંને)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા (Credit Balance)<br><b>સમજૂતી:</b> ખરીદેલ માલ વેપારીને પાછો મોકલવામાં આવે ત્યારે માલ ધંધામાંથી જાય છે, તેથી ખરીદ-પરત ખાતાની જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી હંમેશાં ઉધાર (Dr.), તો ખરીદ-પરત હંમેશાં જમા (Cr.).</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "ઘાલખાધ અનામત ખાતું કાચા સરવૈયામાં ________ બાકી દર્શાવે છે. (ઉધાર, જમા, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા (Credit Balance)<br><b>સમજૂતી:</b> ઘાલખાધ અનામત એ ભવિષ્યના સંભવિત નુકસાન સામે કરવામાં આવેલી જોગવાઈ છે. તમામ અનામતો અને જોગવાઈઓની જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન કીવર્ડ: કોઈપણ 'અનામત' (Reserve) કે 'જોગવાઈ' (Provision) હંમેશાં 'જમા' બાકી જ હોય!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "કાચું સરવૈયું એ ________ હિસાબો તૈયાર કરવાનો પ્રથમ તબક્કો કે પાયો છે. (વાર્ષિક, રોકડ, દૈનિક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વાર્ષિક (Final Accounts)<br><b>સમજૂતી:</b> વાર્ષિક હિસાબો (વેપાર ખાતું, નફા-નુકસાન ખાતું અને પાકું સરવૈયું) કાચા સરવૈયાની બાકીઓ અને હવાલાઓ પરથી જ તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિસાબી ચક્ર: વ્યવહાર ➔ આમનોંધ ➔ ખાતાવહી ➔ કાચું સરવૈયું ➔ વાર્ષિક હિસાબો.</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "બેંક ઓવરડ્રાફ્ટ (BOD) એ ધંધાનું દેવું હોવાથી તેની ________ બાકી હોય છે. (ઉધાર, જમા, પરસ્પર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા (Credit Balance)<br><b>સમજૂતી:</b> બેંક સિલક એ મિલકત (ઉધાર બાકી) છે, પરંતુ બેંક ઓવરડ્રાફ્ટ એ બેંકમાંથી લીધેલ વધારાની રકમનું ટૂંકા ગાળાનું દેવું હોવાથી જમા બાકી દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક સિલક = ઉધાર (મિલકત), બેંક ઓવરડ્રાફ્ટ = જમા (દેવું).</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "કાચું સરવૈયું સામાન્ય રીતે હિસાબી વર્ષના ________ તૈયાર કરવામાં આવે છે. (શરૂઆતમાં, અંતે, મધ્યમાં)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> અંતે (At the end of accounting year)<br><b>સમજૂતી:</b> જોકે કાચું સરવૈયું માસિક કે ત્રિમાસિક બનાવી શકાય છે, પરંતુ વાર્ષિક હિસાબો બનાવતા પહેલાં વર્ષના અંતે (સામાન્ય રીતે 31મી માર્ચે) તે અનિવાર્યપણે તૈયાર કરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નાણાકીય વર્ષ પૂરું થાય એટલે ખાતાઓ બંધ કરી 'અંતે' કાચું સરવૈયું બનાવાય.</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "મળેલ વટાવ ખાતાની કાચા સરવૈયામાં ________ બાકી હોય છે. (ઉધાર, જમા, સરભર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા (Credit Balance)<br><b>સમજૂતી:</b> મળેલ વટાવ એ ધંધા માટે ઉપજ કે આવક છે. ઉપજ-ખર્ચના નિયમ મુજબ 'ઉપજ કે લાભ જમા કરો', તેથી મળેલ વટાવની જમા બાકી હોય.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આપેલ વટાવ = ખર્ચ (ઉધાર), મળેલ વટાવ = ઉપજ (જમા).</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "કાયમી મિલકતો પર ગણેલો ઘસારો એ ધંધાનો બિન-રોકડ ખર્ચ હોવાથી તેની ________ બાકી હોય છે. (ઉધાર, જમા, સ્થિર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> ઘસારો એ મિલકતના વપરાશને કારણે થતો મહેસૂલી ખર્ચ છે, જેથી ઘસારા ખાતાની હંમેશાં ઉધાર બાકી દર્શાવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તમામ મહેસૂલી કે મૂડી ખર્ચાઓ હંમેશાં 'ઉધાર' ખાનામાં જ નોંધાય.</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "જો કાચા સરવૈયાની બંને બાજુના સરવાળા સરખા થાય તો કાચું સરવૈયું ________ થયું કહેવાય. (સરભર, નકામું, અમાન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સરભર (Tally / Balanced)<br><b>સમજૂતી:</b> દ્વિનોંધી નામા પદ્ધતિ મુજબ દરેક ઉધાર રકમ જેટલી જ રકમ જમા થતી હોવાથી કુલ ઉધાર બાકી = કુલ જમા બાકી થાય, જેને કાચું સરવૈયું સરભર થયું (Tally થયું) કહેવાય.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કુલ ઉધાર = કુલ જમા એટલે કાચું સરવૈયું 'ટેલી' (સરભર) થઈ ગયું!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "કાચું સરવૈયું તૈયાર કરવાની ________ પદ્ધતિ વ્યવહારમાં સૌથી વધુ લોકપ્રિય અને ઉપયોગી છે. (સરવાળાની, બાકીઓની, અનુમાનની)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બાકીઓની (Balance Method)<br><b>સમજૂતી:</b> ખાતાવહીના ખાતાઓની આખર બાકીઓ કાઢીને તૈયાર થતું કાચું સરવૈયું સીધું વાર્ષિક હિસાબો બનાવવામાં ઉપયોગી થતું હોવાથી બાકી પદ્ધતિ સૌથી વધુ પ્રચલિત છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્ષિક હિસાબો માત્ર ને માત્ર 'બાકી પદ્ધતિ'ના કાચા સરવૈયા પરથી જ સીધા બને છે.</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "સામાન્ય અનામત ખાતું કાચા સરવૈયામાં ________ બાકી દર્શાવે છે. (જમા, ઉધાર, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા (Credit Balance)<br><b>સમજૂતી:</b> સામાન્ય અનામત નફામાંથી અલગ રાખેલી રકમ છે, જે માલિકી ભંડોળનો ભાગ હોવાથી તેની હંમેશાં જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અનામત = નફાનો સંગ્રહ = માલિકની મૂડી જેવું આંતરિક દેવું = હંમેશાં જમા!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "કાચું સરવૈયું પત્રક સ્વરૂપે હોય ત્યારે તેમાં રકમ માટે ________ ખાના હોય છે. (બે, ત્રણ, ચાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બે (Two)<br><b>સમજૂતી:</b> પત્રક સ્વરૂપના કાચા સરવૈયામાં રકમ માટે બે ખાનાં હોય છે: 'ઉધાર રકમ (₹)' અને 'જમા રકમ (₹)'.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પત્રકના ૪ મુખ્ય સ્તંભ: (૧) ખાતાનું નામ (૨) ખા.પા. (૩) ઉધાર રકમ (૪) જમા રકમ ➔ રકમના બે ખાનાં.</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "કાચા સરવૈયામાં શરૂઆતનો સ્ટોક હંમેશાં ________ બાજુ દર્શાવવામાં આવે છે. (ઉધાર, જમા, બંનેમાંથી એકેય નહિ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit)<br><b>સમજૂતી:</b> શરૂઆતનો સ્ટોક એ વર્ષની શરૂઆતમાં ધંધા પાસે રહેલ માલરૂપી મિલકત છે, જેથી તેની ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલ સ્ટોક ધંધાની મિલકત છે અને તમામ મિલકતો સદાય 'ઉધાર' હોય!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "જો આખર સ્ટોક કાચા સરવૈયાની અંદર દર્શાવેલ હોય, તો તેનો અર્થ એ થાય કે તે ________ માંથી બાદ થઈ ચૂક્યો છે. (ખરીદી, વેચાણ, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદી (Purchases / Adjusted purchases)<br><b>સમજૂતી:</b> જ્યારે આખર સ્ટોકની ખરીદ ખાતા સાથે મેળવણી થઈ ગઈ હોય (વ્યવસ્થિત ખરીદી શોધાઈ હોય), ત્યારે જ આખર સ્ટોક કાચા સરવૈયામાં ઉધાર બાજુ દેખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વ્યવસ્થિત ખરીદી = શરૂઆત સ્ટોક + ખરીદી - આખર સ્ટોક. એટલે આખર સ્ટોક ખરીદીમાંથી બાદ થયેલ હોય!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "ધીરેલી લોન (આપેલી લોન) એ ધંધાનું લેણું હોવાથી તેની ________ બાકી હોય છે. (ઉધાર, જમા, પરચૂરણ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> આપણે કોઈ અન્ય વ્યક્તિને લોન આપી હોય તો તે ભવિષ્યમાં પાછી વસૂલ કરવાની હોવાથી લેણું (મિલકત) બને છે, તેથી તેની ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): લીધેલી લોન = દેવું (જમા), ધીરેલી/આપેલી લોન = લેણું (ઉધાર).</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "મળવાનું બાકી કમિશન એ ધંધા માટે ________ હોવાથી ઉધાર બાકી દર્શાવે છે. (લેણું, દેવું, ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> લેણું (Receivable / Asset)<br><b>સમજૂતી:</b> જે આવક કમાઈ લીધી છે પણ હજુ મળવાની બાકી છે તે ધંધાનું ચાલુ લેણું હોવાથી કાચા સરવૈયામાં ઉધાર બાકી તરીકે દર્શાવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મળવાનું બાકી' કે 'અગાઉથી ચૂકવેલ' બંને લેણાં ગણાય ➔ હંમેશાં ઉધાર!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ચૂકવવાનો બાકી પગાર એ ધંધા માટે ________ હોવાથી કાચા સરવૈયામાં જમા બાકી દર્શાવે છે. (દેવું, લેણું, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવું (Payable / Liability)<br><b>સમજૂતી:</b> કર્મચારીની સેવા લીધા પછી પગાર ચૂકવવાનો બાકી હોય તો તે ધંધાનું ચાલુ દેવું (જવાબદારી) બને છે, તેથી તેની જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ચૂકવવાનું બાકી' કે 'અગાઉથી મળેલ' બંને ધંધાના દેવાં ગણાય ➔ હંમેશાં જમા!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "કાચું સરવૈયું ન મળે અને તાત્કાલિક વાર્ષિક હિસાબો તૈયાર કરવા હોય ત્યારે કામચલાઉ ધોરણે ________ ખાતું ખોલવામાં આવે છે. (ઉપલક, નફા-નુકસાન, વેપાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉપલક (Suspense Account)<br><b>સમજૂતી:</b> કાચા સરવૈયામાં તફાવત આવે અને ભૂલ તાત્કાલિક ન જડે ત્યારે તફાવતની રકમ 'ઉપલક ખાતે' મૂકીને કાચું સરવૈયું કામચલાઉ મેળવી લેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તફાવતનું કામચલાઉ સરનામું એટલે 'ઉપલક ખાતું' (Suspense Account).</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "કાચા સરવૈયાના શીર્ષકમાં '________ ના રોજનું કાચું સરવૈયું' લખાય છે, કારણ કે તે ચોક્કસ સમયબિંદુ દર્શાવે છે. (તારીખ, વર્ષ, માસ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> તારીખ (Date)<br><b>સમજૂતી:</b> કાચું સરવૈયું કોઈ સમયગાળા માટે નહિ પણ ચોક્કસ તારીખે ખાતાવહીમાં રહેલી બાકીઓની સ્થિતિ દર્શાવતું હોવાથી '...ના રોજનું' (As on date) લખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફા-નુકસાન ખાતામાં 'પૂરા થતા વર્ષનું' લખાય, પણ કાચા સરવૈયામાં ચોક્કસ 'રોજનું' (તારીખ) લખાય.</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "પેટાનોંધોના આધારે ખતવણી થયા બાદ ખાતાઓ બંધ કર્યા વગર માત્ર સરવાળા મૂકીને બનતું કાચું સરવૈયું એ ________ પદ્ધતિ કહેવાય. (સરવાળા, બાકી, મિશ્ર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સરવાળા (Total Method)<br><b>સમજૂતી:</b> સરવાળા પદ્ધતિમાં દરેક ખાતાની ઉધાર બાજુનો કુલ સરવાળો અને જમા બાજુનો કુલ સરવાળો સીધો જ કાચા સરવૈયામાં દર્શાવાય છે, બાકી શોધવામાં આવતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતાની બાકી ન કઢાય અને માત્ર બંને બાજુના કુલ ટોટલ મુકાય તેને 'ટોટલ મેથડ' (સરવાળા પદ્ધતિ) કહેવાય.</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "લેણીહૂંડી ખાતું એ ધંધાનું લેણું હોવાથી કાચા સરવૈયામાં હંમેશાં ________ બાકી ધરાવે છે. (ઉધાર, જમા, સરભર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર (Debit Balance)<br><b>સમજૂતી:</b> લેણીહૂંડી એ દેવાદાર પાસેથી સ્વીકારાયેલ દસ્તાવેજ છે જેના નાણાં ભવિષ્યમાં મળવાના છે. લેણું હોવાથી તેની સદાય ઉધાર બાકી જ હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'લે' પરથી લેણીહૂંડી અને લેણું = ઉધાર (Dr.), 'દે' પરથી દેવીહૂંડી અને દેવું = જમા (Cr.).</p></div>"
+      }
+    ]
   }
 };
