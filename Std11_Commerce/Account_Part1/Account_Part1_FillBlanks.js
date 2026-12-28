@@ -1097,5 +1097,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કરવામાં આવતી નથી (Not recorded)<br><b>સમજૂતી:</b> ઉધાર ખરીદી કે ઉધાર વેચાણમાં તાત્કાલિક રોકડ કે બેંકની કોઈ હેરફેર થતી નથી. તેની નોંધ ખરીદનોંધ કે વેચાણનોંધમાં થાય છે, રોકડમેળમાં બિલકુલ થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર વ્યવહારને રોકડમેળમાં 'નો એન્ટ્રી' (No Entry)!</p></div>"
       }
     ]
+  },
+  "8": {
+    "chapter": 8,
+    "chapter_name": "ખાસ આમનોંધ",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "ખાસ આમનોંધને અંગ્રેજીમાં ________ કહેવામાં આવે છે. (Sales Book, Journal Proper, Cash Book)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> Journal Proper<br>જે વ્યવહારો રોકડમેળ, ખરીદનોંધ, વેચાણનોંધ વગેરે અન્ય કોઈ ચોક્કસ પેટાનોંધમાં નોંધી શકાતા નથી, તે વ્યવહારો નોંધવા માટે વપરાતી ખાસ આમનોંધને અંગ્રેજીમાં <b>Journal Proper</b> કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાસ = Proper અને આમનોંધ = Journal → 'Journal Proper'!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "અન્ય કોઈ પેટાનોંધમાં ન નોંધાતા વ્યવહારો ________ માં નોંધવામાં આવે છે. (ખાસ આમનોંધ, ખરીદનોંધ, વેચાણનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>ખરીદનોંધમાં માત્ર માલની ઉધાર ખરીદી અને વેચાણનોંધમાં માત્ર માલનું ઉધાર વેચાણ નોંધાય છે; આ સિવાયના અન્ય ખાસ વ્યવહારો (જેમ કે ઘસારો, ઘાલખાધ, મિલકતની ઉધાર ખરીદી) <b>ખાસ આમનોંધ</b>માં નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેને બીજી કોઈ પેટાનોંધમાં જગ્યા ન મળે, તેને ખાસ આમનોંધમાં આશરો મળે!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "ખાસ આમનોંધનો નમૂનો ________ જેવો જ હોય છે. (રોકડમેળ, ખાતાવહી, આમનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આમનોંધ<br>ખાસ આમનોંધમાં પણ વ્યવહારોની નોંધ દ્વિનોંધી નામાપદ્ધતિ મુજબ ઉધાર અને જમા અસર આપીને બાબતજે સાથે કરવામાં આવે છે, તેથી તેનો નમૂનો સામાન્ય <b>આમનોંધ</b> જેવો જ હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામમાં જ 'આમનોંધ' છે, એટલે ફોર્મેટ પણ સામાન્ય આમનોંધ જેવું જ રહેશે!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "ખાસ આમનોંધના નમૂનામાં કુલ ________ ખાના હોય છે. (પાંચ, સાત, ચાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પાંચ<br>ખાસ આમનોંધનો નમૂનો સામાન્ય આમનોંધ જેવો હોવાથી તેમાં તારીખ, વિગત, ખા.પા., ઉધાર રકમ (₹) અને જમા રકમ (₹) એમ કુલ <b>પાંચ</b> ખાના હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તા-વિ-ખા-ઉ-જ = કુલ 5 ખાના (એક હાથની પાંચ આંગળીઓ જેટલા!)</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "ખાસ આમનોંધમાં તારીખ, વિગત, ખા.પા., ઉધાર રકમ અને ________ એમ પાંચ ખાના હોય છે. (બાકી રકમ, જમા રકમ, કુલ રકમ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા રકમ<br>દ્વિનોંધી નામાપદ્ધતિ મુજબ દરેક વ્યવહારની ઉધાર અને જમા બંને અસરો નોંધવી જરૂરી હોવાથી ચોથા ખાનામાં ઉધાર રકમ અને પાંચમા ખાનામાં <b>જમા રકમ</b> લખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં 'ઉધાર રકમ' આવે, ત્યાં પાંચમું ખાનું હંમેશા 'જમા રકમ' જ હોય!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "ચાલુ ધંધાના હિસાબો આગળ લઈ જવા માટે હિસાબી વર્ષની શરૂઆતમાં લખાતી નોંધને ________ કહેવામાં આવે છે. (આખર નોંધ, હવાલા નોંધ, શરૂઆતની આમનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> શરૂઆતની આમનોંધ<br>ગયા વર્ષના અંતે રહેલી મિલકતો, દેવા અને મૂડીની બાકીઓને નવા હિસાબી વર્ષની પ્રથમ તારીખે ચોપડે લાવવા માટે ખાસ આમનોંધમાં <b>શરૂઆતની આમનોંધ (Opening Entry)</b> લખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વર્ષની 'શરૂઆત' = 'શરૂઆતની આમનોંધ', વર્ષનો 'અંત' = 'આખર નોંધ'!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "શરૂઆતની આમનોંધમાં ધંધાની બધી મિલકતો ખાતે ________ કરવામાં આવે છે. (જમા, ઉધાર, બંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>મિલકતોની હંમેશા ઉધાર બાકી હોય છે. તેથી નવા વર્ષની શરૂઆતમાં બધી મિલકતોને ચોપડે લાવતી વખતે મિલકતો ખાતે <b>ઉધાર</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત (Assets) = હંમેશા ઉધાર બાકી (Debit Balance)!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "શરૂઆતની આમનોંધમાં ધંધાના બધા દેવા અને મૂડી ખાતે ________ કરવામાં આવે છે. (જમા, ઉધાર, રદ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ધંધાના દેવા (Liabilities) અને મૂડી (Capital) ની હંમેશા જમા બાકી હોય છે, તેથી શરૂઆતની આમનોંધમાં તે બધા ખાતે <b>જમા</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત ઉધાર, તો દેવા અને મૂડી હંમેશા જમા!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "શરૂઆતની આમનોંધમાં જો કુલ મિલકતો કરતાં કુલ દેવાં ઓછા હોય, તો તફાવતની રકમ ________ ખાતે જમા કરવામાં આવે છે. (ઉપાડ, પાઘડી, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br>હિસાબી સમીકરણ (મિલકતો = મૂડી + દેવાં) મુજબ જો મિલકતો વધુ અને દેવાં ઓછા હોય, તો બાકી રહેતો તફાવત (મિલકતો − દેવાં) ધંધાની <b>મૂડી (Capital)</b> ગણાય છે અને તે મૂડી ખાતે જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સૂત્ર યાદ રાખો: મૂડી = કુલ મિલકતો − કુલ દેવાં!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "મિલકતની ઉધાર ખરીદી ________ માં નોંધવામાં આવે છે. (ખરીદનોંધ, ખાસ આમનોંધ, રોકડમેળ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>ખરીદનોંધમાં માત્ર <b>માલ</b>ની ઉધાર ખરીદી જ નોંધાય છે અને રોકડમેળમાં માત્ર રોકડ વ્યવહારો નોંધાય છે. તેથી મિલકતની ઉધાર ખરીદી <b>ખાસ આમનોંધ</b>માં નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત + ઉધાર = સીધું ખાસ આમનોંધમાં!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "મિલકતની રોકડ ખરીદી ________ માં નોંધવામાં આવે છે. (રોકડમેળ, ખાસ આમનોંધ, ખરીદનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રોકડમેળ<br>વ્યવહાર માલનો હોય કે મિલકતનો, પરંતુ જો તે <b>રોકડમાં</b> થયો હોય તો તેની નોંધ હંમેશા <b>રોકડમેળ</b>માં જ થાય છે, ખાસ આમનોંધમાં નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં 'રોકડ' શબ્દ દેખાય, ત્યાં આંખ બંધ કરીને 'રોકડમેળ' પસંદ કરો!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "મિલકતનું ઉધાર વેચાણ ________ માં નોંધવામાં આવે છે. (વેચાણનોંધ, રોકડમેળ, ખાસ આમનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>વેચાણનોંધમાં માત્ર માલનું ઉધાર વેચાણ જ નોંધાય છે. મિલકતના ઉધાર વેચાણની નોંધ અન્ય કોઈ પેટાનોંધમાં થતી ન હોવાથી તે <b>ખાસ આમનોંધ</b>માં નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકતની ઉધાર ખરીદી હોય કે ઉધાર વેચાણ, બંનેનું સરનામું = ખાસ આમનોંધ!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "માલની ઉધાર ખરીદી ________ માં નોંધવામાં આવે છે. (ખાસ આમનોંધ, ખરીદનોંધ, ખરીદ પરત નોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદનોંધ<br>ધંધામાં ફરી વેચાણ માટે ખરીદેલ માલ (Goods) જો ઉધાર ખરીદાયો હોય, તો તેના માટે અલગ <b>ખરીદનોંધ (Purchase Book)</b> રાખવામાં આવતી હોવાથી તે ખાસ આમનોંધમાં નોંધાતો નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલ + ઉધાર ખરીદી = ખરીદનોંધ; મિલકત + ઉધાર ખરીદી = ખાસ આમનોંધ!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "માલિક અંગત વપરાશ માટે ધંધામાંથી માલ લઈ જાય, તો તેની નોંધ ________ માં થાય છે. (ખાસ આમનોંધ, વેચાણનોંધ, રોકડમેળ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>અંગત વપરાશ માટે માલ લઈ જવાથી તે વેચાણ ગણાતું નથી અને રોકડ પણ આવતી નથી; માલની આવી અન્ય રીતે થતી જાવક <b>ખાસ આમનોંધ</b>માં (ઉપાડ ખાતે ઉધાર તે ખરીદ ખાતે જમા) નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલની 'અન્ય રીતે જાવક' (ઉપાડ/ધર્માદા/જાહેરાત/આગ/ચોરી) = હંમેશા ખાસ આમનોંધ!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "ધર્માદામાં આપેલ માલ કે જાહેરાતમાં નમૂના તરીકે વહેંચેલ માલની નોંધ ખાસ આમનોંધમાં ________ ખાતે જમા કરીને થાય છે. (વેચાણ, નુકસાન, ખરીદ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખરીદ<br>ધર્માદા કે જાહેરાત માટે આપેલ માલ વેચાણ નથી પરંતુ ખરીદેલા માલમાંથી પડતર કિંમતે જતો હોવાથી તેટલી રકમથી ખરીદી ઘટે છે; તેથી ખાસ આમનોંધમાં <b>ખરીદ</b> ખાતે જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ સિવાય માલ ધંધામાંથી ગમે તે રીતે જાય → 'તે ખરીદ ખાતે જમા'!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "આગમાં નાશ પામેલ માલની નોંધ ________ માં કરવામાં આવે છે. (વેચાણ પરત નોંધ, ખાસ આમનોંધ, ખરીદનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>આગમાં નાશ પામેલ માલ એ બિન-રોકડ નુકસાન અને માલની અન્ય રીતે જાવક છે. તેના માટે કોઈ અલગ પેટાનોંધ ન હોવાથી તેની નોંધ <b>ખાસ આમનોંધ</b>માં થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આગ, અકસ્માત કે ચોરીથી ગયેલ માલ → સીધો ખાસ આમનોંધમાં નોંધો!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "આગથી નાશ પામેલ માલ અંગે વીમા કંપનીએ દાવો મંજૂર કર્યો હોય, તો ________ ખાતે ઉધાર થાય છે. (વીમા કંપની, ખરીદ, વેચાણ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વીમા કંપની<br>વીમા કંપની દાવો મંજૂર કરે ત્યારે તેટલી રકમ ધંધા માટે લેણું (દેવાદાર) બને છે; તેથી ખાસ આમનોંધમાં મંજૂર દાવાની રકમથી <b>વીમા કંપની</b> ખાતે ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દાવો મંજૂર = લેણું ઊભું થયું → વીમા કંપની ખાતે ઉધાર (રકમ મળશે ત્યારે રોકડ/બેંક ઉધાર)!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "દેવાદાર પાસેથી વસૂલ ન થઈ શકે તેવી રકમ એટલે કે ઘાલખાધ (Bad Debts) માંડી વાળવાની નોંધ ________ માં થાય છે. (રોકડમેળ, વેચાણનોંધ, ખાસ આમનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>ઘાલખાધ એ બિન-રોકડ નુકસાન છે, તેમાં રોકડની કોઈ લેવડ-દેવડ થતી નથી. તેથી ઘાલખાધ માંડી વાળવાની નોંધ <b>ખાસ આમનોંધ</b>માં કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પૈસા ડૂબ્યા (ઘાલખાધ) = રોકડ નથી ગઈ/આવી → ખાસ આમનોંધ!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ઘાલખાધ (Bad Debts) માંડી વાળતી વખતે ખાસ આમનોંધમાં દેવાદાર ખાતે ________ કરવામાં આવે છે. (ઉધાર, જમા, ફેરબદલ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ઘાલખાધ ધંધાનું નુકસાન હોવાથી ઘાલખાધ ખાતે ઉધાર થાય છે અને તેટલી રકમથી દેવાદાર (લેણું) ઘટે છે, તેથી જે તે દેવાદાર ખાતે <b>જમા</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધ ગોખી લો: ઘાલખાધ ખાતે ઉધાર ... તે દેવાદાર ખાતે જમા!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "મિલકત પરનો ઘસારો (Depreciation) એ ________ પ્રકારનો વ્યવહાર હોવાથી ખાસ આમનોંધમાં નોંધાય છે. (બિન-રોકડ, રોકડ, ખરીદ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બિન-રોકડ<br>ઘસારો ગણવાથી મિલકતની કિંમત ઘટે છે અને તે ધંધાનો ખર્ચ ગણાય છે, પરંતુ તેના માટે કોઈ રોકડ ચૂકવવી પડતી નથી. તેથી તે <b>બિન-રોકડ (Non-Cash)</b> વ્યવહાર હોવાથી ખાસ આમનોંધમાં નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘસારો = ખર્ચ ખરો પણ ખિસ્સામાંથી રોકડ ન જાય (બિન-રોકડ) → ખાસ આમનોંધ!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "વર્ષના અંતે માલ અને ઉપજ-ખર્ચના ખાતા બંધ કરી વેપાર ખાતે કે નફા-નુકસાન ખાતે લઈ જવા માટે લખાતી નોંધોને ________ કહેવામાં આવે છે. (શરૂઆતની નોંધો, ભૂલ સુધારણા નોંધો, આખર નોંધો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આખર નોંધો<br>હિસાબી વર્ષના અંતે વાર્ષિક હિસાબો તૈયાર કરવા માટે ખરીદ, વેચાણ, ખર્ચ અને આવકના ખાતા બંધ કરવા ખાસ આમનોંધમાં જે નોંધો લખાય છે તેને <b>આખર નોંધો (Closing Entries)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતું 'બંધ' કરવાની નોંધ = 'આખર નોંધ' (Closing Entry)!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "ખરીદ ખાતું અને વેચાણ ખાતું વર્ષના અંતે બંધ કરી ________ ખાતે લઈ જવામાં આવે છે. (પાકા સરવૈયા, વેપાર, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વેપાર<br>ખરીદ અને વેચાણ એ માલને લગતા ખાતા છે. કાચો નફો કે કાચી ખોટ જાણવા માટે માલને લગતા બધા ખાતા વર્ષના અંતે <b>વેપાર ખાતે (Trading Account)</b> બંધ કરી લઈ જવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલને લગતા ખાતા → વેપાર ખાતે; ઓફિસ/વેચાણ ખર્ચા → નફા-નુકસાન ખાતે!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "વેપાર ખાતું બંધ કરી મળતો કાચો નફો (Gross Profit) ________ ખાતે લઈ જવામાં આવે છે. (નફા-નુકસાન, મૂડી, રોકડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> નફા-નુકસાન<br>વેપાર ખાતું બંધ કરીને શોધાયેલો કાચો નફો (અથવા કાચી ખોટ) આગળ ચોખ્ખો નફો શોધવા માટે <b>નફા-નુકસાન ખાતે (Profit &amp; Loss Account)</b> લઈ જવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ક્રમ યાદ રાખો: વેપાર ખાતું → (કાચો નફો) → નફા-નુકસાન ખાતું → (ચોખ્ખો નફો) → મૂડી ખાતું!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "નફા-નુકસાન ખાતું બંધ કરી મળતો ચોખ્ખો નફો ________ ખાતે જમા કરવામાં આવે છે. (વેપાર, ઉપાડ, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br>ધંધાનો ચોખ્ખો નફો માલિકનો હક હોવાથી તેનાથી માલિકની મૂડીમાં વધારો થાય છે; તેથી નફા-નુકસાન ખાતું બંધ કરી ચોખ્ખો નફો <b>મૂડી</b> ખાતે જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચોખ્ખો નફો → મૂડીમાં ઉમેરાય (જમા); ચોખ્ખી ખોટ → મૂડીમાંથી બાદ થાય (ઉધાર)!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "ચૂકવવાના બાકી ખર્ચા અને અગાઉથી ચૂકવેલ ખર્ચા માટે વર્ષના અંતે લખાતી નોંધોને ________ કહેવામાં આવે છે. (શરૂઆતની નોંધો, હવાલા નોંધો, ફેરબદલી નોંધો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> હવાલા નોંધો<br>ચાલુ વર્ષની સાચી આર્થિક સ્થિતિ અને સાચો નફો જાણવા માટે બાકી ખર્ચા, અગાઉથી ચૂકવેલ ખર્ચા, મળવાની બાકી આવક વગેરે માટે વર્ષના અંતે લખાતી નોંધોને <b>હવાલા નોંધો (Adjustment Entries)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાકી હોય કે અગાઉથી હોય, સરખું (Adjust) કરવા લખાતી નોંધ = 'હવાલા નોંધ'!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "એક ખાતાની રકમ બીજા ખાતામાં લઈ જવા માટે લખાતી નોંધને ________ કહેવામાં આવે છે. (ખાતાની ફેરબદલી નોંધ, આખર નોંધ, શરૂઆતની નોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાતાની ફેરબદલી નોંધ<br>દા.ત., ઉપાડ ખાતાની રકમ મૂડી ખાતે લઈ જવી અથવા એક જ વ્યક્તિ દેવાદાર અને લેણદાર બંને હોય ત્યારે સરભર કરવી — આ પ્રકારની નોંધને <b>ખાતાની ફેરબદલી નોંધ (Transfer Entry)</b> કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક ખાતેથી બીજા ખાતે રકમ ટ્રાન્સફર (Transfer) = 'ખાતાની ફેરબદલી નોંધ'!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "હિસાબો લખતી વખતે થયેલી ભૂલને સુધારવા માટે લખાતી નોંધને ________ કહેવામાં આવે છે. (હવાલા નોંધ, આખર નોંધ, ભૂલ સુધારણા નોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ભૂલ સુધારણા નોંધ<br>નામાના ચોપડે છેકછાક કરવાની મનાઈ હોય છે. તેથી હિસાબી ભૂલને સુધારવા માટે ખાસ આમનોંધમાં જે નવી નોંધ લખવામાં આવે છે તેને <b>ભૂલ સુધારણા નોંધ (Rectification Entry)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામામાં રબર કે વ્હાઈટનર ન ચાલે, ભૂલ સુધારવા માત્ર 'ભૂલ સુધારણા નોંધ' જ ચાલે!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "આખર માલના સ્ટોક (Closing Stock) ની નોંધ ________ માં કરવામાં આવે છે. (રોકડમેળ, ખાસ આમનોંધ, વેચાણનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખાસ આમનોંધ<br>આખર માલનો સ્ટોક વર્ષના અંતે વધેલો માલ દર્શાવે છે, જેને હવાલા નોંધ તરીકે <b>ખાસ આમનોંધ</b>માં (આખર સ્ટોક ખાતે ઉધાર તે વેપાર ખાતે જમા) નોંધવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બધી જ હવાલા નોંધોનું ઘર એક જ છે — 'ખાસ આમનોંધ'!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "ઘસારાની હવાલા નોંધમાં ________ ખાતે ઉધાર અને જે તે મિલકત ખાતે જમા થાય છે. (ઘસારા, ખરીદ, રોકડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઘસારા<br>ઉપજ-ખર્ચ ખાતાના નિયમ (ખર્ચ કે નુકસાન ઉધારો) મુજબ ઘસારો ધંધાનો ખર્ચ હોવાથી <b>ઘસારા</b> ખાતે ઉધાર થાય છે અને મિલકતની કિંમત ઘટતી હોવાથી મિલકત ખાતે જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સૂત્ર: ઘસારા ખાતે ઉધાર ... તે મિલકત ખાતે જમા!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "ઉપાડ પર વ્યાજની હવાલા નોંધમાં ________ ખાતે ઉધાર કરવામાં આવે છે. (મૂડી, વ્યાજ, ઉપાડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉપાડ<br>ઉપાડ પર વ્યાજ ધંધાની આવક (તેથી ઉપાડ પર વ્યાજ ખાતે જમા) છે અને માલિક માટે ખર્ચ/દેવું હોવાથી <b>ઉપાડ</b> ખાતે ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપાડ પર વ્યાજ → ઉપાડ ઉધાર; મૂડી પર વ્યાજ → મૂડી જમા (એકબીજાથી ઊલટું)!</p></div>"
+      }
+    ]
   }
 };
