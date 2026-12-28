@@ -626,5 +626,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> આવક પૂરતી CGST અને SGST<br><b>સમજૂતી:</b> રાજ્યની અંદર ખરીદી વખતે કેન્દ્ર (CGST) અને રાજ્ય (SGST) નો કર અડધો-અડધ લાગે છે. ખરીદી પર ચૂકવેલો GST 'આવક પૂરતી' (Input GST) તરીકે ઉધારાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી = આવક પૂરતી (Input) ઉધાર; વેચાણ = જાવક પૂરતી (Output) જમા; રાજ્યની અંદર = CGST + SGST!</p></div>"
       }
     ]
+  },
+  "5": {
+    "chapter": 5,
+    "chapter_name": "હિસાબી સમીકરણ અને ધંધાના વ્યવહારો",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "હિસાબી સમીકરણનું મૂળ સૂત્ર ________ છે. (A = C + L, A = C - L, C = A + L)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> A = C + L<br><b>સમજૂતી:</b> ધંધાની કુલ મિલકતો (Assets) હંમેશા ધંધાની મૂડી (Capital) અને બાહ્ય દેવા (Liabilities) ના સરવાળા બરાબર હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો 'A = C + L' એટલે કે મિલકતો = મૂડી + દેવા (ધંધાના તમામ સાધનો = માલિકનો હિસ્સો + બહારનાનો હિસ્સો).</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "ધંધાના અલગ અસ્તિત્વની ધારણા (Separate Entity Concept) મુજબ માલિકની મૂડી એ ધંધાનું ________ ગણાય છે. (મિલકત, દેવું, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવું<br><b>સમજૂતી:</b> હિસાબી દૃષ્ટિએ માલિક અને ધંધો બંને અલગ વ્યક્તિ ગણાય છે, તેથી માલિકે ધંધામાં રોકેલી મૂડી ધંધા માટે આંતરિક દેવું ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિકના પૈસા પણ ધંધાએ પાછા આપવા પડે, એટલે મૂડી = આંતરિક દેવું!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "હિસાબી સમીકરણ એ ________ નામાપદ્ધતિના સિદ્ધાંત પર આધારિત છે. (એકનોંધી, દ્વિનોંધી, રોકડ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દ્વિનોંધી<br><b>સમજૂતી:</b> દરેક ધંધાકીય વ્યવહારની બેવડી અસર (ઉધાર અને જમા) થાય છે, જેના કારણે હિસાબી સમીકરણની બંને બાજુ હંમેશા સંતુલિત રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેવડી અસર = સમીકરણની બંને બાજુ સરખી = દ્વિનોંધી નામાપદ્ધતિ!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "હિસાબી સમીકરણ A = C + L માં 'C' એટલે ________. (રોકડ (Cash), મૂડી (Capital), લેણદારો (Creditors))",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી (Capital)<br><b>સમજૂતી:</b> A એટલે Assets (મિલકતો), C એટલે Capital (મૂડી) અને L એટલે Liabilities (દેવા).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): A = Assets (મિલકતો), C = Capital (મૂડી), L = Liabilities (દેવા) — આ ત્રણ અક્ષરો ક્યારેય ન ભૂલવા!</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "હિસાબી સમીકરણ A = C + L માં 'L' એટલે ________. (દેવા (Liabilities), ખોટ (Loss), લોન (Loan))",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવા (Liabilities)<br><b>સમજૂતી:</b> 'L' એ ધંધાના તમામ બાહ્ય દેવા જેવા કે લેણદારો, બેંક લોન, ચૂકવવાના બાકી ખર્ચા વગેરેનું પ્રતિનિધિત્વ કરે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): L એટલે Liabilities — ધંધાએ બહારના લોકોને ચૂકવવાની કુલ રકમ!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "જો ધંધાની કુલ મિલકતો ₹1,50,000 અને કુલ દેવા ₹50,000 હોય, તો મૂડી ________ હોય. (₹1,00,000, ₹2,00,000, ₹50,000)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ₹1,00,000<br><b>સમજૂતી:</b> સૂત્ર C = A - L મુજબ, મૂડી = ₹1,50,000 - ₹50,000 = ₹1,00,000.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી શોધવી હોય તો મિલકતોમાંથી દેવા બાદ કરો (C = A - L).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "જો ધંધાની મૂડી ₹80,000 અને દેવા ₹40,000 હોય, તો કુલ મિલકતો ________ થાય. (₹40,000, ₹1,20,000, ₹80,000)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ₹1,20,000<br><b>સમજૂતી:</b> સૂત્ર A = C + L મુજબ, મિલકતો = ₹80,000 + ₹40,000 = ₹1,20,000.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકતો શોધવી હોય તો મૂડી અને દેવાનો સીધો સરવાળો કરો (A = C + L).</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "જો કુલ મિલકતો ₹2,00,000 અને મૂડી ₹1,20,000 હોય, તો કુલ દેવા ________ હોય. (₹3,20,000, ₹80,000, ₹1,20,000)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ₹80,000<br><b>સમજૂતી:</b> સૂત્ર L = A - C મુજબ, દેવા = ₹2,00,000 - ₹1,20,000 = ₹80,000.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેવા શોધવા હોય તો મિલકતોમાંથી મૂડી બાદ કરો (L = A - C).</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "માલિક રોકડ લાવીને ધંધો શરૂ કરે ત્યારે રોકડ અને ________ બંનેમાં વધારો થાય છે. (દેવા, મૂડી, ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> ધંધામાં રોકડ આવવાથી મિલકત (રોકડ) વધે છે અને માલિકે રકમ રોકી હોવાથી મૂડી (C) માં પણ તેટલો જ વધારો થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધંધો શરૂ = A (+રોકડ) = C (+મૂડી) + L (0).</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "ઉધાર માલ ખરીદવાથી સ્ટોક (મિલકત) અને ________ માં વધારો થાય છે. (દેવાદારો, લેણદારો, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> લેણદારો<br><b>સમજૂતી:</b> ઉધાર ખરીદીથી ધંધામાં માલનો સ્ટોક વધે છે અને ભવિષ્યમાં રકમ ચૂકવવાની હોવાથી લેણદારો (દેવું) પણ વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર ખરીદી = A (+સ્ટોક) અને L (+લેણદારો) — બંને બાજુ સરખો વધારો!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "રોકડેથી યંત્ર ખરીદવાથી ધંધાની કુલ મિલકતોમાં ________ થાય છે. (વધારો, ઘટાડો, કોઈ ફેરફાર ન)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કોઈ ફેરફાર ન<br><b>સમજૂતી:</b> એક મિલકત (યંત્ર) વધે છે અને બીજી મિલકત (રોકડ) તેટલી જ રકમથી ઘટે છે, તેથી કુલ મિલકતો અપરિવર્તિત રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડેથી મિલકત ખરીદો = એક ખિસ્સામાંથી પૈસા બીજા ખિસ્સામાં (+યંત્ર -રોકડ = કુલ 0 ફેરફાર).</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "રોકડ આવક (જેવી કે મળેલ કમિશન) થવાથી રોકડ અને ________ બંનેમાં વધારો થાય છે. (દેવા, મૂડી, સ્ટોક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> આવક થવાથી નફો વધે છે અને નફા પર માલિકનો હક્ક હોવાથી આવક હંમેશા મૂડીમાં ઉમેરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આવક = મૂડી વધે (+), ખર્ચ = મૂડી ઘટે (-). આ ગોલ્ડન નિયમ હંમેશા યાદ રાખો!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "ખર્ચ (જેવો કે ચૂકવેલ પગાર) થવાથી રોકડ અને ________ બંનેમાં ઘટાડો થાય છે. (દેવા, મૂડી, દેવાદારો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> પગાર ચૂકવવાથી રોકડ (મિલકત) ઘટે છે અને ખર્ચના કારણે નફો ઘટતો હોવાથી મૂડીમાંથી બાદ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ ખર્ચ = A (-રોકડ) અને C (-ખર્ચ/મૂડી).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "માલિક અંગત વપરાશ માટે ધંધામાંથી રોકડ ઉપાડે ત્યારે રોકડ અને ________ માં ઘટાડો થાય છે. (લેણદારો, મૂડી, દેવાદારો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> અંગત ઉપાડ (Drawings) થી ધંધાની રોકડ ઘટે છે અને માલિકનું ધંધા પરનું લેણું એટલે કે મૂડી પણ ઘટે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપાડ એ મૂડીનો વિરોધી છે — એટલે ઉપાડ થતાં જ મૂડીમાંથી બાદ!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "₹10,000 નો માલ ₹12,000 માં રોકડેથી વેચવાથી મૂડીમાં ________ નો વધારો થાય છે. (₹12,000, ₹10,000, ₹2,000)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ₹2,000<br><b>સમજૂતી:</b> સ્ટોક ₹10,000 ઘટે, રોકડ ₹12,000 વધે અને બંનેનો તફાવત એટલે કે ₹2,000 નફો મૂડીમાં ઉમેરાય.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફો = વેચાણ કિંમત - પડતર કિંમત (12,000 - 10,000 = +₹2,000 મૂડીમાં).</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "₹15,000 નો માલ ₹13,000 માં રોકડેથી વેચવાથી મૂડીમાં ________ નો ઘટાડો થાય છે. (₹2,000, ₹13,000, ₹15,000)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ₹2,000<br><b>સમજૂતી:</b> અહીં પડતર કિંમત ₹15,000 કરતાં વેચાણ કિંમત ₹13,000 ઓછી હોવાથી ₹2,000 નુકસાન થાય છે, જે મૂડીમાંથી બાદ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખોટ = પડતર - વેચાણ (15,000 - 13,000 = -₹2,000 મૂડીમાંથી બાદ).</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "લેણદારને રોકડ ચૂકવવાથી રોકડ અને ________ બંનેમાં ઘટાડો થાય છે. (દેવાદારો, મૂડી, લેણદારો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> લેણદારો<br><b>સમજૂતી:</b> લેણદારને નાણાં ચૂકવતાં રોકડ (મિલકત) ઘટે છે અને સામે લેણદારનું દેવું (Liabilities) પણ ઘટે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેવું ચૂકવ્યું = A (-રોકડ) અને L (-લેણદારો) — બંને બાજુ સરખો ઘટાડો!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "દેવાદાર પાસેથી રોકડ મળવાથી કુલ મિલકતો પર ________ અસર થાય છે. (વધારાની, ઘટાડાની, કોઈ નહીં)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> કોઈ નહીં<br><b>સમજૂતી:</b> રોકડ (મિલકત) વધે છે અને દેવાદાર (મિલકત) તેટલી જ રકમથી ઘટે છે, તેથી કુલ મિલકતોની રકમ યથાવત્ રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેવાદાર પાસેથી વસૂલાત = +રોકડ, -દેવાદાર = કુલ મિલકત પર શૂન્ય અસર!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ચૂકવવાનો બાકી ખર્ચ (Outstanding Expense) એ હિસાબી સમીકરણમાં ________ તરીકે દર્શાવાય છે. (મિલકત, દેવું, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવું<br><b>સમજૂતી:</b> ખર્ચ થઈ ગયો હોવાથી મૂડીમાંથી બાદ થાય છે અને હજુ ચૂકવવાનો બાકી હોવાથી ધંધાની જવાબદારી એટલે કે દેવા (L) માં ઉમેરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ચૂકવવાનું બાકી' એટલે જવાબદારી = C (-ખર્ચ) અને L (+બાકી ખર્ચ).</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "અગાઉથી ચૂકવેલ ખર્ચ (Prepaid Expense) એ હિસાબી સમીકરણમાં ________ તરીકે દર્શાવાય છે. (દેવું, મિલકત, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મિલકત<br><b>સમજૂતી:</b> અગાઉથી ચૂકવેલ ખર્ચનો લાભ ભવિષ્યમાં મળવાનો હોવાથી તે ધંધાનું લેણું એટલે કે મિલકત ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અગાઉથી ચૂકવેલ' = -રોકડ અને +અગાઉથી ચૂકવેલ ખર્ચ (મિલકત બાજુ જ).</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "મળવાની બાકી આવક (Accrued Income) એ હિસાબી સમીકરણમાં ________ માં ઉમેરાય છે. (મિલકત અને મૂડી, ફક્ત દેવા, મૂડી અને દેવા)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મિલકત અને મૂડી<br><b>સમજૂતી:</b> આવક કમાઈ લીધી હોવાથી મૂડી (C) વધે છે અને રકમ મળવાની બાકી હોવાથી તે લેણા તરીકે મિલકત (A) માં ઉમેરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મળવાની બાકી આવક' = A (+લેણું/મિલકત) અને C (+આવક/મૂડી).</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "અગાઉથી મળેલી આવક (Unearned Income) એ હિસાબી સમીકરણમાં ________ તરીકે નોંધાય છે. (મિલકત, મૂડી, દેવું)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવું<br><b>સમજૂતી:</b> સેવા આપ્યા વિના અગાઉથી નાણાં મળ્યા હોવાથી રોકડ વધે છે અને સામે સેવા આપવાની જવાબદારી એટલે કે દેવું (L) ઊભું થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અગાઉથી મળેલ' = A (+રોકડ) અને L (+અગાઉથી મળેલ આવક/દેવું).</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "મિલકત પર ઘસારો (Depreciation) ગણવાથી મિલકત અને ________ બંનેમાં ઘટાડો થાય છે. (દેવા, મૂડી, દેવાદારો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> ઘસારાના કારણે મિલકતની કિંમત ઘટે છે અને તે બિન-રોકડ ખર્ચ હોવાથી મૂડીમાંથી બાદ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘસારો = A (-મિલકત) અને C (-ખર્ચ/મૂડી), રોકડ પર કોઈ અસર નહીં!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "મૂડી પર વ્યાજ ગણવાથી કુલ મૂડી પર ________ અસર થાય છે. (વધારાની, ઘટાડાની, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> શૂન્ય<br><b>સમજૂતી:</b> મૂડી પર વ્યાજ ધંધા માટે ખર્ચ હોવાથી મૂડીમાંથી બાદ થાય છે અને માલિકને ચૂકવવાનું હોવાથી મૂડીમાં જ ઉમેરાય છે, તેથી કુલ અસર શૂન્ય રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી પર વ્યાજ = (+મૂડી) અને (-મૂડી) = કુલ પરિણામ શૂન્ય (0)!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "બેંકમાંથી લોન લેવાથી રોકડ/બેંક સિલક અને ________ બંનેમાં વધારો થાય છે. (મૂડી, દેવા, ખર્ચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવા<br><b>સમજૂતી:</b> લોન લેવાથી ધંધામાં રોકડ/બેંક સિલક (મિલકત) વધે છે અને સામે બેંક લોન રૂપે બાહ્ય દેવું (L) વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક લોન = A (+રોકડ/બેંક) અને L (+બેંક લોન).</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ઉધાર વેચાણ કરવાથી સ્ટોકમાં ઘટાડો અને ________ માં વધારો થાય છે. (લેણદારો, દેવાદારો, મૂડી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> દેવાદારો<br><b>સમજૂતી:</b> ગ્રાહકને ઉધાર માલ વેચવાથી સ્ટોક ઘટે છે અને ગ્રાહક પાસેથી રકમ લેવાની હોવાથી દેવાદારો (મિલકત) વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર વેચાણ = -સ્ટોક, +દેવાદારો (અને નફો/ખોટ હોય તો મૂડીમાં +/-).</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "દરેક ધંધાકીય વ્યવહારની હિસાબી સમીકરણની બંને બાજુએ ________ અસર થાય છે. (અસમાન, સમાન, વિરુદ્ધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સમાન<br><b>સમજૂતી:</b> કોઈ પણ વ્યવહાર પછી પણ કુલ મિલકતો હંમેશા મૂડી અને દેવાના સરવાળા જેટલી જ રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્રાજવાના બંને પલ્લા હંમેશા સરખા — ડાબી બાજુ (A) = જમણી બાજુ (C + L).</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "માલિક વધારાની મૂડી તરીકે ફર્નિચર લાવે ત્યારે મિલકત (ફર્નિચર) અને ________ માં વધારો થાય છે. (દેવા, મૂડી, આવક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> મૂડી<br><b>સમજૂતી:</b> માલિક રોકડ ઉપરાંત કોઈ પણ મિલકત ધંધામાં લાવે તો તે મિલકત વધે છે અને સામે મૂડી (C) માં તેટલો જ વધારો થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિક જે પણ લાવે (રોકડ, માલ કે મિલકત) = A (+) અને C (+).</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "બેંક ખાતું ખોલાવી રોકડ બેંકમાં ભરવાથી કુલ મિલકતોની રકમ ________ રહે છે. (બમણી, અપરિવર્તિત, અડધી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> અપરિવર્તિત<br><b>સમજૂતી:</b> રોકડ સિલક ઘટે છે અને બેંક સિલક તેટલી જ રકમથી વધે છે; બંને મિલકતો જ હોવાથી કુલ સરવાળો બદલાતો નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકમાં રોકડ ભરી = -રોકડ, +બેંક (મિલકતનું માત્ર સ્વરૂપ બદલાય છે, કુલ રકમ નહીં).</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "પાકું સરવૈયું (Balance Sheet) એ હિસાબી સમીકરણનું ________ સ્વરૂપ છે. (આમનોંધ, પત્રક, ખાતાવહી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પત્રક<br><b>સમજૂતી:</b> પાકા સરવૈયામાં એક બાજુ મૂડી અને દેવા (C + L) અને બીજી બાજુ મિલકતો (A) દર્શાવીને હિસાબી સમીકરણ પત્રક સ્વરૂપે રજૂ કરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાકું સરવૈયું = ખાતું નહીં પણ પત્રક! જેમાં ડાબી બાજુ C+L અને જમણી બાજુ A.</p></div>"
+      }
+    ]
   }
 };
