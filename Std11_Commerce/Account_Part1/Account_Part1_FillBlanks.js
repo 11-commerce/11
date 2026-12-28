@@ -1254,5 +1254,162 @@ var Std11_Com_Account_Part1_FillBlanks = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉપાડ<br>ઉપાડ પર વ્યાજ ધંધાની આવક (તેથી ઉપાડ પર વ્યાજ ખાતે જમા) છે અને માલિક માટે ખર્ચ/દેવું હોવાથી <b>ઉપાડ</b> ખાતે ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપાડ પર વ્યાજ → ઉપાડ ઉધાર; મૂડી પર વ્યાજ → મૂડી જમા (એકબીજાથી ઊલટું)!</p></div>"
       }
     ]
+  },
+  "9": {
+    "chapter": 9,
+    "chapter_name": "ખાતાવહી - ખતવણી",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "ખાતાવહીને નામાનો ________ ચોપડો કહેવામાં આવે છે. (કાચો, પ્રધાન, સહાયક)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પ્રધાન<br>ખાતાવહી (Ledger) એ દ્વિનોંધી નામાપદ્ધતિનો સૌથી મહત્ત્વનો અને મુખ્ય (પ્રધાન) ચોપડો છે. તેમાં તમામ વ્યવહારોનું વર્ગીકરણ કરીને દરેક ખાતાની સાચી સ્થિતિ અને બાકી જાણી શકાય છે, તેથી તેને 'ચોપડાઓનો રાજા' પણ કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધ = મૂળ ચોપડો (પ્રાથમિક), ખાતાવહી = પ્રધાન ચોપડો (મુખ્ય / રાજા).</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "આમનોંધ કે પેટાનોંધ પરથી ખાતાવહીમાં જે-તે ખાતામાં નોંધ કરવાની પ્રક્રિયાને ________ કહેવાય છે. (ખતવણી, સરવૈયું, બાકી કાઢવી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખતવણી<br>આમનોંધ (Journal) કે પેટાનોંધોમાં નોંધાયેલા આર્થિક વ્યવહારોને ખાતાવહીમાં સંબંધિત ખાતાની ઉધાર કે જમા બાજુએ લખવાની પ્રક્રિયાને ખતવણી (Posting) કહેવામાં આવે છે. આ પ્રક્રિયા વર્ગીકરણના તબક્કા તરીકે ઓળખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધમાંથી ખાતામાં 'ખસેડીને લખવું' એટલે જ ખતવણી (Posting)!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "અંગ્રેજી મૂળાક્ષર ________ આકારનું ખાતું સૌથી વધુ પ્રચલિત છે. (L, S, T)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> T<br>ખાતાવહીમાં સામાન્ય રીતે ખાતાની રચના અંગ્રેજી અક્ષર 'T' જેવી હોય છે, જેમાં વચ્ચે ઊભી રેખા દ્વારા ડાબી (ઉધાર) અને જમણી (જમા) એમ બે બાજુઓ અલગ પાડવામાં આવે છે. આથી તેને T-આકારનું ખાતું (T-form Account) કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતું = 'T' ફોર્મ (ઉપર નામ, ડાબે ઉધાર, જમણે જમા).</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "ખાતાવહીમાં એક ખાતાની કુલ ________ બાજુઓ હોય છે. (બે, ત્રણ, ચાર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બે<br>દ્વિનોંધી નામાપદ્ધતિ મુજબ ખાતાવહીના દરેક ખાતાને બે બાજુઓ હોય છે: ડાબી બાજુ એટલે ઉધાર (Debit) બાજુ અને જમણી બાજુ એટલે જમા (Credit) બાજુ.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દ્વિનોંધી = 2 બાજુઓ (ઉધાર અને જમા).</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "ખાતાવહીમાં ખાતાની ડાબી બાજુને ________ બાજુ કહેવામાં આવે છે. (જમા, ઉધાર, વિગત)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>ખાતાના T-નમૂનામાં ડાબી બાજુએ 'ઉ.' એટલે કે ઉધાર બાજુ (Debit Side - Dr.) દર્શાવવામાં આવે છે. આ બાજુએ ખાતામાં ઉધાર થયેલા વ્યવહારોની ખતવણી થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ડા-ઉ યાદ રાખો: ડાબી બાજુ = ઉધાર (Left = Debit).</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "ખાતાવહીમાં ખાતાની જમણી બાજુને ________ બાજુ કહેવામાં આવે છે. (ઉધાર, જમા, તારીખ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ખાતાના T-નમૂનામાં જમણી બાજુએ 'જ.' એટલે કે જમા બાજુ (Credit Side - Cr.) દર્શાવવામાં આવે છે. આ બાજુએ ખાતામાં જમા થયેલા વ્યવહારોની ખતવણી થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ-જ યાદ રાખો: જમણી બાજુ = જમા (Right = Credit).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "ખાતાવહીમાં એક ખાતામાં કુલ ________ ખાના હોય છે. (6, 8, 10)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> 8<br>ખાતાવહીમાં ઉધાર બાજુએ 4 ખાના (તારીખ, વિગત, નોં.પા., રકમ) અને જમા બાજુએ 4 ખાના (તારીખ, વિગત, નોં.પા., રકમ) મળીને કુલ 8 ખાના (Columns) હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 4 ઉધાર + 4 જમા = કુલ 8 ખાના (આમનોંધમાં 5 ખાના હોય છે).</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "ખાતાવહીમાં ઉધાર અને જમા બંને બાજુએ ________ ખાના હોય છે. (ત્રણ, ચાર, પાંચ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ચાર<br>ખાતાવહીના નમૂનામાં ઉધાર અને જમા બંને બાજુએ સમાન રીતે 4-4 ખાના હોય છે: (1) તારીખ, (2) વિગત, (3) નોં.પા. (નોંધ પાના નંબર) અને (4) રકમ (₹).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તા-વિ-નોં-ર (તારીખ, વિગત, નોં.પા., રકમ) = દરેક બાજુ 4 ખાના.</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "ખાતાવહીના નમૂનામાં આમનોંધનો પાના નંબર લખવા માટે ________ નું ખાનું હોય છે. (ખા.પા., નોં.પા., બિલ નં.)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> નોં.પા.<br>ખાતાવહીમાં ખતવણી કરતી વખતે તે વ્યવહાર આમનોંધ કે પેટાનોંધના કયા પાના પરથી લાવ્યા છીએ તે દર્શાવવા માટે નોં.પા. (નોંધ પાના નંબર / Journal Folio - J.F.) નું ખાનું વપરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતાવહીમાં 'નોં.પા.' આવે અને આમનોંધમાં 'ખા.પા.' આવે (બંને એકબીજાથી ઊલટાં!).</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "આમનોંધના નમૂનામાં ખાતાવહીનો પાના નંબર લખવા માટે ________ નું ખાનું હોય છે. (નોં.પા., ખા.પા., વાઉચર નં.)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ખા.પા.<br>આમનોંધ કે પેટાનોંધ પરથી ખાતાવહીમાં ખતવણી કર્યા બાદ, તે ખાતું ખાતાવહીના કયા પાના પર આવેલું છે તેનો સંદર્ભ નંબર ખા.પા. (ખાતાવહી પાના નંબર / Ledger Folio - L.F.) ના ખાનામાં લખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધમાં ખાતું શોધવા 'ખા.પા.' (L.F.) અને ખાતામાં નોંધ શોધવા 'નોં.પા.' (J.F.).</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ખાતાવહીની શરૂઆતમાં આપેલી ખાતાઓની યાદીને ________ કહેવામાં આવે છે. (ઇન્ડેક્સ, કાચું સરવૈયું, પેટાનોંધ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઇન્ડેક્સ<br>ખાતાવહીમાં કોઈ પણ ખાતું ઝડપથી શોધી શકાય તે માટે ચોપડાની શરૂઆતમાં ખાતાના નામ અને તેના પાના નંબરની યાદી આપવામાં આવે છે, જેને અનુક્રમણિકા અથવા ઇન્ડેક્સ (Index) કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પુસ્તકમાં જેમ અનુક્રમણિકા હોય, તેમ ખાતાવહીમાં ખાતાં શોધવા 'ઇન્ડેક્સ' હોય.</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "જે ખાતાની ઉધાર બાજુનો સરવાળો જમા બાજુના સરવાળા કરતાં વધુ હોય, તેને ________ બાકી કહેવાય છે. (જમા, ઉધાર, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>ખાતાની બાકીનું નામ હંમેશાં જે બાજુનો સરવાળો વધુ હોય તેના પરથી પડે છે. જો ઉધાર બાજુનો સરવાળો જમા બાજુ કરતાં વધુ હોય, તો તે તફાવતને ઉધાર બાકી (Debit Balance) કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જેનું પલ્લું ભારે, તેનું નામ!' ઉધાર વધુ = ઉધાર બાકી (લખાય જમા બાજુ ખૂટતી રકમમાં).</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "જે ખાતાની જમા બાજુનો સરવાળો ઉધાર બાજુના સરવાળા કરતાં વધુ હોય, તેને ________ બાકી કહેવાય છે. (ઉધાર, જમા, સરભર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>જ્યારે કોઈ ખાતાની જમા બાજુનો સરવાળો ઉધાર બાજુના સરવાળા કરતાં વધુ હોય, ત્યારે બંને વચ્ચેના તફાવતને જમા બાકી (Credit Balance) કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમા વધુ = જમા બાકી! (બંધ કરતી વખતે ઉધાર બાજુ ખૂટતી રકમ તરીકે લખાય).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "જે ખાતાની ઉધાર અને જમા બંને બાજુનો સરવાળો સરખો હોય, તો તે ખાતું ________ થયું કહેવાય. (સરભર, ઉધાર, જમા)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> સરભર<br>જ્યારે ખાતાની ઉધાર બાજુનો કુલ સરવાળો અને જમા બાજુનો કુલ સરવાળો એકસમાન થાય અને કોઈ બાકી (તફાવત) ન નીકળે, ત્યારે તે ખાતું સરભર (Balanced / Nil Balance) થયું કહેવાય.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર = જમા → તફાવત શૂન્ય → ખાતું 'સરભર'!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "ખાતું બંધ કરતી વખતે ખૂટતી રકમ સામે વિગતના ખાનામાં ________ લખવામાં આવે છે. (બાકી આગળ લાવ્યા, બાકી આગળ લઈ ગયા, કુલ સરવાળો)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બાકી આગળ લઈ ગયા<br>માસ કે વર્ષના અંતે ખાતું બંધ કરતી વખતે જે બાજુએ સરવાળો ઓછો હોય ત્યાં ખૂટતી રકમ સામે 'બાકી આગળ લઈ ગયા' (બા.આ.લઈ ગયા / Balance c/d) લખીને બંને બાજુનો સરવાળો સરખો કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અંતમાં (Closing) = 'લઈ ગયા' (c/d = Carried Down).</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "નવા માસ કે વર્ષની શરૂઆતમાં ખાતાની શરૂની બાકીને ________ તરીકે દર્શાવવામાં આવે છે. (બાકી આગળ લઈ ગયા, બાકી આગળ લાવ્યા, આખર બાકી)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> બાકી આગળ લાવ્યા<br>પાછલા માસ કે વર્ષના અંતે કાઢેલી આખરની બાકીને નવા માસ કે વર્ષની પહેલી તારીખે તેની વિરુદ્ધ બાજુએ (અર્થાત્ જે બાકી હોય તે બાજુએ) 'બાકી આગળ લાવ્યા' (બા.આ.લાવ્યા / Balance b/d) તરીકે દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શરૂઆતમાં (Opening) = 'લાવ્યા' (b/d = Brought Down).</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "આમનોંધમાં જે ખાતું ઉધાર થયું હોય, તેની ખતવણી તે ખાતાની ________ બાજુએ થાય છે. (જમા, ઉધાર, બંને)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>ખતવણીના મૂળભૂત નિયમ મુજબ, આમનોંધમાં જે ખાતું ઉધાર થયું હોય તેની ખતવણી તે જ ખાતાની ઉધાર બાજુએ થાય છે અને વિગતના ખાનામાં જમા થયેલા ખાતાનું નામ લખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધારનું ખાતું = ઉધાર બાજુ (વિગતમાં સામેના જમા ખાતાનું નામ!).</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "આમનોંધમાં જે ખાતું જમા થયું હોય, તેની ખતવણી તે ખાતાની ________ બાજુએ થાય છે. (ઉધાર, જમા, બંને)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ખતવણીના નિયમ મુજબ, આમનોંધમાં જે ખાતું જમા થયું હોય તેની ખતવણી તે જ ખાતાની જમા બાજુએ કરવામાં આવે છે અને વિગતના ખાનામાં ઉધાર થયેલા ખાતાનું નામ લખાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમાનું ખાતું = જમા બાજુ (વિગતમાં સામેના ઉધાર ખાતાનું નામ!).</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ખરીદનોંધના કુલ સરવાળાની ખતવણી ખરીદ ખાતાની ________ બાજુએ કરવામાં આવે છે. (જમા, ઉધાર, બંને)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>માલની ઉધાર ખરીદી થાય ત્યારે ધંધામાં માલ આવે છે, તેથી ખરીદ ખાતું હંમેશાં ઉધાર થાય છે. આથી માસના અંતે ખરીદનોંધ (Purchase Book) ના કુલ સરવાળાની ખતવણી ખરીદ ખાતાની ઉધાર બાજુએ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદ = માલ આવે → હંમેશાં ઉધાર બાજુ! (વિગતમાં: પરચૂરણ લેણદારો ખાતે).</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "વેચાણનોંધના કુલ સરવાળાની ખતવણી વેચાણ ખાતાની ________ બાજુએ કરવામાં આવે છે. (ઉધાર, જમા, કોઈ નહીં)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>માલનું વેચાણ થાય ત્યારે ધંધામાંથી માલ જાય છે, તેથી વેચાણ ખાતું હંમેશાં જમા થાય છે. આથી માસના અંતે વેચાણનોંધ (Sales Book) ના કુલ સરવાળાની ખતવણી વેચાણ ખાતાની જમા બાજુએ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ = માલ જાય → હંમેશાં જમા બાજુ! (વિગતમાં: પરચૂરણ દેવાદારો ખાતે).</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "ખરીદપરત નોંધના કુલ સરવાળાની ખતવણી ખરીદપરત ખાતાની ________ બાજુએ કરવામાં આવે છે. (ઉધાર, જમા, બંને)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ખરીદેલો માલ પરત કરવાથી ધંધામાંથી માલ જાય છે, તેથી ખરીદપરત ખાતું (Purchase Return A/c) હંમેશાં જમા થાય છે. માટે ખરીદપરત નોંધના કુલ સરવાળાની ખતવણી તેની જમા બાજુએ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદ ઉધાર તો ખરીદપરત ઊલટું = જમા બાજુ!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "વેચાણપરત નોંધના કુલ સરવાળાની ખતવણી વેચાણપરત ખાતાની ________ બાજુએ કરવામાં આવે છે. (જમા, ઉધાર, બંને)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>વેચેલો માલ ગ્રાહક પાસેથી પરત આવે ત્યારે ધંધામાં માલ આવે છે, તેથી વેચાણપરત ખાતું (Sales Return A/c) હંમેશાં ઉધાર થાય છે. માટે વેચાણપરત નોંધના કુલ સરવાળાની ખતવણી તેની ઉધાર બાજુએ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ જમા તો વેચાણપરત ઊલટું = ઉધાર બાજુ!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "જો રોકડમેળ રાખવામાં આવતો હોય, તો ખાતાવહીમાં અલગથી ________ ખાતું બનાવવામાં આવતું નથી. (મૂડી, રોકડ, ખરીદ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> રોકડ<br>રોકડમેળ (Cash Book) એ પેટાનોંધ હોવા ઉપરાંત ખાતાવહીમાં રોકડ ખાતાની ગરજ પણ સારે છે. તેથી જ્યારે રોકડમેળ રાખવામાં આવે ત્યારે ખાતાવહીમાં અલગથી રોકડ ખાતું ખોલવામાં આવતું નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળ = પેટાનોંધ + રોકડ ખાતું (2-in-1)! એટલે અલગ રોકડ ખાતું નહીં.</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "રોકડમેળમાં ________ ના ખાનાની બાકી કાઢવામાં આવતી નથી, પરંતુ તેના સરવાળાની ખતવણી થાય છે. (રોકડ, બેંક, વટાવ)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> વટાવ<br>ત્રણ ખાનાવાળા રોકડમેળમાં ઉધાર બાજુનો વટાવ 'આપેલ વટાવ' (ખર્ચ) અને જમા બાજુનો વટાવ 'મળેલ વટાવ' (આવક) હોય છે. બંને અલગ પ્રકારના હોવાથી તેની બાકી કઢાતી નથી, પરંતુ તેમના સરવાળાની જે-તે વટાવ ખાતામાં ખતવણી થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ-બેંકની 'બાકી' નીકળે, પણ વટાવનો ખાલી 'સરવાળો' થાય!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "મિલકતના ખાતાઓની હંમેશાં ________ બાકી હોય છે. (જમા, ઉધાર, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>ધંધાની મિલકતો (જેમ કે જમીન, મકાન, યંત્ર, ફર્નિચર, રોકડ) ધંધામાં આવે તેટલી જ વધુમાં વધુ જઈ શકે, તેથી તેની ઉધાર બાજુનો સરવાળો હંમેશાં જમા કરતાં વધુ કે સરખો હોય છે. માટે મિલકતના ખાતાઓની હંમેશાં ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત + ખર્ચ + ઉપાડ + દેવાદાર = હંમેશાં ઉધાર બાકી!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ઉપજના ખાતાઓની હંમેશાં ________ બાકી હોય છે. (ઉધાર, જમા, સરભર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ઉપજ-ખર્ચના નિયમ મુજબ 'ઉપજ કે લાભ જમા કરો'. તેથી વ્યાજ, કમિશન, ભાડું વગેરે મળેલ ઉપજોના ખાતાઓની હંમેશાં જમા બાકી (Credit Balance) હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આવક/ઉપજ + મૂડી + દેવું + લેણદાર = જમા બાકી!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "ખર્ચના ખાતાઓની હંમેશાં ________ બાકી હોય છે. (ઉધાર, જમા, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>ઉપજ-ખર્ચના નિયમ મુજબ 'ખર્ચ કે નુકસાન ઉધાર કરો'. તેથી પગાર, ભાડું, વીજળી ખર્ચ, વટાવ જેવા તમામ ખર્ચના ખાતાઓની હંમેશાં ઉધાર બાકી (Debit Balance) હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખર્ચ અને નુકસાન = હંમેશાં ઉધાર બાકી (Debit Balance).</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "મૂડી ખાતાની સામાન્ય રીતે ________ બાકી હોય છે. (ઉધાર, જમા, શૂન્ય)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> જમા<br>ધંધાનો માલિક ધંધામાં મૂડી લાવે ત્યારે તે 'લાભ આપનાર' હોય છે, તેથી મૂડી ખાતું (Capital A/c) જમા થાય છે અને ધંધાનું માલિક પ્રત્યેનું દેવું બને છે. આથી મૂડી ખાતાની સામાન્ય રીતે જમા બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી = ધંધાનું દેવું → જમા બાકી; ઉપાડ = મૂડીમાં ઘટાડો → ઉધાર બાકી.</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "ઉપાડ ખાતાની હંમેશાં ________ બાકી હોય છે. (જમા, ઉધાર, સરભર)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> ઉધાર<br>માલિક અંગત વપરાશ માટે ધંધામાંથી રોકડ કે માલ લઈ જાય ત્યારે તે 'લાભ લેનાર' બને છે, તેથી ઉપાડ ખાતું (Drawings A/c) ઉધાર થાય છે. આથી ઉપાડ ખાતાની હંમેશાં ઉધાર બાકી હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઉ' પરથી 'ઉ' યાદ રાખો: ઉપાડ ખાતું = હંમેશાં ઉધાર બાકી!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "વ્યક્તિના અને મિલકતના ખાતાઓની આખરની બાકી ________ માં લઈ જવામાં આવે છે. (વેપાર ખાતા, નફા-નુકસાન ખાતા, પાકા સરવૈયા)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સાચો જવાબ:</b> પાકા સરવૈયા<br>વર્ષના અંતે ઉપજ-ખર્ચના ખાતાઓ વેપાર ખાતે કે નફા-નુકસાન ખાતે લઈ જઈ બંધ કરવામાં આવે છે, જ્યારે વ્યક્તિના અને માલ-મિલકતના ખાતાઓની બાકી આગળના વર્ષે લઈ જવાની હોવાથી તેને પાકા સરવૈયા (Balance Sheet) માં દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપજ-ખર્ચ → વેપાર/ન.નુ. ખાતે; વ્યક્તિ-મિલકત → પાકા સરવૈયામાં!</p></div>"
+      }
+    ]
   }
 };
