@@ -312,5 +312,162 @@ var Std11_Com_Account_Part1_TrueFalse = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> કમિશન મળવાથી ધંધામાં રોકડ આવે છે. માલ-મિલકત ખાતાના નિયમ ('આવે તો ઉધાર') મુજબ રોકડ ખાતું ઉધાર થાય છે. તેમજ મળેલ કમિશન ધંધાની ઉપજ હોવાથી ઉપજ-ખર્ચ ખાતાના નિયમ ('ઉપજ કે લાભ જમા') મુજબ કમિશન ખાતું જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રોકડ આવે = રોકડ ઉધાર (Dr), કમિશન ઉપજ = કમિશન જમા (Cr)' — સાચી નોંધ: રોકડ ખાતે ઉધાર તે મળેલ કમિશન ખાતે જમા.</p></div>"
       }
     ]
+  },
+  "3": {
+    "chapter": 3,
+    "chapter_name": "વસ્તુઓ અને સેવાઓ કર (GST) : પરિચય",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "GST નું પૂરું નામ વસ્તુઓ અને સેવાઓ કર (Goods and Services Tax) છે અને તે ભારતમાં ૧લી જુલાઈ, ૨૦૧૭ થી અમલમાં આવ્યો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> ભારત સરકારે દેશભરમાં પરોક્ષ કરવેરાનું એકીકરણ કરવા માટે <b>Goods and Services Tax (GST - વસ્તુઓ અને સેવાઓ કર)</b> કાયદો પસાર કર્યો, જે સમગ્ર ભારતમાં <b>૧લી જુલાઈ, ૨૦૧૭</b> થી અમલમાં આવ્યો છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): '૧-૭-૨૦૧૭' એટલે GST નો જન્મદિવસ — જુલાઈ મહિનાની પહેલી તારીખ કાયમ યાદ રાખો!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "GST એ એક પ્રત્યક્ષ કર (Direct Tax) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST એ પ્રત્યક્ષ કર નથી, પરંતુ <b>પરોક્ષ કર (Indirect Tax)</b> છે. પ્રત્યક્ષ કરનો બોજ (દા.ત., આવકવેરો) જે વ્યક્તિ પર કર લાગે તેને જ ભોગવવો પડે છે, જ્યારે GST નો આખરી બોજ વસ્તુ કે સેવાના અંતિમ ગ્રાહક પર પડે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે કર બીજાના ખભે (ગ્રાહક પર) નાખી શકાય તે 'પરોક્ષ કર' — તેથી GST પરોક્ષ કર છે!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "GST એ ગંતવ્ય સ્થાન આધારિત વપરાશ કર (Destination-based Consumption Tax) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> GST ઉત્પાદન સ્થળ (Origin) આધારિત નથી, પરંતુ <b>ગંતવ્ય સ્થાન (Destination)</b> એટલે કે જ્યાં વસ્તુ કે સેવાનો ખરેખર વપરાશ થાય છે તે સ્થળ આધારિત કર છે. તેથી કરની આવક વપરાશ કરનાર રાજ્ય સરકારને મળે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલ બને ત્યાં નહીં, માલ 'વપરાય' ત્યાં કર મળે = ગંતવ્ય આધારિત કર (Destination Tax)!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "GST અમલમાં આવવાથી આવકવેરો (Income Tax) GST માં સમાવિષ્ટ (મર્જ) થઈ ગયો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST માં માત્ર કેન્દ્ર અને રાજ્યના <b>પરોક્ષ કરવેરા</b> (જેમ કે આબકારી જકાત, સેવા કર, વેટ, વેચાણવેરો, મનોરંજન કર, ઓક્ટ્રોય વગેરે) સમાવિષ્ટ થયા છે. <b>આવકવેરો (Income Tax)</b> એ પ્રત્યક્ષ કર (Direct Tax) હોવાથી તે GST માં સમાવિષ્ટ નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST ફક્ત 'પરોક્ષ કર' નો રાજા છે; આવકવેરો 'પ્રત્યક્ષ કર' છે એટલે તે હંમેશાં અલગ રહે!</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "GST ની વ્યવસ્થામાં 'એક દેશ, એક કર' (One Nation, One Tax) નો સિદ્ધાંત અપનાવવામાં આવ્યો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> અગાઉ ભારતમાં કેન્દ્ર અને જુદા-જુદા રાજ્યોમાં અલગ-અલગ પરોક્ષ કરવેરા અને અલગ-અલગ દરો પ્રવર્તતા હતા. GST દ્વારા સમગ્ર દેશમાં એકસમાન કર માળખું લાગુ કરી <b>'એક દેશ, એક કર' (One Nation, One Tax)</b> નો સિદ્ધાંત અમલમાં મુકાયો છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST નું સૂત્ર એટલે 'એક દેશ, એક કર, એક બજાર' — દેશભરમાં એકસરખા નિયમો!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "GST ના અમલથી કર પર કરની અસર (Cascading Effect / બેવડા કરની અસર) માં વધારો થયો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST માં ખરીદી વખતે ચૂકવેલ કર (Input GST) વેચાણ વખતે વસૂલેલ કર (Output GST) સામે મજરે (Input Tax Credit - ITC) મળે છે. તેનાથી <b>કર પર કરની અસર (Cascading Effect) વધતી નથી, પરંતુ દૂર થઈ છે</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ITC મળવાથી બેવડો કર નાબૂદ થાય — તેથી 'વધારો' નહીં પણ 'નાબૂદી/ઘટાડો' સાચું છે!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "ગુજરાતના અમદાવાદના વેપારીએ ગુજરાતના સુરતના વેપારીને માલ વેચ્યો હોય, તો તે વ્યવહાર પર IGST લાગુ પડે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> અમદાવાદ અને સુરત બંને <b>ગુજરાત રાજ્યની અંદર</b> આવેલાં શહેરો છે. આ વ્યવહાર રાજ્યની અંદરનો (Intra-state Supply) હોવાથી તેના પર IGST નહીં, પરંતુ <b>CGST અને SGST</b> લાગુ પડે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક જ રાજ્યમાં વેપાર (અમદાવાદ ↔ સુરત) = C + S (CGST + SGST), રાજ્ય બહાર = I (IGST)!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "એક રાજ્યમાંથી બીજા રાજ્યમાં (આંતરરાજ્ય / Inter-state) માલ કે સેવાની પૂર્તિ કરવામાં આવે ત્યારે IGST (સંકલિત વસ્તુઓ અને સેવાઓ કર) લાગુ પડે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> જ્યારે માલ કે સેવાની પૂર્તિ બે જુદા-જુદા રાજ્યો વચ્ચે (દા.ત., ગુજરાતથી મહારાષ્ટ્ર કે રાજસ્થાન) થાય છે, ત્યારે તેને આંતરરાજ્ય પૂર્તિ (Inter-state Supply) કહેવાય છે અને તેના પર કેન્દ્ર સરકાર દ્વારા <b>IGST (Integrated Goods and Services Tax)</b> વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'I' એટલે Inter-state (બે રાજ્યો વચ્ચે) અને 'I' એટલે IGST — બંનેની શરૂઆત I થી થાય છે!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "રાજ્યની અંદરના વ્યવહાર (Intra-state Supply) પર જો કુલ GST નો દર 12% હોય, તો CGST 12% અને SGST 12% લેખે કુલ 24% કર વસૂલાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> રાજ્યની અંદરના વ્યવહારમાં કુલ GST નો દર કેન્દ્ર અને રાજ્ય સરકાર વચ્ચે <b>સરખા ભાગે (50% - 50%)</b> વહેંચાય છે. તેથી જો કુલ GST 12% હોય, તો CGST 6% અને SGST 6% લેખે કુલ <b>12%</b> જ કર વસૂલાય છે, 24% નહીં.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>કુલ GST દર</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>CGST (અડધો)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>SGST (અડધો)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>IGST (પૂરો)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>12%</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>6%</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>6%</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>12%</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કેન્દ્ર અને રાજ્ય વચ્ચે 'ફિફ્ટી-ફિફ્ટી' (અડધો-અડધ) — કુલ કર ક્યારેય બમણો ન થાય!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "વિધાનસભા વગરના કેન્દ્રશાસિત પ્રદેશની અંદર થતા વ્યવહારોમાં SGST ના સ્થાને UTGST લાગુ પડે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> વિધાનસભા વગરના કેન્દ્રશાસિત પ્રદેશ (જેમ કે દીવ, દમણ, દાદરા અને નગરહવેલી, ચંદીગઢ, લક્ષદ્વીપ વગેરે) ની અંદર થતી પૂર્તિ પર <b>CGST + UTGST (Union Territory Goods and Services Tax)</b> લાગુ પડે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્ય હોય તો 'S' (SGST) અને કેન્દ્રશાસિત પ્રદેશ હોય તો 'UT' (UTGST) — CGST તો બંનેમાં પાક્કો!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "GST હેઠળ માલના વેચાણ કે સેવા આપવા માટે 'પૂર્તિ' (Supply) શબ્દનો ઉપયોગ કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> અગાઉ વેચાણ, સેવા, બદલો વગેરે માટે અલગ-અલગ કર હતા. GST કાયદા હેઠળ આ તમામ કરપાત્ર ઘટનાઓ માટે એક જ વ્યાપક શબ્દ <b>'પૂર્તિ' (Supply)</b> વાપરવામાં આવે છે (ખરીદી = આવક પૂર્તિ, વેચાણ = જાવક પૂર્તિ).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST માં ખરીદી = આવક પૂર્તિ (Inward Supply) અને વેચાણ = જાવક પૂર્તિ (Outward Supply)!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "આવક પૂર્તિ GST (Input GST) એ ધંધા માટે આવક (Income) ગણાય છે, તેથી તેને નફા-નુકસાન ખાતે જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> 'આવક પૂર્તિ GST' (Input GST) એ માલ-સેવાની ખરીદી સમયે ચૂકવેલો કર છે. તે ધંધાની આવક નથી, પરંતુ સરકાર પાસેથી મજરે મળવાપાત્ર રકમ હોવાથી <b>ચાલુ મિલકત (Current Asset)</b> ગણાય છે અને તેની બાકી હંમેશાં <b>ઉધાર (Debit)</b> હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'આવક' શબ્દ જોઈ છેતરાવું નહીં — Input GST ખરીદી વખતે ચૂકવાય, એટલે મિલકત (ઉધાર) છે!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "જાવક પૂર્તિ GST (Output GST) એ ધંધા માટે ચાલુ જવાબદારી (Current Liability) ગણાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> વેચાણ સમયે વેપારી ગ્રાહક પાસેથી <b>જાવક પૂર્તિ GST (Output GST)</b> વસૂલે છે, જે વેપારીએ સરકારને ચૂકવવાનો હોય છે. તેથી તે ધંધા માટે <b>ચાલુ જવાબદારી (Current Liability)</b> ગણાય છે અને તેનું ખાતું <b>જમા (Credit)</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Output GST એ ગ્રાહક પાસેથી લીધેલા સરકારના પૈસા છે = દેવું/જવાબદારી = જમા!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "નોંધાયેલા વેપારી માટે ખરીદી સમયે ચૂકવેલ GST (Input GST) એ તેનો ધંધાકીય ખર્ચ ગણાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST માં નોંધાયેલા વેપારીને ખરીદી પર ચૂકવેલા GST ની <b>Input Tax Credit (ITC)</b> વેચાણ પર વસૂલેલા GST સામે મજરે મળે છે. તેથી આ રકમ ધંધા માટે ખર્ચ નથી, પરંતુ <b>ચાલુ મિલકત (Current Asset)</b> છે (સિવાય કે જેના પર ITC ન મળતી હોય).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે રકમ સરકાર પાછી મજરે આપે તે ક્યારેય ખર્ચ ન કહેવાય — તે તમારી મિલકત (Asset) છે!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "ખરીદ પરત (Purchase Return) વખતે આવક પૂર્તિ GST (Input GST) ખાતું ઉધાર (Debit) કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> માલ ખરીદતી વખતે આવક પૂર્તિ GST (Input GST) ખાતું <b>ઉધાર</b> કરવામાં આવે છે. તેથી જ્યારે ખરીદેલો માલ પરત (Purchase Return) કરવામાં આવે, ત્યારે તેટલી રકમની કર શાખ રદ કરવા માટે આવક પૂર્તિ GST ખાતું <b>જમા (Credit)</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી ઉધાર → Input ઉધાર; ખરીદ પરત જમા → Input જમા! (સાથે-સાથે ચાલે)</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "વેચાણ પરત (Sales Return) વખતે જાવક પૂર્તિ GST (Output GST) ખાતું ઉધાર (Debit) કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> માલ વેચતી વખતે જાવક પૂર્તિ GST (Output GST) ખાતું <b>જમા</b> કરવામાં આવે છે. જ્યારે ગ્રાહક માલ પરત (Sales Return) કરે છે, ત્યારે સરકાર પ્રત્યેની જવાબદારી ઘટતી હોવાથી જાવક પૂર્તિ GST ખાતું <b>ઉધાર (Debit)</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ જમા → Output જમા; વેચાણ પરત ઉધાર → Output ઉધાર! (એકદમ સિમ્પલ જોડી)</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "GST ની ગણતરી હંમેશાં વેપારી વટાવ (Trade Discount) બાદ કર્યા પછીની ચોખ્ખી રકમ પર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> વેપારી વટાવ (Trade Discount) માલની છાપેલી/મૂળ કિંમતમાંથી તરત જ બાદ કરવામાં આવે છે અને તેની ચોપડે નોંધ થતી નથી. તેથી <b>GST ની ગણતરી હંમેશાં વેપારી વટાવ બાદ કર્યા પછીની ચોખ્ખી કિંમત (Taxable Value)</b> પર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ક્રમ યાદ રાખો: (1) મૂળ કિંમત → (2) (-) વટાવ → (3) (+) GST!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "GSTIN (Goods and Services Tax Identification Number) એ ૧૦ અંકનો આલ્ફાન્યૂમેરિક નંબર છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> <b>GSTIN એ ૧૦ અંકનો નહીં, પરંતુ ૧૫ અંકનો (15-digit)</b> રાજ્યવાર પાન (PAN) આધારિત આલ્ફાન્યૂમેરિક નોંધણી નંબર છે. (PAN નંબર ૧૦ અંકનો હોય છે, જે GSTIN ના ૩ થી ૧૨ માં અંકોમાં આવેલો હોય છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): PAN = 10 અંક, પણ GSTIN = 2 (રાજ્ય કોડ) + 10 (PAN) + 3 = કુલ 15 અંક!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ગુજરાત રાજ્યનો GST સ્ટેટ કોડ '24' છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> GSTIN ના પ્રથમ બે અંકો રાજ્યનો કોડ (State Code) દર્શાવે છે. ભારતમાં દરેક રાજ્યને ચોક્કસ કોડ ફાળવાયો છે, જેમાં <b>ગુજરાત રાજ્યનો કોડ '24'</b> છે. તેથી ગુજરાતના તમામ નોંધાયેલા વેપારીઓનો GSTIN '24' થી શરૂ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગુજરાતીઓને 24 કલાક વેપાર સૂઝે — એટલે ગુજરાતનો GST કોડ = '24'!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "કર્મચારીઓને ચૂકવવામાં આવતો પગાર (Salary) અને મજૂરી (Wages) પર GST લાગુ પડતો નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> GST કાયદા હેઠળ કર્મચારી દ્વારા તેના માલિકને નોકરી દરમિયાન આપવામાં આવતી સેવાઓને 'પૂર્તિ' (Supply) ગણવામાં આવતી નથી. તેથી <b>પગાર (Salary) અને મજૂરી (Wages)</b> જેવા ખર્ચાઓ GST માંથી મુક્ત (Out of scope) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પગાર, મજૂરી અને ઘસારો — આ ત્રણ પર GST ક્યારેય ન લાગે!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "આવક પૂર્તિ CGST (Input CGST) ની રકમ જાવક પૂર્તિ SGST (Output SGST) ની જવાબદારી સામે મજરે (Set-off) મળી શકે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> કેન્દ્ર સરકારનો કર (CGST) અને રાજ્ય સરકારનો કર (SGST) <b>ક્યારેય એકબીજાની સામે મજરે (Set-off) મળી શકતા નથી</b>. Input CGST ફક્ત Output CGST અને ત્યારબાદ Output IGST સામે જ મજરે મળે છે.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>આવક પૂર્તિ (Input GST)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>મજરે મળવાનો ક્રમ (Output GST)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>મજરે ન મળે</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px;'>Input CGST</td><td style='border:1px solid #cbd5e1; padding:8px;'>1) Output CGST, 2) Output IGST</td><td style='border:1px solid #cbd5e1; padding:8px;'>Output SGST</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>Input SGST</td><td style='border:1px solid #cbd5e1; padding:8px;'>1) Output SGST, 2) Output IGST</td><td style='border:1px solid #cbd5e1; padding:8px;'>Output CGST</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>Input IGST</td><td style='border:1px solid #cbd5e1; padding:8px;'>1) Output IGST, 2) CGST / SGST</td><td style='border:1px solid #cbd5e1; padding:8px;'>-</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'C' અને 'S' પાક્કા દુશ્મન છે — ક્યારેય સામસામે મજરે ન મળે! પણ 'I' બંનેનો દોસ્ત છે!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "જો જાવક પૂર્તિ GST (Output GST) કરતાં આવક પૂર્તિ GST (Input GST) ની રકમ વધારે હોય, તો તફાવતની રકમ સરકારને ચૂકવવાપાત્ર થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> જ્યારે Input GST (ચૂકવેલ કર) કરતાં Output GST (વસૂલેલ કર) <b>વધારે</b> હોય ત્યારે તફાવતની રકમ સરકારને ચૂકવવાપાત્ર (Liability) બને છે. પરંતુ જો Input GST વધારે હોય, તો તફાવતની રકમ <b>આવક વેરા શાખ / લેણું (Current Asset)</b> ગણાય છે, જે આગળના મહિને મજરે મળે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Output > Input = સરકારને ભરવાનું (જવાબદારી); Input > Output = સરકાર પાસેથી લેવાનું (મિલકત)!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "₹20,000 ના માલ પર 10% વેપારી વટાવ અને 18% GST હોય, તો CGST ₹1,620 અને SGST ₹1,620 થાય.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> GST ની ગણતરી વેપારી વટાવ બાદ કર્યા પછીની ચોખ્ખી રકમ (₹18,000) પર થાય છે. 18% GST ને સરખા ભાગે વહેંચતા CGST 9% અને SGST 9% લેખે બંને ₹1,620 થાય છે.<br><br><b>ગણતરી (Working Notes):</b><div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>વિગત</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>રકમ (₹)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px;'>માલની મૂળ કિંમત</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>20,000</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>(-) 10% વેપારી વટાવ (20,000 × 10%)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>2,000</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px; font-weight:bold;'>કરપાત્ર ચોખ્ખી કિંમત (Taxable Value)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:bold;'>18,000</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>(+) 9% CGST (18,000 × 9%)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>1,620</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>(+) 9% SGST (18,000 × 9%)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>1,620</td></tr><tr style='background-color:#e6f4f1; font-weight:bold;'><td style='border:1px solid #cbd5e1; padding:8px;'>કુલ બિલની રકમ</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>21,240</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 20,000 માંથી 10% કાપો = 18,000; હવે 18 ના 9% = 18 × 9 = 162, એક મીંડું મૂકો = ₹1,620!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "ધંધામાંથી અંગત વપરાશ માટે માલ ઉપાડવામાં આવે ત્યારે આવક પૂર્તિ GST (Input GST) ખાતું જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> જ્યારે માલ ધંધામાં વેચાણ સિવાયના અન્ય કારણોસર (જેમ કે અંગત વપરાશ માટે ઉપાડ) જાય છે, ત્યારે તેના પર અગાઉ લીધેલી GST ની શાખ (Input Tax Credit) રદ કરવી પડે છે. તેથી <b>ઉપાડ ખાતે ઉધાર, તે ખરીદ ખાતે, તે આવક પૂર્તિ GST ખાતે</b> જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ વગર માલ બહાર જાય (ઉપાડ/ધર્માદો/આગ/ચોરી) તો ખરીદી સાથે Input GST ને પણ જમા કરો!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "આગથી બળી ગયેલા માલ કે નમૂના તરીકે મફત વહેંચેલા માલ પર આવક પૂર્તિ GST (Input GST) ની અસર આપવામાં આવતી નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST કાયદા મુજબ આગથી બળી ગયેલા, ચોરાઈ ગયેલા, ધર્માદામાં આપેલા કે મફત નમૂના તરીકે વહેંચેલા માલ પર Input Tax Credit મળવાપાત્ર નથી. તેથી ખરીદી વખતે ઉધારેલ <b>આવક પૂર્તિ GST (Input GST) ખાતું જમા કરીને રદ (Reverse) કરવું પડે છે</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે માલ વેચાય નહીં તેની GST શાખ સરકાર પાછી ખેંચી લે — એટલે Input GST જમા કરવું જ પડે!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "GST ના મુખ્ય દરો 0%, 5%, 12%, 18% અને 28% છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> GSEB ધોરણ 11 ના પાઠ્યપુસ્તક મુજબ, ભારતમાં વસ્તુઓ અને સેવાઓની જરૂરિયાત પ્રમાણે GST ના મુખ્ય સ્લેબ (દરો) <b>0% (કરમુક્ત), 5%, 12%, 18% અને 28%</b> નક્કી કરવામાં આવ્યા છે (વૈભવી વસ્તુઓ પર ઉપરાંત વળતર સેસ પણ લાગી શકે છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST ના 5 પગથિયાં મોઢે રાખો: 0% → 5% → 12% → 18% → 28%!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "GST પરિષદ (GST Council) ના અધ્યક્ષ ભારતના વડાપ્રધાન હોય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST ના દરો, નિયમો અને સુધારા અંગે ભલામણ કરતી સર્વોચ્ચ સંસ્થા <b>GST પરિષદ (GST Council)</b> ના અધ્યક્ષ ભારતના વડાપ્રધાન નહીં, પરંતુ <b>ભારતના કેન્દ્રીય નાણામંત્રી (Union Finance Minister)</b> હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કર (Tax) એ નાણાની બાબત છે — એટલે GST કાઉન્સિલના બોસ હંમેશાં 'કેન્દ્રીય નાણામંત્રી'!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "SGST અને UTGST બંને એક જ વ્યવહાર પર એકસાથે લાગુ પડી શકે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> કોઈ પણ સ્થળ કાં તો રાજ્ય હોય અથવા કેન્દ્રશાસિત પ્રદેશ હોય. તેથી એક જ વ્યવહાર પર SGST અને UTGST બંને ક્યારેય એકસાથે લાગી શકે નહીં; રાજ્યમાં <b>CGST + SGST</b> અને વિધાનસભા વગરના કેન્દ્રશાસિત પ્રદેશમાં <b>CGST + UTGST</b> લાગે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક મ્યાનમાં બે તલવાર ન સમાય — તેમ એક બિલમાં SGST અને UTGST ક્યારેય સાથે ન આવે!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "ગુજરાતના વેપારીએ ₹10,000 નો માલ 12% IGST સાથે મહારાષ્ટ્રના વેપારીને ઉધાર વેચ્યો હોય, તો કુલ બિલની રકમ ₹11,200 થાય.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> ગુજરાતથી મહારાષ્ટ્ર આંતરરાજ્ય પૂર્તિ (Inter-state Supply) હોવાથી સંપૂર્ણ 12% લેખે <b>IGST ₹1,200</b> ઉમેરાશે. તેથી કુલ બિલની રકમ ₹10,000 + ₹1,200 = <b>₹11,200</b> થાય.<br><br><b>ગણતરી (Working Notes):</b> માલની કિંમત = ₹10,000; (+) 12% IGST = 10,000 × 12 / 100 = ₹1,200; કુલ બિલ = 10,000 + 1,200 = ₹11,200.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>તારીખ</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>વિગત</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ખા.પા.</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉધાર (₹)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>જમા (₹)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>-</td><td style='border:1px solid #cbd5e1; padding:8px;'>મહારાષ્ટ્રના વેપારી ખાતે ઉધાર<br>&nbsp;&nbsp;&nbsp;તે વેચાણ ખાતે<br>&nbsp;&nbsp;&nbsp;તે જાવક પૂર્તિ IGST ખાતે<br><span style='font-size:13px; color:#475569;'>(બાબતજે: ₹10,000 નો માલ 12% IGST સાથે મહારાષ્ટ્રના વેપારીને ઉધાર વેચ્યો તેના.)</span></td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>-</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>11,200<br>-<br>-</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>-<br>10,000<br>1,200</td></tr><tr style='background-color:#e6f4f1; font-weight:bold;'><td style='border:1px solid #cbd5e1; padding:8px;' colspan='3'>કુલ સરવાળો</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>11,200</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>11,200</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બીજા રાજ્યમાં વેચાણ = ફક્ત એક જ ખાતું 'જાવક પૂર્તિ IGST' (અડધું કરવાની ઝંઝટ જ નહીં)!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "આયાત (Import) ના વ્યવહારો પર રાજ્ય સરકારનો SGST લાગુ પડે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST કાયદા હેઠળ માલ કે સેવાની આયાત (Import) ને <b>આંતરરાજ્ય પૂર્તિ (Inter-state Supply)</b> ગણવામાં આવે છે. તેથી આયાત પર SGST નહીં, પરંતુ કેન્દ્ર સરકાર દ્વારા <b>IGST</b> (તેમજ લાગુ પડતી મૂળ સીમા જકાત) વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્ય બહાર કે દેશ બહાર (આયાત-નિકાસ) = હંમેશાં IGST લાગુ પડે, SGST ક્યારેય નહીં!</p></div>"
+      }
+    ]
   }
 };
