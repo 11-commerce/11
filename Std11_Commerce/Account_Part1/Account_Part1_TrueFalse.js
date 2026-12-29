@@ -940,5 +940,162 @@ var Std11_Com_Account_Part1_TrueFalse = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> પેટાનોંધો (જેમ કે ખરીદનોંધ, વેચાણનોંધ વગેરે) પોતે જ વિશિષ્ટ પ્રકારના વ્યવહારો દર્શાવે છે અને તેમાં ભરતિયા નંબર કે ચિઠ્ઠી નંબરનો ઉલ્લેખ હોય છે. તેથી આમનોંધની જેમ પેટાનોંધોમાં દરેક વ્યવહાર નીચે બાબતજે (Narration) લખવાની જરૂર રહેતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધ = બાબતજે ફરજિયાત; પેટાનોંધ = બાબતજેની ઝંઝટમાંથી મુક્તિ!</p></div>"
       }
     ]
+  },
+  "7": {
+    "chapter": 7,
+    "chapter_name": "રોકડમેળ અને તેના પ્રકારો",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "રોકડમેળ (Cash Book) એ પેટાનોંધ (આમનોંધ) અને ખાતાવહી એમ બંનેનું કાર્ય કરે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળ એ રોકડ વ્યવહારોની પ્રથમ નોંધ રાખતી પેટાનોંધ (Subsidiary Book) છે અને તેની રચના ખાતા (T-form Account) જેવી જ (ઉધાર અને જમા બાજુ સાથેની) હોવાથી તે ખાતાવહીના 'રોકડ ખાતા' ની ગરજ પણ સારે છે. તેથી રોકડમેળ રાખ્યા પછી ખાતાવહીમાં અલગથી રોકડ ખાતું બનાવવાની જરૂર પડતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળ = '2-in-1' બુક! (પેટાનોંધ + ખાતાવહી).</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "રોકડમેળમાં રોકડ અને ઉધાર એમ બંને પ્રકારના વ્યવહારો નોંધવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળમાં ફક્ત રોકડ (અને બેંક ખાનું હોય તો બેંક) વ્યવહારો જ નોંધવામાં આવે છે. ઉધાર વ્યવહારો (Credit Transactions) ની નોંધ રોકડમેળમાં થતી નથી; તે ખરીદનોંધ, વેચાણનોંધ કે ખાસ આમનોંધમાં નોંધાય છે. અંશતઃ રોકડ-ઉધાર વ્યવહારમાં પણ ફક્ત રોકડ ચૂકવેલ કે મળેલ ભાગ જ રોકડમેળમાં નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળનો ગોલ્ડન નિયમ: 'રોકડ દેખાય તો જ નોંધાય, ઉધારને No Entry!'</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "રોકડમેળના રોકડ ખાનાની હંમેશા ઉધાર બાકી અથવા શૂન્ય બાકી હોય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડ એ ધંધાની ચાલુ મિલકત (Current Asset) છે. ધંધામાં જેટલી રોકડ ઉપલબ્ધ હોય તેનાથી વધારે રોકડ ક્યારેય ચૂકવી શકાય નહીં. તેથી રોકડ આવક હંમેશા જાવક જેટલી કે તેનાથી વધુ હોય છે, પરિણામે રોકડ ખાનાની બાકી હંમેશા ઉધાર (Debit Balance) અથવા શૂન્ય (Nil) જ હોય છે; જમા બાકી ક્યારેય શક્ય નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખિસ્સામાં ₹100 હોય તો ₹120 ન ખર્ચાય! એટલે રોકડ બાકી હંમેશા ઉધાર (અથવા 0).</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "રોકડમેળના વટાવ ખાનાઓની આખરની બાકી (Balance) શોધવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળમાં ઉધાર બાજુનું વટાવ ખાનું 'આપેલ વટાવ' (ખર્ચ) અને જમા બાજુનું વટાવ ખાનું 'મળેલ વટાવ' (આવક) દર્શાવે છે. બંને અલગ-અલગ ખાતા હોવાથી તેમની બાકી શોધવામાં આવતી નથી, પરંતુ બંનેનો ફક્ત સરવાળો (Total) કરીને ખાતાવહીના સંબંધિત ખાતે લઈ જવામાં આવે છે.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ખાનું (Column)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>બાકી શોધાય?</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>સંભવિત બાકી</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px;'>રોકડ ખાનું (Cash)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>હા</td><td style='border:1px solid #cbd5e1; padding:8px;'>હંમેશા ઉધાર (અથવા શૂન્ય)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>બેંક ખાનું (Bank)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>હા</td><td style='border:1px solid #cbd5e1; padding:8px;'>ઉધાર અથવા જમા (ઓવરડ્રાફ્ટ)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>વટાવ ખાનું (Discount)</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>ના (ફક્ત સરવાળો)</td><td style='border:1px solid #cbd5e1; padding:8px;'>ઉધાર = આપેલ, જમા = મળેલ</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વટાવ = 'No Balance, Only Total!'</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "જે વ્યવહારની એક સાથે રોકડમેળની ઉધાર અને જમા બંને બાજુએ નોંધ થાય તેને જમાખર્ચી વ્યવહાર (Contra Entry) કહે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ત્રણ ખાનાવાળા કે રોકડ-બેંક ખાનાવાળા રોકડમેળમાં જે વ્યવહાર રોકડ અને બેંક એમ બંને ખાનાઓને એક સાથે અસર કરે (દા.ત., રોકડ બેંકમાં ભરી, ઓફિસ ખર્ચ માટે બેંકમાંથી રોકડ ઉપાડી), તેની બંને અસરો રોકડમેળની ઉધાર અને જમા બાજુએ થાય છે. તેને જમાખર્ચી વ્યવહાર (Contra Entry) કહે છે અને ખા.પા. (L.F.) માં 'જ.ખ.' (C) લખવામાં આવે છે.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>જમાખર્ચી વ્યવહાર</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉધાર બાજુ (આવક)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>જમા બાજુ (જાવક)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px;'>રોકડ બેંકમાં ભરી</td><td style='border:1px solid #cbd5e1; padding:8px;'>રોકડ ખાતે (બેંક ખાનામાં)</td><td style='border:1px solid #cbd5e1; padding:8px;'>બેંક ખાતે (રોકડ ખાનામાં)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>ઓફિસ ખર્ચ માટે બેંકમાંથી ઉપાડી</td><td style='border:1px solid #cbd5e1; padding:8px;'>બેંક ખાતે (રોકડ ખાનામાં)</td><td style='border:1px solid #cbd5e1; padding:8px;'>રોકડ ખાતે (બેંક ખાનામાં)</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક જ વ્યવહારમાં 'રોકડ + બેંક' બંને હોય = જમાખર્ચી ('જ.ખ.' / 'C')!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "ધંધાના માલિકે અંગત ખર્ચ માટે બેંકમાંથી રોકડ ઉપાડી તે જમાખર્ચી વ્યવહાર (Contra Entry) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> અંગત ખર્ચ માટે માલિકે બેંકમાંથી રોકડ ઉપાડી તેની આમનોંધ 'ઉપાડ ખાતે ઉધાર, તે બેંક ખાતે જમા' થાય છે. આ વ્યવહારમાં ધંધામાં રોકડ આવતી નથી, ફક્ત બેંક સિલક ઘટે છે. તેથી તેની નોંધ માત્ર રોકડમેળની જમા બાજુએ બેંક ખાનામાં ('ઉપાડ ખાતે') જ થાય છે; તે જમાખર્ચી વ્યવહાર નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઓફિસ ખર્ચ' માટે બેંકમાંથી ઉપાડ = જમાખર્ચી; 'અંગત ખર્ચ' માટે ઉપાડ = માત્ર જમા બાજુ (ઉપાડ ખાતે)!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "મળેલો ચેક તે જ દિવસે બેંકમાં ભરી દેવામાં આવે તો તેની નોંધ રોકડમેળના બેંક ખાનામાં ઉધાર બાજુએ થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> જ્યારે ગ્રાહક કે અન્ય કોઈ વ્યક્તિ પાસેથી મળેલો ચેક તે જ દિવસે ધંધાના બેંક ખાતામાં ભરી દેવામાં આવે, ત્યારે બેંક સિલકમાં વધારો થાય છે ('બેંક ખાતે ઉધાર, તે આપનાર ખાતે જમા'). તેથી તેની નોંધ ત્રણ ખાનાવાળા રોકડમેળમાં ઉધાર બાજુએ બેંક ખાનામાં કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ચેક મળ્યો = તે જ દિવસે બેંકમાં ગયો' તો સીધો બેંક ખાનામાં ઉધાર!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "મળેલો ચેક તે જ દિવસે બેંકમાં ન ભરવામાં આવે તો તેની નોંધ સીધી બેંક ખાનામાં ઉધાર બાજુએ થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> GSEB પાઠ્યપુસ્તક મુજબ, જ્યારે મળેલો ચેક તે જ દિવસે બેંકમાં ભરવામાં ન આવે ત્યારે બેંક સિલક વધતી નથી. તેથી તેને રોકડ સમાન ગણીને 'રોકડ ખાનામાં' ઉધાર બાજુએ નોંધવામાં આવે છે (બેંક ખાનામાં નહીં). ત્યારબાદ જ્યારે તે ચેક બેંકમાં ભરવામાં આવે ત્યારે તેની જમાખર્ચી વ્યવહાર (Contra Entry) તરીકે નોંધ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચેક 'હાથમાં રાખ્યો' = રોકડ ખાનામાં ઉધાર; 'પછી બેંકમાં ભર્યો' = જ.ખ.!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "રોકડમેળમાં બેંક ખાનાની હંમેશા ઉધાર બાકી જ હોય છે, જમા બાકી ક્યારેય હોતી નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> સામાન્ય રીતે બેંકમાં જમા સિલક હોય ત્યારે બેંક ખાનાની ઉધાર બાકી હોય છે. પરંતુ વેપારીને બેંક દ્વારા 'બેંક ઓવરડ્રાફ્ટ (Bank Overdraft)' ની સગવડ મળેલી હોય ત્યારે જમા રકમ કરતાં વધુ રકમ ઉપાડી શકાય છે, જે ધંધાનું દેવું ગણાય છે અને તે સ્થિતિમાં બેંક ખાનાની 'જમા બાકી' હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકની બંને બાકી શક્ય! ઉધાર બાકી = બેંક સિલક (મિલકત), જમા બાકી = ઓવરડ્રાફ્ટ (દેવું).</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "વેપારી વટાવ (Trade Discount) ની નોંધ રોકડમેળના વટાવ ખાનામાં કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> હિસાબી નિયમ મુજબ વેપારી વટાવ (Trade Discount) ની ચોપડે ક્યારેય નોંધ કરવામાં આવતી નથી; તે ખરીદ કે વેચાણ કિંમતમાંથી સીધો બાદ કરીને ચોખ્ખી રકમ જ નોંધાય છે. રોકડમેળના વટાવ ખાનામાં ફક્ત 'રોકડ વટાવ (Cash Discount)' ની જ નોંધ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળના વટાવ ખાનામાં 'રોકડ વટાવ' જ આવે, 'વેપારી વટાવ' હંમેશા ચોપડે અદૃશ્ય!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "પેટા રોકડમેળ (Petty Cash Book) માં અગ્રિમ પદ્ધતિ (Imprest System) અત્યંત પ્રચલિત અને ઉપયોગી છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> મોટી સંસ્થાઓમાં પરચુરણ ખર્ચાઓની વ્યવસ્થિત નોંધ અને અંકુશ માટે પેટા રોકડમેળની અગ્રિમ પદ્ધતિ (Imprest System) સૌથી વધુ વપરાય છે. આ પદ્ધતિમાં મુખ્ય કેશિયર પેટા કેશિયરને નિશ્ચિત સમયની શરૂઆતમાં એક અંદાજિત ચોક્કસ રકમ (અગ્રિમ રકમ) આપે છે, જેનાથી નાણાકીય શિસ્ત અને નિયંત્રણ જળવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અગ્રિમ પદ્ધતિ = પેટા રોકડમેળની 'ફિક્સ્ડ પોકેટ મની' સિસ્ટમ!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "અગ્રિમ પદ્ધતિમાં નિશ્ચિત સમયના અંતે જેટલી રકમ ખર્ચાઈ હોય તેટલી જ રકમ મુખ્ય કેશિયર દ્વારા પેટા કેશિયરને ફરીથી આપવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> અગ્રિમ પદ્ધતિ (Imprest System) ના સિદ્ધાંત મુજબ, દા.ત., શરૂઆતમાં ₹2,000 આપ્યા હોય અને માસના અંતે ₹1,650 ખર્ચાયા હોય (હાથ પર ₹350 વધ્યા હોય), તો મુખ્ય કેશિયર નવા માસની શરૂઆતમાં ફક્ત ખર્ચાયેલી રકમ ₹1,650 જ આપશે, જેથી પેટા કેશિયર પાસે ફરીથી મૂળ અગ્રિમ રકમ (₹350 + ₹1,650 = ₹2,000) થઈ જાય.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સૂત્ર: 'મળેલી નવી રકમ = થયેલો કુલ ખર્ચ' (જેથી શરૂઆતની બાકી હંમેશા Fixed રહે!).</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "ખાનાવાળો પેટા રોકડમેળ રાખવાથી મુખ્ય રોકડમેળમાં નાના-મોટા પરચુરણ ખર્ચાઓની ભીડ થતી નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> સ્ટેશનરી, ટપાલ, ચા-પાણી, રિક્ષાભાડું જેવા રોજેરોજના નાના ખર્ચાઓની નોંધ પેટા રોકડમેળમાં થતી હોવાથી મુખ્ય રોકડમેળનો કાર્યભાર અને લખાણનો બોજ ઘણો ઘટી જાય છે તથા મુખ્ય રોકડમેળ સ્વચ્છ અને સંક્ષિપ્ત રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નાના ખર્ચા = પેટા રોકડમેળ; મોટા વ્યવહારો = મુખ્ય રોકડમેળ (કાર્યભાર અડધો!).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "રોકડમેળની ઉધાર બાજુને 'જાવક બાજુ' અને જમા બાજુને 'આવક બાજુ' કહેવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળની ડાબી (ઉધાર) બાજુએ ધંધામાં આવતી તમામ રોકડ/ચેક નોંધાતા હોવાથી તેને 'આવક બાજુ (Receipt Side)' કહે છે, અને જમણી (જમા) બાજુએ ધંધામાંથી જતી તમામ રોકડ/ચેક નોંધાતા હોવાથી તેને 'જાવક/ચૂકવણી બાજુ (Payment Side)' કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'આવે = ઉધાર (આવક બાજુ)', 'જાય = જમા (જાવક બાજુ)'.</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "રોકડમેળના રોકડ ખાનામાં 'આવે તો ઉધાર, જાય તો જમા' નો નિયમ લાગુ પડે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડ એ ધંધાની માલ-મિલકત (Real Account) છે. તેથી માલ-મિલકત ખાતાના નિયમ મુજબ ધંધામાં રોકડ આવે ત્યારે રોકડમેળની ઉધાર બાજુએ અને ધંધામાંથી રોકડ જાય ત્યારે રોકડમેળની જમા બાજુએ નોંધવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ = માલ-મિલકત ખાતું = 'આવે તો ઉધાર, જાય તો જમા'!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "બેંકમાં ભરેલો ગ્રાહકનો ચેક નકારાય (Dishonour) ત્યારે તેની નોંધ ત્રણ ખાનાવાળા રોકડમેળની જમા બાજુએ બેંક ખાનામાં થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> જ્યારે ગ્રાહકનો ચેક બેંકમાં ભરવામાં આવ્યો હોય ત્યારે ઉધાર બાજુએ બેંક ખાનામાં નોંધ થઈ હોય છે. હવે તે ચેક નકારાતા (Dishonour થતાં) બેંક સિલક ફરીથી ઘટી જાય છે ('ગ્રાહક ખાતે ઉધાર, તે બેંક ખાતે જમા'). તેથી તેની વિરુદ્ધ નોંધ રોકડમેળની જમા બાજુએ બેંક ખાનામાં કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ચેક ભર્યો = ઉધાર બેંક ખાનું', 'ચેક નકારાયો = ઉલટાવીને જમા બેંક ખાનું'!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "બેંક ઓવરડ્રાફ્ટની શરૂઆતની બાકી રોકડમેળમાં જમા બાજુએ બેંક ખાનામાં 'બાકી આગળ લાવ્યા' તરીકે લખાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> બેંક ઓવરડ્રાફ્ટ (Bank Overdraft) એ ધંધાનું ટૂંકા ગાળાનું દેવું (Liability) છે અને તેની હંમેશા 'જમા બાકી' હોય છે. તેથી નવા મહિનાની કે વર્ષની શરૂઆતમાં તેને રોકડમેળની જમા બાજુએ બેંક ખાનામાં 'બાકી આગળ લાવ્યા (બા.આ.લાવ્યા)' તરીકે દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક સિલક (ઉધાર બા.આ.લા.), બેંક ઓવરડ્રાફ્ટ (જમા બા.આ.લા.)!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "બેંક ચાર્જ (Bank Charges) અને બેંક ઓવરડ્રાફ્ટ પરના વ્યાજની નોંધ રોકડમેળની ઉધાર બાજુએ બેંક ખાનામાં થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> બેંક ચાર્જ અને બેંક ઓવરડ્રાફ્ટનું વ્યાજ એ ધંધાના ખર્ચાઓ છે, જે બેંક સીધા આપણા ખાતામાંથી કાપી લે છે. તેથી બેંક સિલક ઘટે છે ('બેંક ચાર્જ/વ્યાજ ખાતે ઉધાર, તે બેંક ખાતે જમા'). પરિણામે તેની નોંધ રોકડમેળની 'જમા બાજુએ' બેંક ખાનામાં થાય છે (ઉધાર બાજુએ નહીં).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકે પૈસા કાપ્યા (ખર્ચ) = જમા બાજુ બેંક ખાનું; બેંકે વ્યાજ/ડિવિડન્ડ જમા કર્યું (આવક) = ઉધાર બાજુ બેંક ખાનું!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ત્રણ ખાનાવાળો રોકડમેળ રાખ્યા પછી ખાતાવહીમાં અલગથી રોકડ ખાતું અને બેંક ખાતું બનાવવાની જરૂર રહેતી નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ત્રણ ખાનાવાળા રોકડમેળમાં રોકડ, બેંક અને વટાવ એમ ત્રણ ખાના હોય છે. તેમાં રોકડ અને બેંક ખાનાઓ પોતે જ ખાતાવહીના 'રોકડ ખાતા' અને 'બેંક ખાતા' ની ગરજ સારે છે (તેમની બાકીઓ સીધી કાચા સરવૈયામાં જાય છે). તેથી ખાતાવહીમાં તે બંને ખાતા અલગથી બનાવવાની જરૂર નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેની 'બાકી' રોકડમેળમાં શોધાય (રોકડ અને બેંક), તેનું અલગ ખાતું ખાતાવહીમાં ન બને!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "ગ્રાહકે સીધા આપણા બેંક ખાતામાં નાણાં જમા કરાવ્યા હોય તો તેની નોંધ રોકડમેળમાં થતી નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ગ્રાહકે સીધા આપણા બેંક ખાતામાં નાણાં જમા કરાવ્યા હોય (દા.ત., NEFT/RTGS/સીધી ડિપોઝિટ દ્વારા) ત્યારે બેંક સિલકમાં વધારો થાય છે ('બેંક ખાતે ઉધાર, તે ગ્રાહક ખાતે જમા'). તેથી જાણ થતાં જ તેની નોંધ રોકડમેળની ઉધાર બાજુએ બેંક ખાનામાં કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક ખાતામાં પૈસા આવ્યા (સીધા કે ચેકથી) = બેંક ખાનામાં ઉધાર!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "જમાખર્ચી વ્યવહાર (Contra Entry) ની ખાતાવહીમાં અલગથી ખતવણી કરવામાં આવતી નથી.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> જમાખર્ચી વ્યવહારની ઉધાર અને જમા બંને અસરો રોકડમેળમાં જ (રોકડ અને બેંક ખાનામાં) પૂર્ણ થઈ જાય છે. રોકડ અને બેંકના અલગ ખાતા ખાતાવહીમાં બનતા ન હોવાથી આ વ્યવહારની બીજે ક્યાંય ખતવણી (Posting) કરવામાં આવતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જ.ખ.' = રોકડમેળમાં જ પૂર્ણ હિસાબ, ખાતાવહીમાં 'No Posting!'</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "ઘાલખાધ (Bad Debts) ની નોંધ રોકડમેળની જમા બાજુએ કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ઘાલખાધ (Bad Debts) એ બિન-રોકડ (Non-cash) નુકસાન છે; તેમાં ધંધામાંથી રોકડ જતી નથી કે બેંક સિલક ઘટતી નથી. તેથી ઘાલખાધની નોંધ રોકડમેળમાં થતી નથી, પરંતુ તેની નોંધ 'ખાસ આમનોંધ (Journal Proper)' માં કરવામાં આવે છે (જો આંશિક રકમ રોકડમાં મળી હોય તો ફક્ત મળેલી રકમ જ રોકડમેળની ઉધાર બાજુએ નોંધાય છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાલખાધ = બિન-રોકડ નુકસાન = ખાસ આમનોંધ (રોકડમેળમાં નહીં!).</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "ખાનાવાળા રોકડમેળમાં વટાવ ખાનું રાખ્યું હોય તો પણ ખાતાવહીમાં 'આપેલ વટાવ ખાતું' અને 'મળેલ વટાવ ખાતું' બનાવવું પડે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળના વટાવ ખાનાઓ ફક્ત 'યાદી (Memorandum Column)' જેવું કામ કરે છે અને તેમની બાકી શોધવામાં આવતી નથી. તેથી સમયના અંતે ઉધાર બાજુના વટાવનો સરવાળો ખાતાવહીમાં 'આપેલ વટાવ ખાતા' ની ઉધાર બાજુએ અને જમા બાજુના વટાવનો સરવાળો 'મળેલ વટાવ ખાતા' ની જમા બાજુએ ખતવવો પડે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ-બેંકનું અલગ ખાતું 'ના', પણ આપેલ/મળેલ વટાવનું અલગ ખાતું 'હા'!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "ખાનાવાળા પેટા રોકડમેળમાં દરેક ખર્ચના ખાનાની આખરની બાકી શોધવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ખાનાવાળા પેટા રોકડમેળમાં ફક્ત મુખ્ય 'આવક/જાવક (રોકડ)' ની જ આખરની બાકી (હાથ પરની પેટા રોકડ સિલક) શોધવામાં આવે છે. સ્ટેશનરી, ટપાલ, પરચુરણ જેવા અલગ-અલગ ખર્ચના ખાનાઓની બાકી શોધાતી નથી, પરંતુ તેમનો ફક્ત સરવાળો કરીને જે-તે ખર્ચ ખાતાની ઉધાર બાજુએ ખતવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પેટા રોકડમેળમાં: 'રોકડની બાકી', 'ખર્ચાના ખાનાઓનો ફક્ત સરવાળો'!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "રોકડમેળની ઉધાર બાજુએ લખેલા વટાવને 'મળેલ વટાવ' (Discount Received) કહે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળની ઉધાર બાજુએ ગ્રાહક પાસેથી રોકડ મળતી વખતે આપણે તેને વટાવ આપીએ છીએ, જે ધંધાનો ખર્ચ છે અને 'આપેલ વટાવ ખાતે ઉધાર' થાય છે. તેથી ઉધાર બાજુનો વટાવ 'આપેલ વટાવ (Discount Allowed)' છે, જ્યારે જમા બાજુનો વટાવ 'મળેલ વટાવ (Discount Received)' હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર બાજુ = ખર્ચ = 'આપેલ વટાવ'; જમા બાજુ = આવક = 'મળેલ વટાવ'!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "સાદા રોકડમેળ (Simple Cash Book) માં ઉધાર અને જમા બંને બાજુએ રકમનું ફક્ત એક જ ખાનું (રોકડનું) હોય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> સાદા રોકડમેળને 'એક ખાનાવાળો રોકડમેળ' પણ કહે છે. તેમાં બેંક કે વટાવના ખાના હોતા નથી; ઉધાર અને જમા એમ બંને બાજુએ રકમનું ફક્ત એક જ (રોકડ રકમનું) ખાનું હોય છે. જે નાના વેપારીઓ ફક્ત રોકડમાં જ વ્યવહાર કરે છે તેઓ માટે આ ખૂબ ઉપયોગી છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાદો = 1 ખાનું (રોકડ); બે ખાનાવાળો = 2; ત્રણ ખાનાવાળો = 3 (રોકડ+બેંક+વટાવ)!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "માલની ઉધાર ખરીદી અને ઉધાર વેચાણની નોંધ રોકડમેળમાં કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> માલની ઉધાર ખરીદીની નોંધ 'ખરીદનોંધ (Purchase Book)' માં અને માલના ઉધાર વેચાણની નોંધ 'વેચાણનોંધ (Sales Book)' માં થાય છે. રોકડમેળમાં ફક્ત 'રોકડ ખરીદી' અને 'રોકડ વેચાણ' ની જ નોંધ કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર માલ = ખરીદ/વેચાણ નોંધ; રોકડ માલ = રોકડમેળ!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "રોકડમેળમાં બધી જ આવકો અને જાવકોની નોંધ તારીખના ક્રમમાં જ કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળ એ મૂળ નોંધનો ચોપડો (Book of Original Entry) છે. આમનોંધ અને અન્ય પેટાનોંધોની જેમ જ રોકડમેળમાં પણ દરેક રોકડ અને બેંક વ્યવહારની નોંધ તારીખના ક્રમમાં (Chronological Order) જ કરવામાં આવે છે, જેથી કોઈ પણ તારીખે રોકડ સિલક સહેલાઈથી જાણી શકાય.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બધી પેટાનોંધો = 'તારીખના ક્રમમાં' (Chronological Order) જ લખાય!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "કર્મચારીને ચેક દ્વારા પગાર ચૂકવવામાં આવે તે જમાખર્ચી વ્યવહાર (Contra Entry) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ચેક દ્વારા પગાર ચૂકવવાની આમનોંધ 'પગાર ખાતે ઉધાર, તે બેંક ખાતે જમા' થાય છે. આ વ્યવહારમાં ફક્ત બેંક ખાનું જ અસર પામે છે (રોકડ ખાનું નહીં), તેથી તેની નોંધ માત્ર રોકડમેળની જમા બાજુએ બેંક ખાનામાં ('પગાર ખાતે') જ થાય છે. તે જમાખર્ચી વ્યવહાર નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માત્ર 'બેંક' અથવા માત્ર 'રોકડ' હોય તો સાદો વ્યવહાર; 'રોકડ + બેંક' બંને હોય તો જ જમાખર્ચી!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "રોકડમેળના ખા.પા. (L.F.) ખાનામાં જમાખર્ચી વ્યવહાર દર્શાવવા માટે 'આ.નોં.' લખવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> રોકડમેળના ખા.પા. (ખાતાવહી પાના નંબર / L.F.) ખાનામાં જમાખર્ચી વ્યવહારની ઓળખ આપવા માટે ગુજરાતીમાં 'જ.ખ.' (અને અંગ્રેજીમાં 'C' - Contra) લખવામાં આવે છે, જે દર્શાવે છે કે આ વ્યવહારની બંને અસરો રોકડમેળમાં જ અપાઈ ગઈ છે અને તેની અલગથી ખતવણી કરવાની નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમાખર્ચીની નિશાની = ખા.પા. માં 'જ.ખ.' (અથવા અંગ્રેજીમાં 'C')!</p></div>"
+      }
+    ]
   }
 };
