@@ -155,5 +155,162 @@ var Std11_Com_Account_Part1_TrueFalse = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> હિસાબી ચોપડે કોઈ પણ વ્યવહારની નોંધ કરતા પહેલાં તેનો આધારભૂત લેખિત પુરાવો હોવો જરૂરી છે. બિલ, કેશ મેમો, રસીદ કે ડેબિટ/ક્રેડિટ નોટ જેવા આ લેખિત પુરાવાને 'વાઉચર' કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાઉચર વગર હિસાબમાં કોઈ નોંધ ન થાય — વાઉચર એટલે વ્યવહારનું સાચું 'સબૂત (Proof)'!</p></div>"
       }
     ]
+  },
+  "2": {
+    "chapter": 2,
+    "chapter_name": "વ્યવહારોની દ્વિ-અસર અને ખાતાના પ્રકાર",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "ધંધાના દરેક આર્થિક વ્યવહાર (Economic Transaction) ની ઓછામાં ઓછી બે અસર થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> દ્વિનોંધી નામા પદ્ધતિ (Double Entry System) મુજબ દરેક આર્થિક વ્યવહારમાં ઓછામાં ઓછા બે ખાતા સંકળાયેલા હોય છે — એક ખાતું ઉધાર (Debit) થાય છે અને બીજું ખાતું જમા (Credit) થાય છે. તેથી દરેક આર્થિક વ્યવહારની ઓછામાં ઓછી બે અસર (એક ઉધાર અને એક જમા) થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'દ્વિનોંધી = બે હાથ, બે અસર' — એક ખાતે ઉધાર (Debit) તો બીજા ખાતે સમાન રકમે જમા (Credit)!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "કર્મચારીને માસિક ₹10,000 ના પગારે નોકરીએ રાખવાનો નિર્ણય એ આર્થિક વ્યવહાર (Economic Transaction) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> કર્મચારીની ફક્ત નિમણૂક કરવી એ ભવિષ્યની ઘટના છે; હાલમાં કોઈ નાણાકીય લેવડદેવડ કે રોકડ/દેવાની અસર ઊભી થઈ નથી. તેથી તે બિન-આર્થિક વ્યવહાર (Non-Economic Transaction) છે અને તેની ચોપડે નોંધ થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'નોકરીએ રાખ્યો, ઓર્ડર મળ્યો, આયોજન કર્યું' = નાણાંની આપ-લે નથી = બિન-આર્થિક વ્યવહાર (નોંધ ન થાય)!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "₹5,000 નો માલ મહેશ પાસેથી ખરીદ્યો — આ ઉધાર વ્યવહાર (Credit Transaction) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> વ્યવહારમાં વ્યક્તિનું નામ (મહેશ) સ્પષ્ટ આપેલું છે, પરંતુ 'રોકડ' કે 'ચેક' શબ્દનો કોઈ ઉલ્લેખ નથી. નામાના નિયમ મુજબ જ્યારે વ્યક્તિનું નામ હોય અને રોકડ/ચેકનો ઉલ્લેખ ન હોય ત્યારે તે વ્યવહાર ઉધાર વ્યવહાર ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'નામ છે + રોકડ/ચેક નથી = ઉધાર વ્યવહાર' (અહીં મહેશ લેણદાર બનશે).</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "₹8,000 નો માલ રોકડેથી રમેશને વેચ્યો — આ ઉધાર વ્યવહાર (Credit Transaction) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> આ વ્યવહારમાં રમેશ (વ્યક્તિનું નામ) હોવા છતાં 'રોકડેથી' શબ્દનો સ્પષ્ટ ઉલ્લેખ છે. તેથી તે રોકડ વ્યવહાર (Cash Transaction) ગણાય છે, ઉધાર વ્યવહાર નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'નામ + રોકડ/ચેક' = હંમેશા રોકડ વ્યવહાર! (રોકડ શબ્દ નામ પર ભારે પડે છે).</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "₹15,000 નું ફર્નિચર ખરીદ્યું — આ રોકડ વ્યવહાર (Cash Transaction) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> આ વ્યવહારમાં ન તો કોઈ વ્યક્તિનું નામ આપેલું છે કે ન તો 'ઉધાર' શબ્દનો ઉલ્લેખ છે. તેથી નામાના નિયમ મુજબ તે રોકડ વ્યવહાર (Cash Transaction) ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'નામ નથી + ઉધાર શબ્દ નથી = સીધો રોકડ વ્યવહાર!' (ફર્નિચર આવે, રોકડ જાય).</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "₹20,000 નો માલ મોકલવાનો ઓર્ડર મળ્યો — આ વ્યવહારની ચોપડે નોંધ કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> ફક્ત માલ મોકલવાનો ઓર્ડર મળ્યો છે, પરંતુ હજી સુધી માલ મોકલ્યો નથી કે નાણાંની લેવડદેવડ થઈ નથી. તેથી તે બિન-આર્થિક વ્યવહાર છે અને તેની હિસાબી ચોપડે કોઈ નોંધ થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઓર્ડર આપવો કે મળવો' = કોઈ માલ કે રોકડની આપ-લે નહીં = નોંધ થાય નહીં!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "માલિકનું મૂડી ખાતું (Capital A/c) અને ઉપાડ ખાતું (Drawings A/c) બંને વ્યક્તિ ખાતા (Personal Accounts) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> નામાના અલગ અસ્તિત્વના ખ્યાલ મુજબ ધંધાનો માલિક જીવંત (કુદરતી) વ્યક્તિ છે. માલિક ધંધામાં મૂડી લાવે ત્યારે મૂડી ખાતું અને અંગત વપરાશ માટે રકમ/માલ લઈ જાય ત્યારે ઉપાડ ખાતું વપરાય છે. બંને માલિકનું પ્રતિનિધિત્વ કરતાં હોવાથી વ્યક્તિ ખાતા છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મૂડી-ઉપાડ = માલિકની ઓળખ = વ્યક્તિ ખાતું' (મૂડી હંમેશા જમા, ઉપાડ હંમેશા ઉધાર).</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "બેંક ખાતું (Bank Account) એ માલ-મિલકત ખાતું (Real Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> બેંક એ કાયદાની દૃષ્ટિએ સ્થાપિત થયેલી કૃત્રિમ વ્યક્તિ (Artificial Person) છે (જેમ કે સ્ટેટ બેંક ઓફ ઇન્ડિયા, બેંક ઓફ બરોડા). તેથી બેંક ખાતું એ વ્યક્તિ ખાતું (Personal Account) છે, માલ-મિલકત ખાતું નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રોકડ = માલ-મિલકત (Real), પરંતુ બેંક = કૃત્રિમ વ્યક્તિ (Personal)' — આ બોર્ડનો ફેવરિટ સવાલ છે!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "રોકડ ખાતું (Cash Account) એ માલ-મિલકત ખાતું (Real Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> રોકડ (Cash) એ ધંધાની દૃશ્ય ચાલુ મિલકત (Tangible Current Asset) છે. તમામ દૃશ્ય અને અદૃશ્ય મિલકતોના ખાતા માલ-મિલકત ખાતા (Real Accounts) ના પ્રકારમાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જે નોટ હાથમાં દેખાય ને ગણી શકાય તે મિલકત = રોકડ = માલ-મિલકત ખાતું (આવે તો ઉધાર, જાય તો જમા)'.</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "પાઘડી (Goodwill), પેટન્ટ (Patent) અને ટ્રેડમાર્ક (Trademark) જેવી અદૃશ્ય મિલકતો ઉપજ-ખર્ચ ખાતાના પ્રકારમાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> પાઘડી, પેટન્ટ, ટ્રેડમાર્ક અને કોપીરાઇટ ભલે નરી આંખે ન દેખાતી હોય, પરંતુ તે ધંધાની કાયમી અદૃશ્ય મિલકતો (Intangible Assets) છે. તેથી તે તમામ માલ-મિલકત ખાતા (Real Accounts) ના પ્રકારમાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'દૃશ્ય હોય કે અદૃશ્ય, મિલકત તો મિલકત જ!' — પાઘડી-પેટન્ટ-ટ્રેડમાર્ક = માલ-મિલકત ખાતા (Real).</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ચૂકવવાનો બાકી પગાર (Outstanding Salary) ખાતું એ વ્યક્તિ ખાતું (Personal Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> ફક્ત 'પગાર ખાતું' ઉપજ-ખર્ચ ખાતું છે, પરંતુ 'ચૂકવવાનો બાકી પગાર' એ એવા કર્મચારીઓ (વ્યક્તિઓ) નું પ્રતિનિધિત્વ કરે છે જેમને પગાર આપવાનો બાકી છે. તેથી તે પ્રતિનિધિત્વ કરતું વ્યક્તિ ખાતું (Representative Personal Account) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખર્ચ/આવકની આગળ 'બાકી' કે 'અગાઉથી' શબ્દ લાગે તો તરત જ 'વ્યક્તિ ખાતું' બની જાય!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "અગાઉથી ચૂકવેલ વીમા પ્રીમિયમ (Prepaid Insurance Premium) ખાતું એ ઉપજ-ખર્ચ ખાતું (Nominal Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> ફક્ત 'વીમા પ્રીમિયમ ખાતું' એ ઉપજ-ખર્ચ ખાતું છે, પરંતુ 'અગાઉથી ચૂકવેલ વીમા પ્રીમિયમ' એ વીમા કંપની પાસેથી મળવાના બાકી લાભ/લેણાનું પ્રતિનિધિત્વ કરે છે. તેથી તે વ્યક્તિ ખાતું (Personal Account) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'એકલો ખર્ચ = ઉપજ-ખર્ચ; અગાઉથી/બાકી સાથે = વ્યક્તિ ખાતું!'</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "મિલકત પર ગણેલો ઘસારો (Depreciation) એ બિન-રોકડ આર્થિક વ્યવહાર છે અને ઘસારા ખાતું ઉપજ-ખર્ચ ખાતું છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> ઘસારો મિલકતના મૂલ્યમાં થતો કાયમી ઘટાડો છે, જેમાં રોકડની આપ-લે થતી નથી તેથી તે બિન-રોકડ આંતરિક આર્થિક વ્યવહાર છે. તેમજ ઘસારો ધંધાનો ખર્ચ/નુકસાન હોવાથી ઘસારા ખાતું ઉપજ-ખર્ચ ખાતું (Nominal Account) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઘસારો = રોકડ ન જાય, છતાં ખર્ચ થાય!' (ઘસારા ખાતે ઉધાર તે મિલકત ખાતે જમા).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "યંત્ર પર ₹2,000 ઘસારો ગણ્યો — આ વ્યવહારમાં બંને અસર માલ-મિલકત ખાતા (Real Accounts) ને થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> આ વ્યવહારમાં બે ખાતા સંકળાયેલા છે: (1) ઘસારા ખાતું — જે ઉપજ-ખર્ચ ખાતું (Nominal Account) છે (ખર્ચ હોવાથી ઉધાર થાય), અને (2) યંત્ર ખાતું — જે માલ-મિલકત ખાતું (Real Account) છે (મૂલ્ય ઘટે એટલે જમા થાય). તેથી બંને અસર માલ-મિલકત ખાતાને થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઘસારો (Nominal - ઉધાર)' અને 'યંત્ર (Real - જમા)' = બે અલગ પ્રકારના ખાતા!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "વ્યક્તિ ખાતા (Personal Account) નો ઉધાર-જમાનો નિયમ 'લેનાર ખાતે ઉધાર અને આપનાર ખાતે જમા' છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> દ્વિનોંધી નામા પદ્ધતિના સુવર્ણ નિયમ (Golden Rule) મુજબ વ્યક્તિ ખાતામાં જે વ્યક્તિ ધંધામાંથી લાભ લે (Receiver) તેના ખાતે ઉધાર અને જે વ્યક્તિ ધંધાને લાભ આપે (Giver) તેના ખાતે જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'લેનાર લાભ લે = ઉધાર (Dr), આપનાર લાભ આપે = જમા (Cr)' — P = Receiver Dr, Giver Cr.</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "માલ-મિલકત ખાતા (Real Account) નો નિયમ 'ખર્ચ કે નુકસાન ખાતે ઉધાર અને ઉપજ કે લાભ ખાતે જમા' છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> 'ખર્ચ કે નુકસાન ખાતે ઉધાર અને ઉપજ કે લાભ ખાતે જમા' એ ઉપજ-ખર્ચ ખાતાનો નિયમ છે. માલ-મિલકત ખાતાનો સાચો નિયમ 'આવે તો ઉધાર અને જાય તો જમા' છે.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ખાતાનો પ્રકાર</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉધારનો નિયમ (Debit)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>જમાનો નિયમ (Credit)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px;'>વ્યક્તિ ખાતું (Personal)</td><td style='border:1px solid #cbd5e1; padding:8px;'>લેનાર ખાતે ઉધાર</td><td style='border:1px solid #cbd5e1; padding:8px;'>આપનાર ખાતે જમા</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>માલ-મિલકત ખાતું (Real)</td><td style='border:1px solid #cbd5e1; padding:8px;'>આવે તો ઉધાર</td><td style='border:1px solid #cbd5e1; padding:8px;'>જાય તો જમા</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>ઉપજ-ખર્ચ ખાતું (Nominal)</td><td style='border:1px solid #cbd5e1; padding:8px;'>ખર્ચ કે નુકસાન ખાતે ઉધાર</td><td style='border:1px solid #cbd5e1; padding:8px;'>ઉપજ કે લાભ ખાતે જમા</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'P-R-N' ગોલ્ડન ચાવી: P=લે-આપ, R=આવે-જાય, N=ખર્ચ-ઉપજ!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "ઘાલખાધ (Bad Debts) ખાતું એ ઉપજ-ખર્ચ ખાતું (Nominal Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> દેવાદાર પાસેથી લેવાની નીકળતી રકમ જ્યારે વસૂલ થઈ ન શકે ત્યારે તેને ઘાલખાધ કહેવાય છે. તે ધંધા માટે સીધું નુકસાન (Loss) હોવાથી ઘાલખાધ ખાતું ઉપજ-ખર્ચ ખાતું (Nominal Account) છે અને તે હંમેશા ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પૈસા ડૂબ્યા = ઘાલખાધ = નુકસાન = ઉપજ-ખર્ચ ખાતું (હંમેશા ઉધાર)'.</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "ઘાલખાધ પરત (Bad Debts Recovered) ખાતું એ વ્યક્તિ ખાતું (Personal Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> અગાઉ માંડી વાળેલી ઘાલખાધની રકમ જ્યારે ભવિષ્યમાં પાછી મળે ત્યારે તેને ઘાલખાધ પરત કહે છે. તે ધંધાની અનપેક્ષિત ઉપજ કે લાભ (Income/Gain) છે, તેથી તે ઉપજ-ખર્ચ ખાતું (Nominal Account) છે અને જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ડૂબેલા પૈસા પાછા આવ્યા = ઘાલખાધ પરત = લાભ/ઉપજ = ઉપજ-ખર્ચ ખાતું (જમા)'.</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "દેવાદાર (Debtor) અને લેણદાર (Creditor) બંને વ્યક્તિ ખાતા (Personal Accounts) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> દેવાદાર એટલે જે વ્યક્તિ પાસેથી ધંધાને રકમ લેવાની બાકી હોય અને લેણદાર એટલે જે વ્યક્તિને ધંધાએ રકમ ચૂકવવાની બાકી હોય. આ બંને કુદરતી કે કૃત્રિમ વ્યક્તિઓ હોય છે, તેથી તે વ્યક્તિ ખાતા (Personal Accounts) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'દેવાદાર પાસેથી લેવાનું (મિલકત), લેણદારને આપવાનું (દેવું) — પણ બંને છે તો વ્યક્તિ જ!'</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "ખરીદ ખાતું, વેચાણ ખાતું અને વેચાણ પરત ખાતું એ ઉપજ-ખર્ચ ખાતા (Nominal Accounts) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GSEB પાઠ્યપુસ્તક મુજબ ખરીદ ખાતું, વેચાણ ખાતું, ખરીદ પરત ખાતું અને વેચાણ પરત ખાતું એ માલની અવરજવર દર્શાવતા 'માલના ખાતા' (Goods Accounts) છે, જેનો સમાવેશ માલ-મિલકત ખાતા (Real Accounts) ના પ્રકારમાં થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ખરીદ, વેચાણ, ખરીદ પરત, વેચાણ પરત' = માલના ખાતા = માલ-મિલકત ખાતા (Real Accounts)!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "આવકમાલ ગાડાભાડું (Carriage Inward) અને જાવકમાલ ગાડાભાડું (Carriage Outward) બંને ઉપજ-ખર્ચ ખાતા (Nominal Accounts) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> આવકમાલ ગાડાભાડું એ માલ ખરીદતી વખતે થતો ખર્ચ છે અને જાવકમાલ ગાડાભાડું એ માલ વેચતી વખતે થતો ખર્ચ છે. બંને ધંધાના ખર્ચ (Expenses) હોવાથી ઉપજ-ખર્ચ ખાતા (Nominal Accounts) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ભાડું, મજૂરી, ગાડાભાડું — ખર્ચ એટલે ઉપજ-ખર્ચ ખાતું (Nominal)' (બંને ઉધાર થાય).</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "મળવાનું બાકી વ્યાજ (Accrued Interest) ખાતું એ ઉપજ-ખર્ચ ખાતું (Nominal Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> ફક્ત 'મળેલ વ્યાજ' ઉપજ-ખર્ચ ખાતું છે, પરંતુ 'મળવાનું બાકી વ્યાજ' એ જે વ્યક્તિ/સંસ્થા પાસેથી વ્યાજ લેવાનું બાકી છે તેનું પ્રતિનિધિત્વ કરે છે. તેથી તે વ્યક્તિ ખાતું (Representative Personal Account) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મળવાનું બાકી / ચૂકવવાનું બાકી' શબ્દ દેખાય એટલે તરત જ 'વ્યક્તિ ખાતું' ટીક કરવું!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "અગાઉથી મળેલ ભાડું (Pre-received Rent) ખાતું એ વ્યક્તિ ખાતું (Personal Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> અગાઉથી મળેલ ભાડું એ ભાડૂઆત (વ્યક્તિ) પાસેથી ચાલુ વર્ષ પહેલાં મળેલી રકમ છે, જે ધંધાનું દેવું/જવાબદારી દર્શાવે છે અને તે વ્યક્તિનું પ્રતિનિધિત્વ કરે છે. તેથી તે વ્યક્તિ ખાતું (Personal Account) છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અગાઉથી મળેલ ભાડું = ધંધાનું દેવું = પ્રતિનિધિત્વ કરતું વ્યક્તિ ખાતું'.</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "નામાની દૃષ્ટિએ ખાતાઓનું મુખ્ય બે પ્રકારમાં વર્ગીકરણ થાય છે: માલ-મિલકત ખાતા અને ઉપજ-ખર્ચ ખાતા.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> ખાતાઓનું મુખ્ય બે પ્રકારમાં વર્ગીકરણ થાય છે: (1) વ્યક્તિ ખાતા (Personal Accounts) અને (2) બિન-વ્યક્તિ ખાતા (Impersonal Accounts). બિન-વ્યક્તિ ખાતાના બે પેટા પ્રકાર પડે છે: માલ-મિલકત ખાતા (Real) અને ઉપજ-ખર્ચ ખાતા (Nominal).<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>મુખ્ય પ્રકાર</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>પેટા પ્રકાર</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉદાહરણ</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px;'>વ્યક્તિ ખાતા</td><td style='border:1px solid #cbd5e1; padding:8px;'>કુદરતી, કૃત્રિમ, પ્રતિનિધિત્વ કરતાં</td><td style='border:1px solid #cbd5e1; padding:8px;'>રમેશ, બેંક, બાકી પગાર</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>બિન-વ્યક્તિ ખાતા</td><td style='border:1px solid #cbd5e1; padding:8px;'>માલ-મિલકત ખાતા (Real)</td><td style='border:1px solid #cbd5e1; padding:8px;'>રોકડ, ફર્નિચર, માલ, પાઘડી</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px;'>બિન-વ્યક્તિ ખાતા</td><td style='border:1px solid #cbd5e1; padding:8px;'>ઉપજ-ખર્ચ ખાતા (Nominal)</td><td style='border:1px solid #cbd5e1; padding:8px;'>પગાર, ભાડું, મળેલ વ્યાજ</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મુખ્ય 2 (વ્યક્તિ + બિન-વ્યક્તિ), કુલ વ્યવહારુ 3 (વ્યક્તિ + માલ-મિલકત + ઉપજ-ખર્ચ)'!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "₹5,000 નો માલ ખરીદ્યો, જેની રકમ ચેકથી ચૂકવી — આ રોકડ (બેંક) વ્યવહાર છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> ચેકથી ચૂકવણી થવાથી બેંક સિલક તરત જ ઘટે છે અને લેવડદેવડ પૂર્ણ થઈ જાય છે (કોઈ ઉધાર કે દેવું ઊભું થતું નથી). તેથી ચેકથી થયેલા વ્યવહારને રોકડ (બેંક) વ્યવહાર ગણવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ચેક = બેંક દ્વારા રોકડની આપ-લે = રોકડ વ્યવહાર!' (અહીં બેંક ખાતું જમા થાય).</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "બિન-આર્થિક વ્યવહારોનું નાણાકીય મૂલ્ય માપી શકાય છે અને તેને હિસાબી ચોપડે નોંધવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> જે વ્યવહારોનું નાણાકીય મૂલ્ય માપી શકાતું નથી અને જેનાથી ધંધાની રોકડ, મિલકત કે દેવામાં કોઈ ફેરફાર થતો નથી તેને બિન-આર્થિક વ્યવહાર કહે છે. આવા વ્યવહારોની હિસાબી ચોપડે નોંધ થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જે નાણાંમાં ન માપાય = બિન-આર્થિક = ચોપડે NO ENTRY!'</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "રિલાયન્સ ઇન્ડસ્ટ્રીઝ લિ., ગુજરાત વિદ્યુત બોર્ડ અને રાજકોટ મ્યુનિસિપલ કોર્પોરેશન એ કૃત્રિમ વ્યક્તિ ખાતા (Artificial Personal Accounts) ના ઉદાહરણો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> કાયદા દ્વારા અસ્તિત્વમાં આવેલી સંસ્થાઓ, કંપનીઓ, બોર્ડ, કોર્પોરેશન, સહકારી મંડળીઓ, ક્લબ વગેરેને કૃત્રિમ વ્યક્તિઓ ગણવામાં આવે છે. તેથી તેમના ખાતા કૃત્રિમ વ્યક્તિ ખાતા કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'કાયદાથી બનેલી સંસ્થા/કંપની/બેંક/બોર્ડ = કૃત્રિમ વ્યક્તિ ખાતું!'</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "બેંક ઓવરડ્રાફ્ટ (Bank Overdraft) ખાતું એ માલ-મિલકત ખાતું (Real Account) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> બેંક ઓવરડ્રાફ્ટ એ બેંક (કૃત્રિમ વ્યક્તિ) પાસેથી લીધેલું ટૂંકા ગાળાનું દેવું છે. બેંક એ કૃત્રિમ વ્યક્તિ હોવાથી બેંક ઓવરડ્રાફ્ટ ખાતું પણ વ્યક્તિ ખાતું (Personal Account) છે, માલ-મિલકત ખાતું નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'બેંક ખાતું હોય કે બેંક ઓવરડ્રાફ્ટ — બેંક આવે એટલે વ્યક્તિ ખાતું જ!'</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "ધંધાકીય વ્યવહારને ચોપડે નોંધવા માટે વાઉચર (Voucher) એ લેખિત આધારભૂત પુરાવો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><b>કારણ (Exact Reason):</b> ધંધાનો દરેક આર્થિક વ્યવહાર લેખિત પુરાવા (જેમ કે રોકડ મેમો, ઇન્વોઇસ/બિલ, પહોંચ, ચેક કાઉન્ટરફોઇલ, ડેબિટ/ક્રેડિટ નોટ) ના આધારે જ નોંધવામાં આવે છે, જેને વાઉચર કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વાઉચર વગર નામાની નોંધ નહીં' — વાઉચર = વ્યવહારનો પાકો લેખિત પુરાવો!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "₹10,000 નું કમિશન મળ્યું — આ વ્યવહારમાં કમિશન ખાતું ઉધાર થાય છે અને રોકડ ખાતું જમા થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> કમિશન મળવાથી ધંધામાં રોકડ આવે છે. માલ-મિલકત ખાતાના નિયમ ('આવે તો ઉધાર') મુજબ રોકડ ખાતું ઉધાર થાય છે. તેમજ મળેલ કમિશન ધંધાની ઉપજ હોવાથી ઉપજ-ખર્ચ ખાતાના નિયમ ('ઉપજ કે લાભ જમા') મુજબ કમિશન ખાતું જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રોકડ આવે = રોકડ ઉધાર (Dr), કમિશન ઉપજ = કમિશન જમા (Cr)' — સાચી નોંધ: રોકડ ખાતે ઉધાર તે મળેલ કમિશન ખાતે જમા.</p></div>"
+      }
+    ]
   }
 };
