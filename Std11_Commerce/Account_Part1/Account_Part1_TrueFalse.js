@@ -469,5 +469,162 @@ var Std11_Com_Account_Part1_TrueFalse = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><b>કારણ (Exact Reason):</b> GST કાયદા હેઠળ માલ કે સેવાની આયાત (Import) ને <b>આંતરરાજ્ય પૂર્તિ (Inter-state Supply)</b> ગણવામાં આવે છે. તેથી આયાત પર SGST નહીં, પરંતુ કેન્દ્ર સરકાર દ્વારા <b>IGST</b> (તેમજ લાગુ પડતી મૂળ સીમા જકાત) વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્ય બહાર કે દેશ બહાર (આયાત-નિકાસ) = હંમેશાં IGST લાગુ પડે, SGST ક્યારેય નહીં!</p></div>"
       }
     ]
+  },
+  "4": {
+    "chapter": 4,
+    "chapter_name": "આમનોંધ",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "આમનોંધને 'મૂળભૂત નોંધનો ચોપડો' (Book of Original Entry) કહેવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ધંધાકીય વ્યવહાર બન્યા પછી વાઉચરોના આધારે તેની સૌપ્રથમ નોંધ આમનોંધના ચોપડામાં જ કરવામાં આવે છે. ત્યારબાદ તેમાંથી ખાતાવહી (Ledger) માં ખતવણી થાય છે. આથી આમનોંધને 'મૂળભૂત નોંધનો ચોપડો' અથવા 'પાયાનો ચોપડો' (Book of Primary Entry) કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાઉચર → આમનોંધ (મૂળ ચોપડો) → ખાતાવહી (મુખ્ય ચોપડો). પ્રથમ પગથિયું હંમેશા આમનોંધ જ હોય!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "આમનોંધમાં વ્યવહારોની નોંધ ખાતાવહી (Ledger) માંથી જોઈને કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> આમનોંધમાં વ્યવહારોની નોંધ ખાતાવહીમાંથી નહીં, પરંતુ આધારદસ્તાવેજો એટલે કે વાઉચરો (Vouchers - જેમ કે બિલ, ભરતીયું, રસીદ, ચેકનું અડધિયું વગેરે) ના આધારે સૌપ્રથમ કરવામાં આવે છે. ઊલટું, ખાતાવહીમાં ખતવણી આમનોંધમાંથી જોઈને કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધનો આધાર 'વાઉચર' છે અને ખાતાવહીનો આધાર 'આમનોંધ' છે — ક્રમ ક્યારેય ઊલટો ન કરવો.</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "ફ્રેન્ચ શબ્દ 'Jour' નો અર્થ 'દિવસ' થાય છે, જેના પરથી અંગ્રેજી શબ્દ 'Journal' (આમનોંધ) બન્યો છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> અંગ્રેજી શબ્દ 'Journal' મૂળ ફ્રેન્ચ શબ્દ 'Jour' પરથી ઊતરી આવ્યો છે, જેનો અર્થ 'દિવસ' (Day) થાય છે. તેથી 'Journal' નો અર્થ ધંધાના દૈનિક વ્યવહારોની નોંધ રાખતો ચોપડો (Daily Record Book) થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ફ્રેન્ચ 'Jour' = દિવસ → Journal = રોજિંદા વ્યવહારોની નોંધ (આમનોંધ). MCQ માટે પણ અત્યંત IMP!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "આમનોંધમાં વ્યવહારોની નોંધ ખાતાના પ્રકાર મુજબ વર્ગીકૃત કરીને કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> આમનોંધમાં વ્યવહારોની નોંધ ખાતાના પ્રકાર મુજબ નહીં, પરંતુ વ્યવહાર બન્યાના તારીખવાર ક્રમમાં (Chronological Order / કાલાનુક્રમમાં) કરવામાં આવે છે. ખાતાના પ્રકાર મુજબ વર્ગીકરણનું કાર્ય ખાતાવહી (Ledger) માં થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધ = તારીખવાર નોંધ (કાલાનુક્રમ); ખાતાવહી = ખાતાવાર વર્ગીકરણ.</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "આમનોંધના નમૂનામાં કુલ પાંચ ખાનાં (Columns) હોય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> આમનોંધના પ્રમાણિત નમૂનામાં કુલ પાંચ ખાનાં હોય છે: (1) તારીખ, (2) વિગત, (3) ખા.પા. (ખાતાવહી પાના નંબર), (4) ઉધાર (₹) અને (5) જમા (₹).<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>તારીખ</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>વિગત</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ખા.પા.</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉધાર (₹)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>જમા (₹)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>1</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>2</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>3</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>4</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>5</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'તા-વિ-ખા-ઉ-જ' (5 ખાનાં) = આમનોંધનો પાક્કો નમૂનો!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "આમનોંધના 'ખા.પા.' (L.F.) ખાનામાં આમનોંધના પોતાના પાનાનો નંબર લખવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> આમનોંધના 'ખા.પા.' (ખાતાવહી પાના નંબર / Ledger Folio - L.F.) ખાનામાં જે તે ખાતું ખાતાવહી (Ledger) ના કયા પાના નંબર પર ખતવવામાં આવ્યું છે, તે ખાતાવહીનો પાના નંબર લખવામાં આવે છે, આમનોંધનો નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સામસામેના નંબર! આમનોંધમાં 'ખા.પા.' (ખાતાવહી પાના નં.) અને ખાતાવહીમાં 'નોં.પા.' (આમનોંધ પાના નં.) લખાય.</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "દરેક આમનોંધની નીચે 'બાબતજે' (Narration) લખવાથી વ્યવહારની ટૂંકી સમજૂતી મળે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> દરેક આમનોંધ લખ્યા પછી કૌંસમાં 'બાબતજે:' લખીને વ્યવહારની ટૂંકી અને સ્પષ્ટ વિગત આપવામાં આવે છે, જેનાથી ભવિષ્યમાં કોઈપણ વ્યક્તિ વ્યવહારનું કારણ અને સ્વરૂપ સરળતાથી સમજી શકે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાબતજે વિનાની આમનોંધ અધૂરી ગણાય — પરીક્ષામાં માર્ક્સ ન કપાય તે માટે દરેક એન્ટ્રી નીચે '...તેના.' લખીને બાબતજે અવશ્ય લખવી!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "આમનોંધના પાનાના અંતે કરવામાં આવતા 'સરવાળા આગળ લઈ ગયા' (Total c/f) માં ઉધાર અને જમા બાજુનો સરવાળો અલગ-અલગ હોઈ શકે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> દ્વિનોંધી નામાપદ્ધતિના સિદ્ધાંત મુજબ દરેક આમનોંધમાં ઉધાર અને જમા રકમ હંમેશા સરખી હોય છે. તેથી દરેક પાનાના અંતે 'સરવાળા આગળ લઈ ગયા' (Total c/f) અને અંતે કુલ સરવાળામાં ઉધાર તથા જમા બાજુનો સરવાળો હંમેશા બરાબર (Equal) જ હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન રૂલ — ઉધારનો કુલ સરવાળો = જમાનો કુલ સરવાળો. જો અલગ આવે તો નોંધમાં ક્યાંક ભૂલ છે!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "એક જ તારીખે એકથી વધુ વ્યવહારોમાં કોઈ એક ખાતું સામાન્ય રીતે ઉધાર કે જમા થતું હોય, ત્યારે તેની 'સંયુક્ત આમનોંધ' (Compound Journal Entry) લખી શકાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> સમય અને જગ્યા બચાવવા માટે જ્યારે એક જ તારીખે બનેલા બે કે તેથી વધુ વ્યવહારોમાં કોઈ એક ખાતું સામાન્ય (Common) રીતે ઉધાર અથવા જમા થતું હોય, ત્યારે અલગ-અલગ નોંધ કરવાને બદલે એક જ 'સંયુક્ત આમનોંધ' (Compound Journal Entry) લખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સંયુક્ત આમનોંધ માટે 2 શરતો: (1) તારીખ સરખી હોવી જોઈએ, (2) ઓછામાં ઓછું 1 ખાતું કોમન (સામાન્ય) હોવું જોઈએ!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "ધંધાનો માલિક પોતાના અંગત વપરાશ માટે ધંધામાંથી રોકડ કે માલ લઈ જાય, ત્યારે 'મૂડી ખાતું' ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> માલિક પોતાના અંગત વપરાશ માટે ધંધામાંથી રોકડ, માલ કે મિલકત લઈ જાય, ત્યારે તેને 'ઉપાડ' (Drawings) કહેવામાં આવે છે. તેથી મૂડી ખાતું નહીં, પરંતુ 'ઉપાડ ખાતું' (Drawings A/c) ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિક ધંધામાં લાવે → મૂડી ખાતે જમા; માલિક ધંધામાંથી લઈ જાય → ઉપાડ ખાતે ઉધાર!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ધંધો શરૂ કરતી વખતે માલિક રોકડ, માલ કે મિલકત ધંધામાં લાવે, ત્યારે 'મૂડી ખાતું' જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> માલિક વ્યક્તિ છે અને ધંધો એક અલગ કૃત્રિમ અસ્તિત્વ ધરાવે છે. માલિક ધંધાને રોકડ, માલ કે મિલકત આપનાર (Giver) છે, તેથી વ્યક્તિ ખાતાના નિયમ 'લાભ આપનાર ખાતે જમા' મુજબ માલિકનું પ્રતિનિધિત્વ કરતું 'મૂડી ખાતું' (Capital A/c) જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધંધામાં જે-જે વસ્તુ આવે તે બધી ઉધાર અને કુલ સરવાળો મૂડી ખાતે જમા!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "વેપારી વટાવ (Trade Discount) ની રકમની આમનોંધના ચોપડે અલગથી નોંધ કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> વેપારી વટાવ (Trade Discount) માલની ખરીદી કે વેચાણ વખતે છાપેલી/મૂળ કિંમતમાંથી સીધો બાદ કરવામાં આવે છે અને તેની ચોપડે અલગથી કોઈ નોંધ થતી નથી. માત્ર ચોખ્ખી રકમ (મૂળ કિંમત − વેપારી વટાવ) જ આમનોંધમાં નોંધાય છે.<br><br><b>ગણતરી (Working Notes):</b> ઉદાહરણ તરીકે, ₹10,000 નો માલ 10% વેપારી વટાવે ખરીદ્યો:<br>• મૂળ કિંમત = ₹10,000<br>• બાદ: 10% વેપારી વટાવ = ₹1,000 (ચોપડે નોંધાતો નથી)<br>• ચોખ્ખી નોંધપાત્ર રકમ = ₹9,000<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વેપારી વટાવ = ગણવો ખરો, પણ ચોપડે લખવો નહીં!' (Deduct it, don't record it!)</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "રોકડ વટાવ (Cash Discount) ની રકમની આમનોંધના ચોપડે અલગથી નોંધ કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડ વટાવ (Cash Discount) નાણાંની ઝડપી ચૂકવણી કે વસૂલાત માટે આપવામાં કે મેળવવામાં આવે છે. તે ધંધા માટે વાસ્તવિક ખર્ચ (આપેલ વટાવ) અથવા વાસ્તવિક આવક (મળેલ વટાવ) હોવાથી ઉપજ-ખર્ચ ખાતાના નિયમ મુજબ ચોપડે અલગથી નોંધવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ વટાવ હંમેશા 'રોકડ/બેંક ખાતા' નો સગો ભાઈ છે — જ્યાં રોકડ/બેંક ઉધાર ત્યાં વટાવ ઉધાર, જ્યાં રોકડ/બેંક જમા ત્યાં વટાવ જમા!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "મળેલ વટાવ (Discount Received) એ ધંધા માટે ખર્ચ હોવાથી ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> જ્યારે ધંધો વેપારી/લેણદારને નાણાં ચૂકવે ત્યારે ઓછી રકમ ચૂકવવી પડે તેને 'મળેલ વટાવ' કહેવાય. તે ધંધા માટે ઉપજ/લાભ (Income/Gain) છે, તેથી ઉપજ-ખર્ચ ખાતાના નિયમ 'આવક કે લાભ ખાતે જમા' મુજબ 'મળેલ વટાવ ખાતું' જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આપેલ વટાવ = ખર્ચ = ઉધાર; મળેલ વટાવ = આવક/લાભ = જમા!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "આપેલ વટાવ (Discount Allowed) એ ધંધા માટે ખર્ચ કે નુકસાન હોવાથી 'આપેલ વટાવ ખાતું' ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ગ્રાહક/દેવાદાર પાસેથી નાણાં વસૂલ કરતી વખતે ઝડપી ચૂકવણીના બદલામાં આપવામાં આવેલી છૂટને 'આપેલ વટાવ' કહેવાય. તે ધંધા માટે ખર્ચ/નુકસાન હોવાથી ઉપજ-ખર્ચ ખાતાના નિયમ મુજબ 'આપેલ વટાવ ખાતું' ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગ્રાહક પાસેથી રોકડ આવે (ઉધાર) → સાથે આપેલ વટાવ પણ ઉધાર!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "ધંધામાં વેચાણના ઉદ્દેશથી માલ ખરીદવામાં આવે ત્યારે 'માલ ખાતું' ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> નામાપદ્ધતિમાં માલના વ્યવહારોની સ્પષ્ટ માહિતી મેળવવા માટે 'માલ ખાતું' (Goods A/c) ખોલવાને બદલે તેના પેટા ખાતાં જેવા કે 'ખરીદ ખાતું', 'વેચાણ ખાતું', 'ખરીદ પરત ખાતું' અને 'વેચાણ પરત ખાતું' ખોલવામાં આવે છે. તેથી માલ ખરીદતી વખતે 'ખરીદ ખાતું' (Purchases A/c) ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમનોંધમાં ક્યારેય 'માલ ખાતું' શબ્દ વાપરવો નહીં! માલ આવે = ખરીદ ખાતું ઉધાર; માલ જાય = વેચાણ/ખરીદ ખાતું જમા.</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "ખરીદ પરત (Purchase Return) ના વ્યવહારમાં 'ખરીદ પરત ખાતું' જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ખરીદેલો માલ નુકસાનવાળો કે નમૂના મુજબ ન હોવાથી વેપારીને પરત કરવામાં આવે ત્યારે ધંધામાંથી માલ જાય છે. માલ-મિલકત ખાતાના નિયમ 'જાય તે જમા' મુજબ 'ખરીદ પરત ખાતું' (Purchase Return / Return Outward A/c) જમા થાય છે અને લેણદાર (વેપારી) નું ખાતું ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી = ઉધાર → ખરીદ પરત = જમા! (હંમેશા વિરુદ્ધ બાજુ)</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "વેચાણ પરત (Sales Return) ના વ્યવહારમાં 'વેચાણ પરત ખાતું' જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> વેચેલો માલ ગ્રાહક પરત કરે ત્યારે ધંધામાં માલ પાછો આવે છે. માલ-મિલકત ખાતાના નિયમ 'આવે તે ઉધાર' મુજબ 'વેચાણ પરત ખાતું' (Sales Return / Return Inward A/c) ઉધાર થાય છે અને ગ્રાહકનું ખાતું જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ = જમા → વેચાણ પરત = ઉધાર! (ઉલટી બાજુ યાદ રાખો તો ક્યારેય ભૂલ ન થાય!)</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ધર્માદામાં આપેલ માલ કે જાહેરાતમાં મફત નમૂના તરીકે આપેલ માલની નોંધ વખતે 'ખરીદ ખાતું' જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> વેચાણ સિવાયના અન્ય કોઈ પણ રીતે (જેમ કે ઉપાડ, ધર્માદો, જાહેરાત, આગથી નુકસાન વગેરે) ધંધામાંથી માલ જાય, ત્યારે ખરીદીની પડતર કિંમત ઘટે છે. આથી વેચાણ ખાતું નહીં, પરંતુ 'ખરીદ ખાતું' (Purchases A/c) જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અન્ય રીતે માલ જાય = હંમેશા ખરીદ ખાતે જમા!' (જે કારણથી ગયો હોય તે ખાતું ઉધાર).</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "આગથી બળી ગયેલા માલનો વીમા કંપનીએ પૂરી રકમનો દાવો મંજૂર ન કર્યો હોય, તો મંજૂર ન થયેલી રકમ 'વીમા કંપની ખાતે' ઉધાર થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> વીમા કંપનીએ જેટલી રકમનો દાવો મંજૂર કર્યો હોય તેટલી જ રકમ 'વીમા કંપની ખાતે' ઉધાર થાય છે. જે રકમ મંજૂર ન થઈ હોય તે ધંધાનું ખરેખર નુકસાન છે, તેથી તેને 'આગથી થયેલ નુકસાન ખાતે' (Loss by Fire A/c) ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે રકમ મળે → વીમા કંપની ખાતે ઉધાર; જે રકમ ડૂબી → આગથી થયેલ નુકસાન ખાતે ઉધાર; કુલ માલ → ખરીદ ખાતે જમા!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "ધંધાના ઉપયોગ માટે કોઈ મિલકત (જેમ કે ફર્નિચર કે યંત્ર) ખરીદતી વખતે 'ખરીદ ખાતું' નહીં, પરંતુ તે મિલકતનું ખાતું ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> 'ખરીદ ખાતું' ફક્ત વેચાણના ઉદ્દેશથી ખરીદવામાં આવતા માલ માટે જ વપરાય છે. ફર્નિચર, યંત્ર કે વાહન જેવી મિલકત ધંધામાં લાંબા ગાળાના ઉપયોગ માટે ખરીદાય છે, તેથી તે મિલકતના નામના ખાતે (જેમ કે 'ફર્નિચર ખાતે' અથવા 'યંત્ર ખાતે') ઉધાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલ ખરીદો = ખરીદ ખાતું ઉધાર; મિલકત ખરીદો = મિલકત ખાતું ઉધાર!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "નવું યંત્ર ગોઠવવાની મજૂરી (Installation Charges) એ 'મજૂરી ખાતે' ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> નવી મિલકતને ઉપયોગમાં લાવવા સુધીના તમામ ખર્ચાઓ (જેમ કે ગાડાભાડું, ગોઠવવાની મજૂરી વગેરે) મૂડી ખર્ચ (Capital Expenditure) ગણાય છે અને તે મિલકતની કિંમતમાં ઉમેરાય છે. તેથી 'મજૂરી ખાતે' નહીં, પરંતુ 'યંત્ર ખાતે' (Machinery A/c) ઉધાર થાય છે.<br><br><b>ગણતરી (Working Notes):</b> ઉદાહરણ: ₹50,000 નું યંત્ર ખરીદ્યું અને ₹5,000 ગોઠવવાની મજૂરી રોકડે ચૂકવી → યંત્રની કુલ પડતર કિંમત = ₹50,000 + ₹5,000 = ₹55,000.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>તારીખ</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>વિગત</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ખા.પા.</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉધાર (₹)</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>જમા (₹)</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>—</td><td style='border:1px solid #cbd5e1; padding:8px;'>યંત્ર ખાતે &nbsp;&nbsp;&nbsp;&nbsp; ઉધાર<br>&nbsp;&nbsp;&nbsp;&nbsp;તે રોકડ ખાતે<br><small><i>(બાબતજે: ₹50,000 નું યંત્ર ખરીદ્યું અને ₹5,000 ગોઠવવાની મજૂરી ચૂકવી તેના.)</i></small></td><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>—</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>55,000</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right; font-weight:500;'>55,000</td></tr><tr style='background-color:#e6f4f1; font-weight:bold;'><td style='border:1px solid #cbd5e1; padding:8px;'></td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right;'>કુલ સરવાળો</td><td style='border:1px solid #cbd5e1; padding:8px;'></td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right;'>55,000</td><td style='border:1px solid #cbd5e1; padding:8px; text-align:right;'>55,000</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નવી મિલકત ચાલુ થાય ત્યાં સુધીનો કોઈ પણ ખર્ચ = તે મિલકત ખાતે જ ઉધાર (મજૂરી કે ગાડાભાડા ખાતે નહીં!).</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "કોઈ ગ્રાહક નાદાર (Insolvent) જાહેર થાય અને તેની પાસેથી વસૂલ ન થઈ શકે તેવી રકમ 'ઘાલખાધ ખાતે' (Bad Debts A/c) ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> જ્યારે દેવાદાર (ગ્રાહક) નાદાર જાહેર થાય અને તેની પાસેથી લેણી રકમ કાયમ માટે વસૂલ ન થઈ શકે, ત્યારે તે રકમ ધંધા માટે નુકસાન (ઘાલખાધ) ગણાય છે. તેથી 'ઘાલખાધ ખાતે' ઉધાર અને તે ગ્રાહક ખાતે જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે મળ્યું તે રોકડ/બેંક ખાતે ઉધાર + જે ડૂબ્યું તે ઘાલખાધ ખાતે ઉધાર = કુલ લેણું ગ્રાહક ખાતે જમા!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "ભૂતકાળમાં માંડી વાળેલી ઘાલખાધની રકમ પરત મળે (Bad Debts Recovered), ત્યારે તે ગ્રાહકનું ખાતું જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ભૂતકાળમાં ઘાલખાધ તરીકે માંડી વાળ્યા પછી ગ્રાહકનું ખાતું ચોપડે બંધ થઈ ગયું હોય છે. તેથી જ્યારે તે રકમ અચાનક પરત મળે, ત્યારે ગ્રાહકનું ખાતું નહીં, પરંતુ ધંધાની આવક/લાભ તરીકે 'ઘાલખાધ પરત ખાતું' (Bad Debts Recovered A/c) જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ડૂબેલા પૈસા પાછા આવે → 'રોકડ ખાતે ઉધાર, તે ઘાલખાધ પરત ખાતે જમા' (ગ્રાહકનું નામ ભૂલી જવાનું!).</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "ચૂકવવાનો બાકી પગાર (Outstanding Salary) ની નોંધમાં 'ચૂકવવાના બાકી પગાર ખાતે' જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ચૂકવવાનો બાકી પગાર એ ચાલુ વર્ષનો ખર્ચ છે (તેથી 'પગાર ખાતું' ઉધાર થાય) અને સાથે સાથે તે ભવિષ્યમાં ચૂકવવાની જવાબદારી/દેવું (Liability) પણ છે. વ્યક્તિના પ્રતિનિધિ ખાતા તરીકે 'ચૂકવવાના બાકી પગાર ખાતે' જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચૂકવવાનો બાકી ખર્ચ = જવાબદારી = હંમેશા જમા! (પગાર ખાતે ઉધાર તે ચૂ.બા. પગાર ખાતે).</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "અગાઉથી ચૂકવેલ વીમા પ્રીમિયમ (Prepaid Insurance) એ ધંધાનું દેવું/જવાબદારી છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> અગાઉથી ચૂકવેલ વીમા પ્રીમિયમ (Prepaid Insurance) એ ભવિષ્યના સમયનો ખર્ચ અત્યારથી ચૂકવી દીધો હોવાથી ધંધા માટે તે દેવું નહીં, પરંતુ 'લેણું / ચાલુ મિલકત' (Current Asset) છે. આથી તેની નોંધ વખતે 'અગાઉથી ચૂકવેલ વીમા પ્રીમિયમ ખાતે' ઉધાર થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અગાઉથી ચૂકવેલ ખર્ચ = આપણું લેણું/મિલકત = ઉધાર; ચૂકવવાનો બાકી ખર્ચ = આપણું દેવું = જમા!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "મિલકત પર ગણવામાં આવતો ઘસારો (Depreciation) એ બિન-રોકડ મહેસૂલી ખર્ચ હોવાથી 'ઘસારા ખાતે' ઉધાર અને 'તે મિલકત ખાતે' જમા થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ઘસારો એ મિલકતના વપરાશને કારણે તેની કિંમતમાં થતો કાયમી ઘટાડો છે. તેમાં રોકડ જતી નથી છતાં તે ધંધાનો ખર્ચ છે (તેથી 'ઘસારા ખાતું' ઉધાર) અને તેનાથી મિલકતની કિંમત ઘટે છે (તેથી 'તે મિલકત ખાતું' જમા કરવામાં આવે છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘસારાની એન્ટ્રીમાં ક્યારેય 'રોકડ ખાતું' ન આવે! ફિક્સ એન્ટ્રી: ઘસારા ખાતે ઉધાર, તે મિલકત ખાતે જમા.</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "બેંકમાં રોકડ ભરવામાં આવે ત્યારે 'બેંક ખાતું' જમા અને 'રોકડ ખાતું' ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> બેંકમાં રોકડ ભરીએ ત્યારે બેંક લાભ લેનાર (Receiver) છે તેથી વ્યક્તિ ખાતાના નિયમ મુજબ 'બેંક ખાતું' ઉધાર થાય છે, અને ધંધામાંથી રોકડ જાય છે તેથી માલ-મિલકત ખાતાના નિયમ મુજબ 'રોકડ ખાતું' જમા થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકમાં ભરો → બેંક લેનાર (ઉધાર), રોકડ જાય (જમા)! બેંકમાંથી ઉપાડો → રોકડ આવે (ઉધાર), બેંક આપનાર (જમા)!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "માલની ઉધાર ખરીદીના વ્યવહારમાં 'ખરીદ ખાતું' ઉધાર અને 'વેપારી (લેણદાર) નું ખાતું' જમા કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> માલની ઉધાર ખરીદી કરતી વખતે ધંધામાં માલ આવે છે તેથી 'ખરીદ ખાતું' ઉધાર થાય છે અને વેપારી (લેણદાર) માલ આપનાર (Giver) હોવાથી તે વ્યક્તિનું ખાતું જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર વ્યવહારમાં વ્યક્તિનું નામ આવે જ! ખરીદી વખતે વેપારી આપનાર → જમા; વેચાણ વખતે ગ્રાહક લેનાર → ઉધાર.</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "ઉપાડ પર વ્યાજ (Interest on Drawings) એ ધંધા માટે ખર્ચ હોવાથી 'ઉપાડ પર વ્યાજ ખાતે' ઉધાર કરવામાં આવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> માલિકે ધંધામાંથી કરેલા ઉપાડ પર ધંધો માલિક પાસેથી વ્યાજ વસૂલે છે. તેથી 'ઉપાડ પર વ્યાજ' એ ધંધા માટે ખર્ચ નહીં, પરંતુ 'આવક/ઉપજ' છે. પરિણામે 'ઉપાડ ખાતે' ઉધાર અને 'ઉપાડ પર વ્યાજ ખાતે' જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી પર વ્યાજ = ધંધાનો ખર્ચ (ઉધાર); ઉપાડ પર વ્યાજ = ધંધાની આવક (જમા) — હંમેશા ધંધાની દૃષ્ટિએ વિચારવું!</p></div>"
+      }
+    ]
   }
 };
