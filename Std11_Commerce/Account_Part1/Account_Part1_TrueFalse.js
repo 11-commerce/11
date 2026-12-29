@@ -626,5 +626,162 @@ var Std11_Com_Account_Part1_TrueFalse = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> માલિકે ધંધામાંથી કરેલા ઉપાડ પર ધંધો માલિક પાસેથી વ્યાજ વસૂલે છે. તેથી 'ઉપાડ પર વ્યાજ' એ ધંધા માટે ખર્ચ નહીં, પરંતુ 'આવક/ઉપજ' છે. પરિણામે 'ઉપાડ ખાતે' ઉધાર અને 'ઉપાડ પર વ્યાજ ખાતે' જમા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી પર વ્યાજ = ધંધાનો ખર્ચ (ઉધાર); ઉપાડ પર વ્યાજ = ધંધાની આવક (જમા) — હંમેશા ધંધાની દૃષ્ટિએ વિચારવું!</p></div>"
       }
     ]
+  },
+  "5": {
+    "chapter": 5,
+    "chapter_name": "હિસાબી સમીકરણ અને ધંધાના વ્યવહારો",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "હિસાબી સમીકરણ મુજબ ધંધાની કુલ મિલકતો (Assets) હંમેશાં મૂડી (Capital) અને જવાબદારીઓ (Liabilities) ના સરવાળા બરાબર હોય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> હિસાબી સમીકરણનું મૂળભૂત સૂત્ર <b>મિલકતો = મૂડી + જવાબદારીઓ (A = C + L)</b> છે. ધંધામાં આવતા સાધનો (મિલકતો) કાં તો માલિક દ્વારા (મૂડી) અથવા બહારના પક્ષકારો દ્વારા (જવાબદારીઓ) પૂરા પાડવામાં આવે છે, તેથી બંને બાજુઓ હંમેશાં સમાન રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'A = C + L' (Assets = Capital + Liabilities) એ નામાનું સનાતન સત્ય અને પાકા સરવૈયાનો પાયો છે.</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "હિસાબી સમીકરણ દ્વિ-અસરના ખ્યાલ (Dual Aspect Concept) પર આધારિત છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> દ્વિ-અસરના ખ્યાલ મુજબ ધંધાના દરેક આર્થિક વ્યવહારની ઓછામાં ઓછી બે અસરો થાય છે—એક ઉધાર અસર અને બીજી જમા અસર. આ જ સિદ્ધાંતના આધારે દરેક વ્યવહાર પછી હિસાબી સમીકરણની બંને બાજુઓ સંતુલિત રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'એક હાથ લે, બીજો હાથ દે' — દરેક વ્યવહારની બે અસર એટલે દ્વિ-અસરનો ખ્યાલ.</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "મૂડી (Capital) શોધવા માટેનું સાચું સૂત્ર 'મૂડી = મિલકતો + જવાબદારીઓ' છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> મૂળભૂત સમીકરણ A = C + L પરથી મૂડી (C) ને સૂત્રનો કર્તા બનાવતાં <b>મૂડી = મિલકતો - જવાબદારીઓ (C = A - L)</b> થાય છે. મિલકતોમાંથી દેવાં બાદ કરતાં માલિકની ચોખ્ખી મૂડી મળે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિકનો હક (મૂડી) = કુલ મિલકતોમાંથી બહારના દેવાં (જવાબદારીઓ) બાદ કરો.</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "ધંધાના સ્વતંત્ર અસ્તિત્વના ખ્યાલ (Business Entity Concept) મુજબ માલિક અને ધંધો બંને અલગ અસ્તિત્વ ધરાવે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> નામાના નિયમ મુજબ ધંધો અને તેનો માલિક અલગ વ્યક્તિઓ ગણાય છે. તેથી જ માલિક ધંધામાં જે રકમ લાવે તેને 'મૂડી' (ધંધાની આંતરિક જવાબદારી) તરીકે દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિકના ખિસ્સામાંથી ધંધામાં આવે તે 'મૂડી' અને ધંધામાંથી માલિકના ઘરે જાય તે 'ઉપાડ'.</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "માલિક રોકડ લાવીને ધંધો શરૂ કરે ત્યારે મિલકત (રોકડ) વધે છે અને જવાબદારી (Liabilities) વધે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> જ્યારે માલિક રોકડ લાવીને ધંધો શરૂ કરે ત્યારે ધંધામાં રોકડ (મિલકત) વધે છે અને તેની સામે ધંધાની <b>મૂડી (Capital)</b> વધે છે, બાહ્ય જવાબદારી (Liability) નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિક રોકડ/માલ/મિલકત લાવે એટલે હંમેશાં 'મૂડી' જ વધે, બાહ્ય દેવું નહીં.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "ઉધાર (શાખ પર) માલની ખરીદી કરવાથી મિલકત (માલનો સ્ટોક) વધે છે અને જવાબદારી (લેણદારો) વધે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ઉધાર માલ ખરીદવાથી ધંધામાં માલનો સ્ટોક (મિલકત) આવે છે તેથી મિલકત વધે છે, અને વેપારીને નાણાં ચૂકવવાના બાકી રહેતા હોવાથી લેણદારો (જવાબદારી) વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર ખરીદી = +સ્ટોક (મિલકત) અને +લેણદાર (જવાબદારી).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "રોકડેથી ફર્નિચર ખરીદવાના વ્યવહારની અસર ફક્ત મિલકતો (Assets) બાજુ પર જ થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> રોકડેથી ફર્નિચર ખરીદતાં ધંધામાં ફર્નિચર (મિલકત) વધે છે અને રોકડ (મિલકત) ઘટે છે. આમ, એક મિલકત વધે અને બીજી મિલકત ઘટે છે, તેથી કુલ મિલકતો, મૂડી અને જવાબદારીમાં કોઈ ફેરફાર થતો નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડેથી કોઈ પણ મિલકત ખરીદો એટલે 'મિલકત (+) અને રોકડ (-)' — મૂડી કે દેવાને અડવાનું જ નહીં.</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "માલિક પોતાના અંગત વપરાશ માટે ધંધામાંથી રોકડ ઉપાડે (ઉપાડ - Drawings) તો મૂડીમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> માલિક ધંધામાંથી અંગત વપરાશ માટે રોકડ કે માલ ઉપાડે તેને 'ઉપાડ' કહેવાય છે. ઉપાડથી ધંધાની રોકડ કે સ્ટોક (મિલકત) ઘટે છે અને સાથે સાથે માલિકની <b>મૂડીમાં ઘટાડો</b> થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉપાડ એ મૂડીનો દુશ્મન છે — ઉપાડ થાય એટલે મૂડી હંમેશાં ઘટે (મૂડી - ઉપાડ).</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "ધંધામાં થતો નફો (Profit) માલિકની મૂડીમાં વધારો કરે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ધંધાનો નફો એ માલિકનો હક છે. તેથી માલ વેચાણ કે અન્ય વ્યવહારમાંથી થતો નફો માલિકની મૂડી (Capital) માં ઉમેરવામાં આવે છે, જ્યારે નુકસાન મૂડીમાંથી બાદ કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફો અને આવક મૂડી વધારે (+), નુકસાન અને ખર્ચ મૂડી ઘટાડે (-).</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "પગાર કે ભાડું રોકડમાં ચૂકવવાથી રોકડ (મિલકત) ઘટે છે અને મૂડી (Capital) ઘટે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> પગાર કે ભાડું એ ધંધાનો મહેસૂલી ખર્ચ (Expense) છે. રોકડમાં ખર્ચ ચૂકવવાથી ધંધાની રોકડ સિલક (મિલકત) ઘટે છે અને ખર્ચને કારણે નફો ઘટતો હોવાથી મૂડી (Capital) માં ઘટાડો થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ ખર્ચ ચૂકવો = રોકડ (-) અને મૂડી (-).</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ધંધાને કમિશન કે વ્યાજની આવક રોકડમાં મળે ત્યારે રોકડ (મિલકત) વધે છે અને જવાબદારી (Liability) વધે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> આવક રોકડમાં મળે ત્યારે રોકડ (મિલકત) વધે છે અને આવકથી ધંધાનો નફો વધતો હોવાથી <b>મૂડી (Capital)</b> વધે છે, જવાબદારી (Liability) નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ આવક મળે = રોકડ (+) અને મૂડી (+).</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "ચૂકવવાના બાકી ખર્ચ (Outstanding Expenses) થી જવાબદારી વધે છે અને મૂડી ઘટે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ચૂકવવાનો બાકી ખર્ચ એ ચાલુ વર્ષનો ખર્ચ છે પરંતુ તેની ચૂકવણી બાકી હોવાથી તે ધંધાની જવાબદારી (Liability) બને છે. તેથી જવાબદારી વધે છે અને ખર્ચ હોવાથી મૂડી (Capital) ઘટે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચૂકવવાનો બાકી ખર્ચ = દેવું (+જવાબદારી) અને ખર્ચ (-મૂડી).</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "અગાઉથી ચૂકવેલ ખર્ચ (Prepaid Expenses) એ ધંધાની જવાબદારી (Liability) ગણાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> અગાઉથી ચૂકવેલ ખર્ચનો લાભ ધંધાને ભવિષ્યમાં મળવાનો હોવાથી તે ધંધાની <b>ચાલુ મિલકત (Current Asset)</b> ગણાય છે. તેની અસરથી રોકડ (મિલકત) ઘટે છે અને અગાઉથી ચૂકવેલ ખર્ચ નામની નવી મિલકત વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અગાઉથી ચૂકવેલ' = આપણો લાભ લેવાનો બાકી = મિલકત (Asset).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "અગાઉથી મળેલ આવક (Unearned Income) એ ધંધાની જવાબદારી (Liability) છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> જ્યારે કોઈ આવક સમય કરતાં વહેલી મળી જાય, ત્યારે તે આવક બદલ સેવા આપવાની જવાબદારી ધંધાના માથે રહે છે. તેથી રોકડ (મિલકત) વધે છે અને અગાઉથી મળેલ આવક (જવાબદારી) વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અગાઉથી મળેલ આવક' = કામ બાકી ને પૈસા પહેલાં મળી ગયા = જવાબદારી (Liability).</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "મળવાની બાકી આવક (Accrued Income) ધંધાની જવાબદારીમાં વધારો કરે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> મળવાની બાકી આવક એ ધંધાનું લેણું એટલે કે <b>મિલકત (Asset)</b> છે. તેનાથી મિલકતો (મળવાની બાકી આવક) વધે છે અને ચાલુ વર્ષની આવક હોવાથી મૂડી (Capital) વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મળવાની બાકી' એટલે લેણું = મિલકત (+) અને આવક = મૂડી (+).</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "સ્થિર મિલકત પર ઘસારો (Depreciation) ગણવાથી મિલકત ઘટે છે અને જવાબદારી વધે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ઘસારો એ બિન-રોકડ ખર્ચ/નુકસાન છે. ઘસારો ગણવાથી જે તે સ્થિર મિલકતની કિંમત (મિલકત) ઘટે છે અને ખર્ચ હોવાથી <b>મૂડી (Capital)</b> ઘટે છે; જવાબદારી પર તેની કોઈ અસર થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘસારો = મિલકત (-) અને મૂડી (-).</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "મૂડી પર વ્યાજ (Interest on Capital) ગણવાથી ધંધાની કુલ મિલકતોમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> મૂડી પર વ્યાજ એ ધંધા માટે ખર્ચ છે (તેથી મૂડી ઘટે) અને માલિક માટે આવક/વળતર છે (તેથી મૂડી વધે). આમ તેની અસર ફક્ત મૂડી ખાતામાં (+ અને -) જ થાય છે, મિલકતો પર કોઈ અસર થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી પર વ્યાજ અને ઉપાડ પર વ્યાજ — બંનેમાં ફક્ત મૂડી (+) અને મૂડી (-) થાય છે; કુલ મૂડી, મિલકત કે દેવું બદલાતાં નથી.</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "લેણદારને પૂરેપૂરા હિસાબ પેટે રોકડ ચૂકવવાથી મિલકત (રોકડ) અને જવાબદારી (લેણદારો) બંને ઘટે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> લેણદારને રોકડ ચૂકવતાં ધંધામાંથી રોકડ (મિલકત) જાય છે તેથી મિલકત ઘટે છે, અને લેણદારનું દેવું પૂરું થતું હોવાથી જવાબદારી (લેણદારો) ઘટે છે. (જો વટાવ મળે તો તેટલી રકમ મૂડીમાં વધારો કરે છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેવું ચૂકવ્યું = રોકડ (-) અને લેણદાર (-).</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "નફાથી ઉધાર માલનું વેચાણ કરવામાં આવે ત્યારે સ્ટોક પડતર કિંમતે ઘટે છે, દેવાદારો વેચાણ કિંમતે વધે છે અને નફા જેટલો મૂડીમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ઉદાહરણ તરીકે ₹ 10,000 નો માલ ₹ 12,000 માં ઉધાર વેચતાં સ્ટોક ₹ 10,000 (પડતર) થી ઘટે, દેવાદારો ₹ 12,000 (વેચાણ કિંમત) થી વધે (ચોખ્ખો મિલકત વધારો ₹ 2,000) અને નફાની રકમ ₹ 2,000 મૂડીમાં ઉમેરાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સ્ટોક હંમેશાં 'પડતર કિંમતે (-)' અને દેવાદાર/રોકડ 'વેચાણ કિંમતે (+)', તફાવત = નફો/નુકસાન (મૂડીમાં).</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "નુકસાનથી માલનું વેચાણ કરવાથી માલિકની મૂડીમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> માલને તેની પડતર કિંમત કરતાં ઓછી કિંમતે વેચવામાં આવે ત્યારે નુકસાન થાય છે. નુકસાનની રકમથી માલિકની <b>મૂડીમાં ઘટાડો</b> થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફો મૂડીમાં ઉમેરાય (+), નુકસાન મૂડીમાંથી બાદ થાય (-).</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "દરેક ધંધાકીય વ્યવહારની હિસાબી સમીકરણમાં ઓછામાં ઓછી બે અસરો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> દ્વિ-નોંધી નામાપદ્ધતિના સિદ્ધાંત મુજબ કોઈ પણ આર્થિક વ્યવહારની એક બાજુ પર કે બંને બાજુ પર ઓછામાં ઓછી બે અસરો અવશ્ય થાય છે, જેથી સમીકરણ A = C + L હંમેશાં જળવાઈ રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બે અસરો વગર વ્યવહાર પૂરો ન થાય — કાં તો એક જ બાજુ (+ અને -) અથવા બંને બાજુ (+, + કે -, -).</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "બેંકમાંથી લોન લેવાથી રોકડ (મિલકત) વધે છે અને મૂડી (Capital) ઘટે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> બેંકમાંથી લોન લેવાથી ધંધામાં રોકડ/બેંક સિલક (મિલકત) વધે છે અને સાથે સાથે બેંક લોન નામની <b>જવાબદારી (Liability) વધે છે</b>; મૂડીમાં કોઈ ફેરફાર થતો નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક લોન લીધી = +રોકડ/બેંક (મિલકત) અને +બેંક લોન (જવાબદારી).</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "ધંધામાંથી રોકડ બેંકમાં ભરવાથી ધંધાની કુલ મિલકતોમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> બેંકમાં રોકડ ભરવાથી બેંક સિલક (મિલકત) વધે છે અને હાથ પરની રોકડ (મિલકત) તેટલી જ રકમથી ઘટે છે. તેથી ધંધાની <b>કુલ મિલકતોમાં કોઈ ફેરફાર થતો નથી</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક ખિસ્સામાંથી (રોકડ) કાઢી બીજા ખિસ્સામાં (બેંક) મૂકો તો કુલ મિલકત સરખી જ રહે!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "દેવાદાર પાસેથી લેવાની નીકળતી રકમ ઘાલખાધ (Bad Debts) તરીકે માંડી વાળવાથી દેવાદારો (મિલકત) ઘટે છે અને મૂડી ઘટે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ઘાલખાધ એ ધંધાનું નુકસાન છે અને દેવાદાર પાસેથી રકમ વસૂલ થઈ શકે તેમ નથી. તેથી દેવાદારો (મિલકત) માંથી તે રકમ ઘટાડવામાં આવે છે અને નુકસાન હોવાથી મૂડી (Capital) ઘટાડવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાલખાધ = દેવાદાર (-) અને મૂડી (-).</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "માલિક પોતાના અંગત વપરાશ માટે ધંધામાંથી માલ લઈ જાય તો સ્ટોક ઘટે છે અને જવાબદારીમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> અંગત વપરાશ માટે માલ લઈ જવો એ 'ઉપાડ' છે. તેનાથી ધંધાનો માલનો સ્ટોક (મિલકત) ઘટે છે અને માલિકની <b>મૂડીમાં ઘટાડો</b> થાય છે; જવાબદારી પર તેની કોઈ અસર થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલનો ઉપાડ = -સ્ટોક (મિલકત) અને -મૂડી.</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ધર્માદામાં કે મફત નમૂના તરીકે માલ આપવાથી સ્ટોક (મિલકત) અને મૂડી (Capital) બંનેમાં ઘટાડો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> ધર્માદા કે મફત નમૂના (જાહેરાત) તરીકે માલ આપવાથી ધંધામાંથી માલનો સ્ટોક (મિલકત) ઘટે છે અને તે ધંધાનો ખર્ચ/નુકસાન ગણાતો હોવાથી મૂડી (Capital) ઘટે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અન્ય રીતે ગયેલ માલ (ધર્માદા/નમૂના/આગથી નુકસાન) = -સ્ટોક અને -મૂડી.</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "ઉધાર ખરીદેલો માલ વેપારીને પરત કરવાથી (ખરીદ પરત) દેવાદારોમાં ઘટાડો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> ઉધાર ખરીદેલો માલ પરત કરવાથી ધંધામાંથી માલનો સ્ટોક (મિલકત) ઘટે છે અને જે વેપારીને માલ પરત કર્યો તે <b>લેણદાર (જવાબદારી) માં ઘટાડો</b> થાય છે, દેવાદારોમાં નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદ પરત = -સ્ટોક (મિલકત) અને -લેણદાર (જવાબદારી).</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "ગ્રાહક દ્વારા ઉધાર વેચેલો માલ પરત આવે (વેચાણ પરત) ત્યારે દેવાદારોમાં વધારો થાય છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> વેચાણ પરત થવાથી ગ્રાહક પાસેથી લેવાની રકમ ઘટે છે, તેથી <b>દેવાદારોમાં ઘટાડો</b> થાય છે, માલનો સ્ટોક (પડતર કિંમતે) વધે છે અને અગાઉ ગણેલો નફો મૂડીમાંથી બાદ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ પરત = +સ્ટોક (પડતર), -દેવાદાર (વેચાણ કિંમત) અને -નફો (મૂડી).</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "દરેક વ્યવહારની અસર આપ્યા પછી હિસાબી સમીકરણની બંને બાજુઓનો સરવાળો (મિલકતો = મૂડી + જવાબદારીઓ) હંમેશાં સરખો રહે છે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખરું (True)</b><br><br><b>કારણ (Exact Reason):</b> હિસાબી સમીકરણ એ ગાણિતિક રીતે સંતુલિત સમીકરણ છે. દરેક વ્યવહારની યોગ્ય દ્વિ-અસર આપ્યા પછી ડાબી બાજુ (મિલકતો) અને જમણી બાજુ (મૂડી + જવાબદારીઓ) નો સરવાળો હંમેશાં સમાન જ રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પરીક્ષામાં દાખલો સાચો છે કે નહીં તે ચકાસવા માટે દરેક સ્ટેપ પછી 'A = C + L' ચેક કરી લો!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "જો ધંધાની કુલ મિલકતો ₹ 1,50,000 અને જવાબદારીઓ ₹ 40,000 હોય, તો મૂડી ₹ 1,90,000 થશે.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>જવાબ: ખોટું (False)</b><br><br><b>કારણ (Exact Reason):</b> મૂડી શોધવા માટે કુલ મિલકતોમાંથી જવાબદારીઓ બાદ કરવી પડે છે, ઉમેરવામાં આવતી નથી. તેથી સાચી મૂડી <b>₹ 1,10,000</b> થશે.<br><br><b>ગણતરી (Working Notes):</b><br>મૂડી (C) = મિલકતો (A) - જવાબદારીઓ (L)<br>મૂડી = ₹ 1,50,000 - ₹ 40,000 = <b>₹ 1,10,000</b><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો — C = A - L (મિલકતમાંથી દેવું બાદ કરો એટલે મૂડી મળે).</p></div>"
+      }
+    ]
   }
 };
