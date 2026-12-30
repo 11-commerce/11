@@ -155,5 +155,162 @@ var Std11_Com_Account_Part1_1_Mark = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે વ્યક્તિની મિલકતો તેના દેવાં કરતાં વધુ હોય અને દેવું ચૂકવવા સક્ષમ હોય તે <b>સદ્ધર (Solvent)</b> કહેવાય છે, જ્યારે દેવાં તેની મિલકતો કરતાં વધુ હોય અને અદાલત તેને દેવું ચૂકવવા અસમર્થ જાહેર કરે તે <b>નાદાર (Insolvent)</b> કહેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત > દેવું = સદ્ધર; દેવું > મિલકત = નાદાર (નાદારી ફક્ત અદાલત જ જાહેર કરી શકે)!</p></div>"
       }
     ]
+  },
+  "2": {
+    "chapter": 2,
+    "chapter_name": "વ્યવહારોની દ્વિ-અસર અને ખાતાના પ્રકાર",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "ધંધાકીય વ્યવહાર (Business Transaction) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બે કે તેથી વધુ વ્યક્તિઓ વચ્ચે ધંધા માટેની વસ્તુ કે સેવાની <b>રોકડમાં અથવા શાખ (ઉધાર) પર થતી ફેરબદલી</b>ને <b>ધંધાકીય વ્યવહાર (Business Transaction)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 2+ વ્યક્તિ + વસ્તુ/સેવા + રોકડ કે ઉધાર ફેરબદલી = ધંધાકીય વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "આર્થિક વ્યવહાર (Economic Transaction) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે ધંધાકીય વ્યવહારનું <b>નાણામાં મૂલ્ય માપી શકાય</b> અને જેનાથી રોકડ કે મિલકત-દેવાની સ્થિતિમાં ફેરફાર થાય, તેને <b>આર્થિક વ્યવહાર (Economic Transaction)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં ₹ (નાણાકીય મૂલ્ય) આવે અને હિસાબી ચોપડે નોંધ થાય તે જ આર્થિક વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "બિન-આર્થિક વ્યવહાર (Non-Economic Transaction) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે વ્યવહારનું <b>નાણામાં મૂલ્ય માપી શકાય નહીં</b> અને જેની હિસાબી ચોપડે નોંધ કરવામાં આવતી નથી, તેને <b>બિન-આર્થિક વ્યવહાર (Non-Economic Transaction)</b> કહે છે. (દા.ત., માલ ખરીદવાનો ઓર્ડર મળ્યો, કર્મચારીને નોકરી પર રાખ્યો.)<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માત્ર ઓર્ડર, કરાર, મિટિંગ કે નિમણૂક = બિન-આર્થિક વ્યવહાર = નામાના ચોપડે NO ENTRY!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "રોકડ વ્યવહાર (Cash Transaction) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે વ્યવહારમાં <b>વસ્તુ કે સેવાની આપ-લે સાથે તરત જ નાણાંની (રોકડ કે ચેક દ્વારા) લેવડ-દેવડ</b> થઈ જાય છે, તેને <b>રોકડ વ્યવહાર (Cash Transaction)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વ્યવહારમાં 'રોકડેથી', 'ચેકથી', 'ચૂકવ્યા' કે 'મળ્યા' જેવા શબ્દો હોય અથવા વ્યક્તિનું નામ ન હોય તો તે રોકડ વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "ઉધાર વ્યવહાર (Credit Transaction) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે વ્યવહારમાં વસ્તુ કે સેવાની આપ-લે થાય પરંતુ <b>નાણાંની ચુકવણી કે વસૂલાત ભવિષ્યમાં કરવાની હોય</b> (દેવાદાર-લેણદારનો સંબંધ ઊભો થાય), તેને <b>ઉધાર (શાખ) વ્યવહાર (Credit Transaction)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વ્યક્તિનું નામ આપ્યું હોય + 'રોકડ/ચેક' શબ્દ ન હોય = પાક્કો ઉધાર વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "કઈ નિશાની પરથી વ્યવહારમાં વ્યક્તિનું નામ હોવા છતાં તે રોકડ વ્યવહાર ગણાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જો વ્યવહારમાં વ્યક્તિના નામની સાથે સ્પષ્ટપણે <b>'રોકડેથી'</b>, <b>'ચેકથી'</b>, <b>'ચૂકવ્યા'</b> અથવા <b>'મળ્યા'</b> જેવા શબ્દોનો ઉલ્લેખ હોય, તો તે <b>રોકડ વ્યવહાર (Cash Transaction)</b> ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામ + રોકડ/ચેક = રોકડ વ્યવહાર (નામની નહીં, રોકડ/બેંકની અસર થશે)!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "ઉધાર વ્યવહારમાં કયો હિસાબી સંબંધ ઊભો થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઉધાર વ્યવહારમાં <b>દેવાદાર અને લેણદાર (Debtor and Creditor)</b> નો સંબંધ ઊભો થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર વેચાણ = દેવાદાર ઊભો થાય; ઉધાર ખરીદી = લેણદાર ઊભો થાય!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "અન્ય વ્યવહાર (Other / Special Transaction) એટલે શું? તેનું એક ઉદાહરણ આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે આર્થિક વ્યવહાર <b>રોકડ કે ઉધાર એમ બેમાંથી એકપણ પ્રકારમાં ન આવે</b> (જેમ કે કોઈ ખાસ બનાવ કે નુકસાન), તેને <b>અન્ય વ્યવહાર (Other Transaction)</b> કહે છે; દા.ત., <b>આગથી બળી ગયેલ માલ</b> અથવા <b>ઘસારો (Depreciation)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આગ, ચોરી, ધર્માદો, જાહેરાત નમૂના, ઘાલખાધ અને ઘસારો = અન્ય વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "દ્વિ-નોંધી નામા પદ્ધતિ (Double Entry System) મુજબ દરેક આર્થિક વ્યવહારની કેટલી અને કઈ અસરો થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>દ્વિ-નોંધી નામા પદ્ધતિ મુજબ દરેક આર્થિક વ્યવહારની <b>બે (દ્વિ) સરખી અને વિરુદ્ધ અસરો</b> થાય છે: એક <b>ઉધાર (Debit)</b> અસર અને બીજી <b>જમા (Credit)</b> અસર.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામાનો સાર્વત્રિક નિયમ — દરેક વ્યવહારમાં 'ઉધાર રકમ = જમા રકમ' હંમેશાં સરખી જ હોય!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "આંતરિક વ્યવહાર (Internal Transaction) એટલે શું? ઉદાહરણ આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે આર્થિક વ્યવહાર <b>ધંધાની અંદર જ થાય</b> અને જેમાં બહારના કોઈ પક્ષકારનો સમાવેશ ન હોય, તેને <b>આંતરિક વ્યવહાર (Internal Transaction)</b> કહે છે; દા.ત., <b>મિલકત પરનો ઘસારો (Depreciation)</b> અથવા <b>કુદરતી આફતથી થયેલ નુકસાન</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અંદરની વાત (કોઈ બહારની વ્યક્તિ નહીં) = આંતરિક વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "બાહ્ય વ્યવહાર (External Transaction) એટલે શું? ઉદાહરણ આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે આર્થિક વ્યવહાર <b>ધંધા અને બહારના અન્ય પક્ષકાર વચ્ચે</b> થાય છે, તેને <b>બાહ્ય વ્યવહાર (External Transaction)</b> કહે છે; દા.ત., <b>ગ્રાહકને માલનું વેચાણ</b>, <b>બેંકમાં રોકડ ભરવી</b> કે <b>કર્મચારીને પગાર ચૂકવવો</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધંધો + બહારનો પક્ષકાર (ગ્રાહક, વેપારી, બેંક) = બાહ્ય વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "ખાતું (Account) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કોઈ ચોક્કસ વ્યક્તિ, માલ, મિલકત, ખર્ચ કે આવકને લગતા તમામ વ્યવહારોનો <b>એક જ સ્થળે (નિયત નમૂનામાં) રાખવામાં આવતો સારાંશ</b> એટલે <b>ખાતું (Account)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતું એ અંગ્રેજી 'T' આકારનું પત્રક છે — ડાબી બાજુ ઉધાર (Dr.) અને જમણી બાજુ જમા (Cr.)!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "ખાતાના મુખ્ય કેટલા પ્રકાર છે? તે જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખાતાના મુખ્ય <b>બે પ્રકાર</b> છે: (1) <b>વ્યક્તિ ખાતા (Personal Accounts)</b> અને (2) <b>બિન-વ્યક્તિ ખાતા (Impersonal Accounts)</b>; બિન-વ્યક્તિ ખાતાના બે પેટા પ્રકાર હોવાથી વ્યવહારિક રીતે ખાતાના કુલ <b>ત્રણ પ્રકાર</b> ગણાય છે.<div style='overflow-x:auto; margin:12px 0;'><table style='width:100%; border-collapse:collapse; font-size:14px; background:#ffffff; border:1px solid #94a3b8;'><thead><tr style='background-color:#0f766e; color:#ffffff;'><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ક્રમ</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ખાતાનો પ્રકાર</th><th style='border:1px solid #94a3b8; padding:8px; text-align:center;'>ઉદાહરણ</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>1</td><td style='border:1px solid #cbd5e1; padding:8px;'>વ્યક્તિ ખાતું (Personal)</td><td style='border:1px solid #cbd5e1; padding:8px;'>રામ, બેંક, મૂડી, ઉપાડ</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>2</td><td style='border:1px solid #cbd5e1; padding:8px;'>માલ-મિલકત ખાતું (Real)</td><td style='border:1px solid #cbd5e1; padding:8px;'>રોકડ, ખરીદ, યંત્ર, ફર્નિચર</td></tr><tr><td style='border:1px solid #cbd5e1; padding:8px; text-align:center;'>3</td><td style='border:1px solid #cbd5e1; padding:8px;'>ઊપજ-ખર્ચ ખાતું (Nominal)</td><td style='border:1px solid #cbd5e1; padding:8px;'>પગાર, ભાડું, વ્યાજ, કમિશન</td></tr></tbody></table></div><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વ્ય-મા-ઊ' યાદ રાખો — વ્યક્તિ, માલ-મિલકત અને ઊપજ-ખર્ચ!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "વ્યક્તિ ખાતા (Personal Accounts) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે ખાતા <b>કુદરતી વ્યક્તિઓ, કાયદેસરની કૃત્રિમ વ્યક્તિઓ (સંસ્થાઓ/કંપનીઓ)</b> અથવા વ્યક્તિઓના પ્રતિનિધિ સાથે સંબંધિત હોય, તેને <b>વ્યક્તિ ખાતા (Personal Accounts)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જીવંત માણસ (રામ) હોય કે કાયદાથી બનેલી સંસ્થા (બેંક/કંપની) = વ્યક્તિ ખાતું!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "વ્યક્તિ ખાતાના પેટા-પ્રકારો જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વ્યક્તિ ખાતાના મુખ્ય પેટા-પ્રકારો આ મુજબ છે: (1) <b>કુદરતી વ્યક્તિ ખાતા (Natural Personal Accounts)</b>, (2) <b>કાયદેસરની કૃત્રિમ વ્યક્તિ ખાતા (Artificial Personal Accounts)</b> અને (3) <b>પ્રતિનિધિ વ્યક્તિ ખાતા (Representative Personal Accounts)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કુદરતી (જીવંત માણસ), કૃત્રિમ (કંપની/બેંક), પ્રતિનિધિ (ચૂકવવાનો બાકી/અગાઉથી ચૂકવેલ)!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "કાયદેસરની કૃત્રિમ વ્યક્તિ ખાતા (Artificial Personal Accounts) ના બે ઉદાહરણ આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાયદેસરની કૃત્રિમ વ્યક્તિ ખાતાના બે ઉદાહરણ: (1) <b>સ્ટેટ બેંક ઓફ ઇન્ડિયા (SBI) નું ખાતું</b> અને (2) <b>રિલાયન્સ ઇન્ડસ્ટ્રીઝ લિમિટેડનું ખાતું</b> (અથવા કોઈપણ શાળા, કોલેજ, ટ્રસ્ટ કે ભાગીદારી પેઢીનું ખાતું).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેનું નામ છે પણ શ્વાસ નથી લેતું (બેંક, કંપની, ક્લબ, હોસ્પિટલ) = કૃત્રિમ વ્યક્તિ ખાતું!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "પ્રતિનિધિ વ્યક્તિ ખાતા (Representative Personal Accounts) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે ખાતા કોઈ ચોક્કસ <b>વ્યક્તિ કે વ્યક્તિઓના સમૂહનું પ્રતિનિધિત્વ</b> કરે છે, તેને <b>પ્રતિનિધિ વ્યક્તિ ખાતા (Representative Personal Accounts)</b> કહે છે; દા.ત., <b>ચૂકવવાનો બાકી પગાર ખાતું</b>, <b>અગાઉથી ચૂકવેલ ભાડા ખાતું</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઊપજ-ખર્ચ ખાતાની આગળ કે પાછળ 'બાકી' કે 'અગાઉથી' શબ્દ લાગે એટલે તે પ્રતિનિધિ વ્યક્તિ ખાતું બની જાય!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "બિન-વ્યક્તિ ખાતા (Impersonal Accounts) ના મુખ્ય કેટલા અને કયા પ્રકાર છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બિન-વ્યક્તિ ખાતાના મુખ્ય <b>બે પ્રકાર</b> છે: (1) <b>માલ-મિલકત ખાતા (Real Accounts)</b> અને (2) <b>ઊપજ-ખર્ચ ખાતા (Nominal Accounts)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે વ્યક્તિ ખાતું નથી તે બિન-વ્યક્તિ ખાતું (માલ-મિલકત + ઊપજ-ખર્ચ)!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "માલ-મિલકત ખાતા (Real Accounts) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ધંધાના <b>માલ (Goods)</b> તેમજ ધંધાની <b>દૃશ્ય અને અદૃશ્ય મિલકતો (Assets)</b> સાથે સંબંધિત ખાતાઓને <b>માલ-મિલકત ખાતા (Real Accounts)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે વેપાર માટે હોય (માલ) અથવા જેના પર ધંધાની માલિકી હોય (મિલકત) = માલ-મિલકત ખાતું!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "માલ-મિલકત ખાતાના બે પેટા-પ્રકાર કયા છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>માલ-મિલકત ખાતાના બે પેટા-પ્રકાર છે: (1) <b>માલના ખાતા (Goods Accounts)</b> અને (2) <b>મિલકતના ખાતા (Assets Accounts)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકતના ખાતામાં પણ દૃશ્ય (મકાન, યંત્ર) અને અદૃશ્ય (પાઘડી, પેટન્ટ) એમ બંને આવે!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "માલના ખાતા (Goods Accounts) ના મુખ્ય ઉદાહરણો જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>માલના ખાતાના મુખ્ય ઉદાહરણો: <b>ખરીદ ખાતું (Purchase A/c)</b>, <b>વેચાણ ખાતું (Sales A/c)</b>, <b>ખરીદ પરત ખાતું (Purchase Return A/c)</b>, <b>વેચાણ પરત ખાતું (Sales Return A/c)</b> અને <b>માલનો સ્ટોક ખાતું (Stock A/c)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતામાં ક્યારેય 'માલ ખાતું' લખાતું નથી; માલ આવે તો ખરીદ, જાય તો વેચાણ લખાય!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "અદૃશ્ય મિલકતો (Intangible Assets) ના બે ઉદાહરણ આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>અદૃશ્ય મિલકતોના બે ઉદાહરણ: (1) <b>પાઘડી (Goodwill)</b> અને (2) <b>પેટન્ટ (Patent)</b> (અન્ય ઉદાહરણો: ટ્રેડમાર્ક, કોપીરાઇટ).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પા-પે-ટ્રે-કો' = પાઘડી, પેટન્ટ, ટ્રેડમાર્ક, કોપીરાઇટ (દેખાય નહીં પણ મૂલ્ય ધરાવે = માલ-મિલકત ખાતું)!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "ઊપજ-ખર્ચ ખાતા (Nominal Accounts) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ધંધાના તમામ <b>ખર્ચાઓ, નુકસાન, આવકો (ઊપજ) અને લાભો</b> સાથે સંબંધિત ખાતાઓને <b>ઊપજ-ખર્ચ ખાતા (Nominal Accounts)</b> કહે છે; દા.ત., <b>પગાર, ભાડું, મળેલ કમિશન, ઘાલખાધ</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેનું ભૌતિક અસ્તિત્વ ન હોય અને જેનાથી નફો વધે કે ઘટે = ઊપજ-ખર્ચ ખાતું!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "વ્યક્તિ ખાતાનો ઉધાર-જમાનો ગોલ્ડન નિયમ (Golden Rule) જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વ્યક્તિ ખાતાનો નિયમ: <b>\"લાભ લેનાર ખાતે ઉધાર, લાભ આપનાર ખાતે જમા.\"</b> (Debit the Receiver, Credit the Giver.)<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): લેનાર = ઉધાર (Dr.) અને આપનાર = જમા (Cr.)!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "માલ-મિલકત ખાતાનો ઉધાર-જમાનો ગોલ્ડન નિયમ (Golden Rule) જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>માલ-મિલકત ખાતાનો નિયમ: <b>\"માલ કે મિલકત આવે તો ઉધાર, માલ કે મિલકત જાય તો જમા.\"</b> (Debit what Comes In, Credit what Goes Out.)<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આવે તે ઉધાર (IN = Dr.), જાય તે જમા (OUT = Cr.)!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "ઊપજ-ખર્ચ ખાતાનો ઉધાર-જમાનો ગોલ્ડન નિયમ (Golden Rule) જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઊપજ-ખર્ચ ખાતાનો નિયમ: <b>\"ખર્ચ કે નુકસાન ખાતે ઉધાર, આવક કે લાભ ખાતે જમા.\"</b> (Debit all Expenses &amp; Losses, Credit all Incomes &amp; Gains.)<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખર્ચ/નુકસાન = ઉધાર (Dr.) અને આવક/લાભ = જમા (Cr.)!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "માલિકના મૂડી ખાતા (Capital Account) અને ઉપાડ ખાતા (Drawings Account) નો ખાતા પ્રકાર જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>મૂડી ખાતું અને ઉપાડ ખાતું બંને ધંધાના માલિકનું પ્રતિનિધિત્વ કરતાં હોવાથી તે <b>વ્યક્તિ ખાતા (Personal Accounts)</b> ના પ્રકારના છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલિક ધંધામાં લાવે = મૂડી (જમા) અને માલિક અંગત માટે લઈ જાય = ઉપાડ (ઉધાર) — બંને વ્યક્તિ ખાતા!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "'ચૂકવવાનો બાકી પગાર' અને 'અગાઉથી ચૂકવેલ ભાડું' કયા પ્રકારના ખાતા છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>'ચૂકવવાનો બાકી પગાર' અને 'અગાઉથી ચૂકવેલ ભાડું' બંને <b>વ્યક્તિ ખાતા (પ્રતિનિધિ વ્યક્તિ ખાતા - Representative Personal Accounts)</b> ના પ્રકારના છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એકલો 'પગાર/ભાડું' = ઊપજ-ખર્ચ ખાતું, પરંતુ 'બાકી' કે 'અગાઉથી' શબ્દ જોડાય = વ્યક્તિ ખાતું!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "'આગથી બળી ગયેલ માલ' એ કયા પ્રકારનો વ્યવહાર ગણાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>'આગથી બળી ગયેલ માલ' એ <b>આર્થિક વ્યવહાર</b> છે અને તેને રોકડ કે ઉધાર સિવાયનો <b>અન્ય વ્યવહાર (વિશિષ્ટ / આંતરિક વ્યવહાર)</b> ગણવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમાં ન રોકડ જાય છે ન ઉધાર લેણદેણ — માત્ર નુકસાન (ઉધાર) અને માલ જાય (ખરીદ ખાતે જમા) = અન્ય વ્યવહાર!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "બેંક ખાતું (Bank Account) અને રોકડ ખાતું (Cash Account) ના ખાતા પ્રકાર જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>બેંક ખાતું</b> એ <b>વ્યક્તિ ખાતું (કાયદેસરની કૃત્રિમ વ્યક્તિ ખાતું)</b> છે, જ્યારે <b>રોકડ ખાતું</b> એ <b>માલ-મિલકત ખાતું (Real Account)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક એક સંસ્થા છે = વ્યક્તિ ખાતું; રોકડ એક મિલકત છે = માલ-મિલકત ખાતું (ક્યારેય કન્ફ્યુઝ થવું નહીં)!</p></div>"
+      }
+    ]
   }
 };
