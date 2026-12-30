@@ -783,5 +783,162 @@ var Std11_Com_Account_Part1_1_Mark = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ધંધાની આખરની મૂડી <b>₹1,85,000</b> થાય.<br><b>ગણતરી (Working Notes):</b><br>1. શરૂઆતની મૂડી = શરૂઆતની મિલકતો − લેણદારો = ₹2,00,000 − ₹40,000 = ₹1,60,000<br>2. આખરની મૂડી = શરૂઆતની મૂડી + નફો = ₹1,60,000 + ₹25,000 = <b>₹1,85,000</b><hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પહેલાં શરૂઆતની મૂડી (A − L) શોધી લો, પછી નફો ઉમેરો (+Profit) અને જો નુકસાન કે ઉપાડ હોય તો બાદ કરો!</p></div>"
       }
     ]
+  },
+  "6": {
+    "chapter": 6,
+    "chapter_name": "પેટાનોંધો",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "પેટાનોંધ (Subsidiary Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>એક જ પ્રકારના વારંવાર થતાં નાણાકીય વ્યવહારો નોંધવા માટે આમનોંધના ચોપડાનું જુદા જુદા ચોપડાઓમાં કરવામાં આવતું વર્ગીકરણ એટલે <b>પેટાનોંધ (Subsidiary Book)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પેટાનોંધ = આમનોંધનું વર્ગીકરણ (એક જ પ્રકારના વ્યવહારો માટેનું અલગ ચોપડું).</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "પેટાનોંધોને બીજા કયા નામથી ઓળખવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>પેટાનોંધોને <b>દૈનિક ચોપડા (Day Books)</b> અથવા <b>આમનોંધની સહાયક નોંધો</b> તરીકે પણ ઓળખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પેટાનોંધ = દૈનિક ચોપડા (Day Books).</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "માલ સંબંધિત કઈ કઈ મુખ્ય પેટાનોંધો તૈયાર કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>માલ સંબંધિત મુખ્ય ચાર પેટાનોંધો છે: (૧) <b>ખરીદનોંધ</b>, (૨) <b>વેચાણનોંધ</b>, (૩) <b>ખરીદપરત નોંધ</b>, અને (૪) <b>વેચાણપરત નોંધ</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલની 4 પેટાનોંધ = ખરીદી, વેચાણ, ખરીદપરત, વેચાણપરત.</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "ખરીદનોંધ (Purchase Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે પેટાનોંધમાં વેપારી માત્ર <b>માલની ઉધાર (શાખ પરની) ખરીદીના વ્યવહારો</b>ની નોંધ કરે છે તેને ખરીદનોંધ (Purchase Book) કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદનોંધ = માલ + ઉધાર ખરીદી (માત્ર બે જ શરતો!).</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "ખરીદનોંધમાં કયા વ્યવહારોની નોંધ કરવામાં આવતી નથી?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખરીદનોંધમાં <b>રોકડ ખરીદીના વ્યવહારો</b> અને <b>મિલકતની ખરીદીના વ્યવહારો</b> (ઉધાર કે રોકડ) ની નોંધ કરવામાં આવતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નો એન્ટ્રી = રોકડ વ્યવહાર + મિલકત ખરીદી.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "ખરીદનોંધ માટે બીજો કયો શબ્દ પ્રયોગ થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખરીદનોંધ માટે <b>જમાનોંધ (Purchase Journal / Bought Book)</b> શબ્દ પણ પ્રયોગ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદનોંધ = જમાનોંધ (કારણ કે વેપારીનું ખાતું જમા થાય છે).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "સાદી ખરીદનોંધ ક્યારે તૈયાર કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે વેપારી માત્ર <b>એક જ પ્રકારના માલનું</b> ખરીદ-વેચાણ કરતો હોય ત્યારે સાદી ખરીદનોંધ તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાદી ખરીદનોંધ = માત્ર 1 જ પ્રકારનો માલ.</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "ખાનાવાળી ખરીદનોંધના મુખ્ય બે પ્રકારો જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખાનાવાળી ખરીદનોંધના બે પ્રકાર છે: (૧) <b>માલની જાત (પ્રકાર) પ્રમાણેની</b> ખાનાવાળી ખરીદનોંધ અને (૨) <b>માલ અને ખર્ચના ખાનાવાળી</b> ખરીદનોંધ.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાનાવાળી = માલના પ્રકાર મુજબ OR ખર્ચના ખાના મુજબ.</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "વેચાણનોંધ (Sales Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે પેટાનોંધમાં વેપારી માત્ર <b>માલના ઉધાર (શાખ પરના) વેચાણના વ્યવહારો</b>ની નોંધ કરે છે તેને વેચાણનોંધ (Sales Book) કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણનોંધ = માલ + ઉધાર વેચાણ.</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "વેચાણનોંધ માટે બીજો કયો શબ્દ પ્રયોગ થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વેચાણનોંધ માટે <b>ઉધારનોંધ (Sales Journal / Sold Book)</b> શબ્દ પણ પ્રયોગ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણનોંધ = ઉધારનોંધ (કારણ કે ગ્રાહકનું ખાતું ઉધાર થાય છે).</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "ખરીદપરત નોંધ (Purchase Return Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>અગાઉ ઉધાર ખરીદેલો માલ કોઈ કારણસર વેપારી (સપ્લાયર) ને પરત કરવામાં આવે ત્યારે તેની નોંધ જે પેટાનોંધમાં થાય તેને <b>ખરીદપરત નોંધ (Purchase Return Book)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદપરત નોંધ = ઉધાર ખરીદેલ માલ વેચનારને પરત કરવો.</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "ઉધારચિઠ્ઠી (Debit Note) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે ખરીદેલો માલ પરત કરવામાં આવે ત્યારે <b>ખરીદનાર વેચનારના ખાતે ઉધારેલી રકમની જાણ કરવા જે ચિઠ્ઠી મોકલે છે તેને ઉધારચિઠ્ઠી (Debit Note)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધારચિઠ્ઠી ➔ ખરીદપરત માટે ➔ ખરીદનાર મોકલે.</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "ઉધારચિઠ્ઠી (Debit Note) કોણ કોને મોકલે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઉધારચિઠ્ઠી <b>ખરીદનાર (ગ્રાહક) પોતાના માલના વેચનાર (વેપારી/સપ્લાયર) ને</b> મોકલે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદનાર ➔ વેચનારને (ઉધારચિઠ્ઠી).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "વેચાણપરત નોંધ (Sales Return Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહકને ઉધાર વેચેલો માલ કોઈ કારણસર ગ્રાહક પરત કરે ત્યારે તેની નોંધ જે પેટાનોંધમાં કરવામાં આવે તેને <b>વેચાણપરત નોંધ (Sales Return Book)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણપરત નોંધ = ગ્રાહકે પરત કરેલ માલની નોંધ.</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "જમાચિઠ્ઠી (Credit Note) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વેચેલો માલ પરત આવે ત્યારે <b>વેચનાર પોતાના ગ્રાહકના ખાતે જમા કરેલી રકમની જાણ કરવા ગ્રાહકને જે ચિઠ્ઠી મોકલે છે તેને જમાચિઠ્ઠી (Credit Note)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમાચિઠ્ઠી ➔ વેચાણપરત માટે ➔ વેચનાર મોકલે.</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "જમાચિઠ્ઠી (Credit Note) કોણ કોને મોકલે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જમાચિઠ્ઠી <b>માલ વેચનાર (વેપારી) પોતાના ગ્રાહકને</b> મોકલે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચનાર ➔ ગ્રાહકને (જમાચિઠ્ઠી).</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "પેટાનોંધમાં વેપારી વટાવ (Trade Discount) ની નોંધ કેવી રીતે થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>પેટાનોંધમાં માલની કુલ ચોપડે કિંમતમાંથી <b>વેપારી વટાવ બાદ કરીને ચોખ્ખી રકમ જ દર્શાવવામાં આવે છે</b> (વેપારી વટાવની અલગથી ચોપડે નોંધ થતી નથી).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેપારી વટાવ = બાદ થાય, પણ ચોપડે ન લખાય.</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "શું રોકડ વટાવ (Cash Discount) ની નોંધ ખરીદનોંધ કે વેચાણનોંધમાં થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, ખરીદનોંધ કે વેચાણનોંધમાં માત્ર ઉધાર વ્યવહારો જ નોંધાતા હોવાથી રોકડ વટાવની નોંધ પેટાનોંધોમાં થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ વટાવ માત્ર નાણાં ચૂકવાય/મળે ત્યારે જ રોકડમેળમાં નોંધાય.</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "આંશિક રોકડ અને આંશિક શાખ પરના વ્યવહારની પેટાનોંધમાં કેવી રીતે નોંધ થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>આવા વ્યવહારને <b>સંપૂર્ણપણે ઉધાર (શાખ પરનો) વ્યવહાર માનીને</b> તેની પૂરેપૂરી રકમથી ખરીદનોંધ કે વેચાણનોંધમાં નોંધ કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અડધો રોકડ + અડધો ઉધાર = પૂરેપૂરો ઉધાર ગણવો!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "મિલકતની ઉધાર ખરીદી કે વેચાણની નોંધ કઈ પેટાનોંધમાં થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>મિલકતની ઉધાર ખરીદી કે વેચાણની નોંધ <b>ખાસ આમનોંધ (Journal Proper)</b> માં થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર મિલકત = ખાસ આમનોંધ (ખરીદ/વેચાણનોંધમાં નહીં!).</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "આવક ભરતિયા નંબર (Inward Invoice Number) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઉધાર માલની ખરીદી કરતી વખતે વેચનાર (સપ્લાયર) તરફથી મળેલા <b>બિલ કે ભરતિયાના નંબરને આવક ભરતિયા નંબર</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આવક ભરતિયા નંબર ➔ ખરીદનોંધનું ખાનું.</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "જાવક ભરતિયા નંબર (Outward Invoice Number) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહકને ઉધાર માલ વેચતી વખતે વેપારીએ પોતે બનાવેલા <b>બિલ કે ભરતિયાના નંબરને જાવક ભરતિયા નંબર</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જાવક ભરતિયા નંબર ➔ વેચાણનોંધનું ખાનું.</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "GST વાળી ખરીદનોંધમાં રાજ્ય અંદરના (Intra-State) વ્યવહારો માટે કયા GST ના ખાના રાખવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રાજ્ય અંદરના વ્યવહારો માટે <b>આવક પૂર્તિ કેન્દ્રીય GST (CGST)</b> અને <b>આવક પૂર્તિ રાજ્ય GST (SGST)</b> ના ખાના રાખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજ્ય અંદર ખરીદી = CGST (આવક) + SGST (આવક).</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "અંતર-રાજ્ય (Inter-State - એક રાજ્યમાંથી બીજા રાજ્યમાં) પૂર્તિ પર કયો GST લાગુ પડે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>એક રાજ્યમાંથી બીજા રાજ્યમાં માલ કે સેવાની પૂર્તિ (ખરીદ/વેચાણ) પર <b>સંકલિત GST (IGST - Integrated Goods and Services Tax)</b> લાગુ પડે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બે જુદા રાજ્ય વચ્ચે વ્યવહાર = ફક્ત IGST લાગુ પડે.</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "પેટાનોંધો રાખવાનો મુખ્ય શ્રમવિભાજન સંબંધી ફાયદો શું છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>હિસાબી કામકાજ જુદા જુદા કર્મચારીઓ વચ્ચે વહેંચાઈ જવાથી <b>શ્રમવિભાજન (Division of Labour) શક્ય બને છે અને કામની ઝડપ તથા કાર્યક્ષમતા વધે છે</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જુદી જુદી પેટાનોંધ = જુદા જુદા કર્મચારી = શ્રમવિભાજન.</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "શું રોકડ ખરીદીની નોંધ ખરીદનોંધમાં થાય છે? શા માટે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, કારણ કે રોકડ ખરીદી એ રોકડ વ્યવહાર હોવાથી તેની નોંધ <b>રોકડમેળ (Cash Book)</b> માં કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ ખરીદી ➔ રોકડમેળ; ઉધાર ખરીદી ➔ ખરીદનોંધ.</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "જો વેપારીએ ₹ 10,000 નો માલ 10% વેપારી વટાવે ઉધાર ખરીદ્યો હોય તો ખરીદનોંધમાં કઈ રકમ લખાશે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખરીદનોંધમાં વેપારી વટાવ ₹ 1,000 (10,000 ના 10%) બાદ કરીને <b>ચોખ્ખી રકમ ₹ 9,000</b> લખાશે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચોખ્ખી રકમ = ₹ 10,000 - 1,000 = ₹ 9,000.</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "ઉધારચિઠ્ઠી કઈ પેટાનોંધ માટે આધારભૂત દસ્તાવેજ (Voucher) ગણાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઉધારચિઠ્ઠી એ <b>ખરીદપરત નોંધ (Purchase Return Book)</b> માં નોંધ કરવા માટેનો મુખ્ય આધારભૂત દસ્તાવેજ (વોઉચર) ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધારચિઠ્ઠી = ખરીદપરત નોંધનું વોઉચર.</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "જમાચિઠ્ઠી કઈ પેટાનોંધ માટે આધારભૂત દસ્તાવેજ (Voucher) ગણાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જમાચિઠ્ઠી એ <b>વેચાણપરત નોંધ (Sales Return Book)</b> માં નોંધ કરવા માટેનો મુખ્ય આધારભૂત દસ્તાવેજ (વોઉચર) ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમાચિઠ્ઠી = વેચાણપરત નોંધનું વોઉચર.</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "માલિક અંગત વાપરાશ માટે ઉધાર માલ ખરીદે કે ધંધામાંથી માલ લઈ જાય તો તેની નોંધ ખરીદનોંધમાં થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, અંગત ઉપયોગ માટે ખરીદેલ કે લઈ ગયેલ માલ એ <b>ઉપાડ (Drawings)</b> ગણાય અને તેની નોંધ <b>ખાસ આમનોંધ</b> માં થાય છે, ખરીદનોંધમાં નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અંગત હેતુ = ઉપાડ ➔ ખાસ આમનોંધ.</p></div>"
+      }
+    ]
   }
 };
