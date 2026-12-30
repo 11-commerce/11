@@ -940,5 +940,162 @@ var Std11_Com_Account_Part1_1_Mark = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, અંગત ઉપયોગ માટે ખરીદેલ કે લઈ ગયેલ માલ એ <b>ઉપાડ (Drawings)</b> ગણાય અને તેની નોંધ <b>ખાસ આમનોંધ</b> માં થાય છે, ખરીદનોંધમાં નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અંગત હેતુ = ઉપાડ ➔ ખાસ આમનોંધ.</p></div>"
       }
     ]
+  },
+  "7": {
+    "chapter": 7,
+    "chapter_name": "રોકડમેળ અને તેના પ્રકારો",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "રોકડમેળ (Cash Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ધંધાના તમામ <b>રોકડ વ્યવહારો (Cash Transactions)</b> એટલે કે રોકડ આવક અને રોકડ જાવકની નોંધ રાખવા માટે જે પેટાનોંધ તૈયાર કરવામાં આવે છે, તેને <b>રોકડમેળ</b> કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડની આવક + રોકડની જાવક = રોકડમેળ! જ્યાં રોકડ હલે, ત્યાં રોકડમેળ બને.</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "રોકડમેળ એ મૂળ ચોપડો છે કે ખાતાવહીનું ખાતું? સમજાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળ એ <b>મૂળ ચોપડો (પેટાનોંધ)</b> અને <b>ખાતાવહીનું રોકડ ખાતું</b> એમ બંનેની ગરજ સારે છે, તેથી જ રોકડમેળ રાખ્યા પછી ખાતાવહીમાં અલગ રોકડ ખાતું ખોલવામાં આવતું નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'એક પંથ દો કાજ' — રોકડમેળ = પેટાનોંધ (મૂળ ચોપડો) + રોકડ ખાતું (ખાતાવહી).</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "રોકડમેળના મુખ્ય પ્રકારો કયા કયા છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળના મુખ્ય ત્રણ પ્રકારો છે: (૧) <b>સાદો રોકડમેળ</b>, (૨) <b>બે ખાનાવાળો રોકડમેળ</b> અને (૩) <b>ત્રણ ખાનાવાળો રોકડમેળ</b> (આ ઉપરાંત પરચૂરણ ખર્ચ માટે <b>પેટા રોકડમેળ</b> પણ રાખવામાં આવે છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ૧-૨-૩ ખાના યાદ રાખો: સાદો (૧ ખાનું), બે ખાનાવાળો (૨ ખાના), ત્રણ ખાનાવાળો (૩ ખાના) અને નાનો ભાઈ એટલે પેટા રોકડમેળ!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "બે ખાનાવાળા રોકડમેળના પેટા પ્રકારો જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બે ખાનાવાળા રોકડમેળના ત્રણ પેટા પ્રકારો છે: (૧) <b>રોકડ અને વટાવ</b>ના ખાનાવાળો રોકડમેળ, (૨) <b>રોકડ અને બેંક</b>ના ખાનાવાળો રોકડમેળ અને (૩) <b>બેંક અને વટાવ</b>ના ખાનાવાળો રોકડમેળ.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્રણ મિત્રોની જોડી બનાવો — (રોકડ-વટાવ), (રોકડ-બેંક), (બેંક-વટાવ).</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "સાદા રોકડમેળમાં કયા પ્રકારના વ્યવહારો નોંધવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>સાદા રોકડમેળમાં ફક્ત <b>રોકડ આવક</b> અને <b>રોકડ જાવક</b>ના જ વ્યવહારો નોંધવામાં આવે છે; તેમાં બેંક કે વટાવના વ્યવહારોની નોંધ થતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાદો રોકડમેળ એટલે 'ઓન્લી કેશ' (Only Cash) — માત્ર રોકડ આવે તો ઉધાર, જાય તો જમા!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "રોકડમેળની ઉધાર બાજુ અને જમા બાજુને અનુક્રમે કયા નામે ઓળખવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળની ઉધાર બાજુને <b>આવક બાજુ (રસીદ બાજુ / Receipts Side)</b> અને જમા બાજુને <b>જાવક બાજુ (ચૂકવણી બાજુ / Payments Side)</b> તરીકે ઓળખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલ-મિલકત ખાતાનો નિયમ: 'આવે તે ઉધાર' (આવક બાજુ) અને 'જાય તે જમા' (જાવક બાજુ).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "રોકડમેળમાં રોકડ ખાનાની હંમેશાં કઈ બાકી હોય છે અને શા માટે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળમાં રોકડ ખાનાની હંમેશાં <b>ઉધાર બાકી (Debit Balance)</b> અથવા શૂન્ય બાકી હોય છે, કારણ કે ધંધામાં જેટલી રોકડ આવી હોય તેનાથી વધુ રોકડ ક્યારેય ચૂકવી કે ખર્ચી શકાતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખિસ્સામાં ₹૧૦૦ હોય તો ₹૧૨૦ ન ખર્ચાય! એટલે રોકડ હંમેશાં ઉધાર બાકી જ બતાવે.</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "ત્રણ ખાનાવાળા રોકડમેળમાં કયા ત્રણ રકમના ખાનાઓ હોય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ત્રણ ખાનાવાળા રોકડમેળની બંને બાજુએ રકમના ત્રણ ખાના હોય છે: (૧) <b>વટાવનું ખાનું</b> (ઉધાર બાજુ આપેલ વટાવ અને જમા બાજુ મળેલ વટાવ), (૨) <b>રોકડનું ખાનું</b> અને (૩) <b>બેંકનું ખાનું</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વ-રો-બે' સૂત્ર યાદ રાખો: વટાવ, રોકડ અને બેંક!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "જમાખર્ચી વ્યવહાર (Contra Entry) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે વ્યવહારની એક સાથે <b>રોકડમેળની ઉધાર બાજુ અને જમા બાજુ એમ બંને બાજુએ</b> અસર થતી હોય (અર્થાત્ રોકડ અને બેંક બંને ખાતાઓને અસર થતી હોય), તેવા વ્યવહારને <b>જમાખર્ચી વ્યવહાર (Contra Entry)</b> કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક હાથથી લેવું અને બીજા હાથથી આપવું — રોકડ અને બેંક બંનેની અસર રોકડમેળમાં જ થાય તે જમાખર્ચી!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "જમાખર્ચી વ્યવહારની નોંધ રોકડમેળમાં કેવી રીતે દર્શાવવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જમાખર્ચી વ્યવહારની નોંધ રોકડમેળની બંને બાજુએ કર્યા પછી તેની ખાતાવહી પાના નંબર (ખા.પા.) ના ખાનામાં <b>'જ' (અથવા અંગ્રેજીમાં 'C')</b> લખવામાં આવે છે, જે દર્શાવે છે કે આ વ્યવહારની ખતવણી ખાતાવહીમાં કરવાની નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખા.પા.માં 'જ' (જમાખર્ચી) અથવા 'C' (Contra) લખો એટલે ખાતાવહીમાં જવાની 'નો એન્ટ્રી'!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "જમાખર્ચી વ્યવહારના કોઈ પણ બે ઉદાહરણો આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જમાખર્ચી વ્યવહારના બે મુખ્ય ઉદાહરણો: (૧) <b>બેંકમાં રોકડા ભર્યા</b> અને (૨) <b>ધંધાના ખર્ચ/વપરાશ માટે બેંકમાંથી રોકડા ઉપાડ્યા</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડ બેંકમાં જાય કે બેંકમાંથી રોકડ ધંધામાં આવે — ફક્ત આ બે જ મુખ્ય જમાખર્ચી વ્યવહાર છે (અંગત ઉપાડ નહીં!).</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "માલિક ધંધાના બેંક ખાતામાંથી અંગત વપરાશ માટે રકમ ઉપાડે, તો શું તે જમાખર્ચી વ્યવહાર ગણાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, તે જમાખર્ચી વ્યવહાર ગણાતો નથી; કારણ કે તેમાં રોકડ ખાતાને અસર થતી નથી. તેની નોંધ ફક્ત રોકડમેળની <b>જમા બાજુ બેંક ખાનામાં 'ઉપાડ ખાતે'</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'અંગત' શબ્દ દેખાય એટલે તરત જમા બાજુ 'ઉપાડ ખાતે' લખવું, ક્યારેય જમાખર્ચી ('જ') ન કરવું!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "બેંક ઓવરડ્રાફ્ટ (Bank Overdraft) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ધંધાના બેંક ખાતામાં જમા સિલક કરતાં <b>વધુ રકમ બેંકમાંથી ઉપાડવાની જે સગવડ</b> બેંક દ્વારા વેપારીને આપવામાં આવે છે, તેને <b>બેંક ઓવરડ્રાફ્ટ (Bank Overdraft)</b> કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમા કરતાં વધુ ઉપાડ = બેંક ઓવરડ્રાફ્ટ (ટૂંકા ગાળાનું દેવું).</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "રોકડમેળમાં બેંક ખાનાની શરૂઆતની જમા બાકી શું દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળમાં બેંક ખાનાની શરૂઆતની જમા બાકી એ <b>બેંક ઓવરડ્રાફ્ટ (Bank Overdraft)</b> એટલે કે બેંકનું દેવું દર્શાવે છે, જેને જમા બાજુ 'બા.આ. લાવ્યા' તરીકે લખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક સિલક = ઉધાર બાકી (મિલકત), બેંક ઓવરડ્રાફ્ટ = જમા બાકી (દેવું).</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "રોકડ વટાવ (Cash Discount) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઉધાર ખરીદેલા કે વેચેલા માલના નાણાં <b>ઝડપથી અથવા નિયત સમયમાં ચૂકવાય</b> તે હેતુથી કુલ ચૂકવવાપાત્ર રકમમાંથી જે રકમ કાપી આપવામાં આવે છે, તેને <b>રોકડ વટાવ (Cash Discount)</b> કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડની ઝડપી વસૂલાત માટે અપાતું પ્રલોભન = રોકડ વટાવ (જેની નોંધ ચોપડે થાય જ).</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "રોકડમેળમાં આપેલ વટાવ અને મળેલ વટાવ કઈ બાજુએ નોંધવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળની <b>ઉધાર બાજુએ 'આપેલ વટાવ'</b> (કારણ કે તે ખર્ચ/નુકસાન છે અને રોકડ આવક સાથે સંકળાયેલ છે) અને <b>જમા બાજુએ 'મળેલ વટાવ'</b> (કારણ કે તે આવક/લાભ છે અને રોકડ જાવક સાથે સંકળાયેલ છે) નોંધવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'આ-આ' અને 'મ-જ' યાદ રાખો અથવા 'ઉધાર બાજુ આપેલ (ખર્ચ ઉધાર), જમા બાજુ મળેલ (આવક જમા)'!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "શું વેપારી વટાવ (Trade Discount) ની નોંધ રોકડમેળના વટાવના ખાનામાં કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, વેપારી વટાવની નોંધ રોકડમેળમાં કે હિસાબી ચોપડે કરવામાં આવતી નથી; માત્ર કુલ રકમમાંથી વેપારી વટાવ બાદ કરીને <b>ચોખ્ખી રકમ (Net Amount)</b> ની જ નોંધ રોકડમેળમાં થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેપારી વટાવ ચોપડે ચડે જ નહીં! તેને મનમાં જ બાદ કરી ચોખ્ખી રકમ લખવી.</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "રોકડમેળના વટાવના ખાનાઓની બાકી શોધવામાં આવે છે કે સરવાળો? તેનું શું કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળના વટાવના ખાનાઓની બાકી શોધવામાં આવતી નથી, પરંતુ ફક્ત <b>સરવાળો</b> કરવામાં આવે છે; ઉધાર બાજુનો સરવાળો ખાતાવહીમાં <b>આપેલ વટાવ ખાતે ઉધાર</b> અને જમા બાજુનો સરવાળો <b>મળેલ વટાવ ખાતે જમા</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વટાવના ખાનાની ક્યારેય 'બાકી' ન નીકળે, માત્ર 'સરવાળો' જ નીકળે!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "રોકડમેળમાં કયા પ્રકારના વ્યવહારો નોંધવામાં આવતા નથી?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળમાં તમામ <b>બિન-રોકડ (Non-Cash) અને ઉધાર વ્યવહારો</b> જેવા કે ઉધાર ખરીદી, ઉધાર વેચાણ, મિલકત પર ઘસારો, ઘાલખાધ વગેરે નોંધવામાં આવતા નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં રોકડ કે બેંકનો સ્પર્શ ન થાય (ઉધાર કે બિન-રોકડ વ્યવહાર), તેનો રોકડમેળમાં પ્રવેશ બંધ!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "ગ્રાહક પાસેથી મળેલ ચેક તે જ દિવસે બેંકમાં ભરવામાં આવે, તો તેની નોંધ રોકડમેળમાં ક્યાં થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહક પાસેથી મળેલ ચેક તે જ દિવસે બેંકમાં ભરવામાં આવે, તો તેની સીધી નોંધ રોકડમેળની <b>ઉધાર બાજુએ 'બેંક' ના ખાનામાં</b> ગ્રાહકના ખાતે કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચેક આવ્યો ને સીધો બેંકમાં ગયો = સીધી ઉધાર બાજુ બેંક ખાનામાં એન્ટ્રી!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "ગ્રાહક પાસેથી મળેલ ચેક તે જ દિવસે બેંકમાં ન ભરવામાં આવે, તો તેની નોંધ રોકડમેળમાં કયા ખાનામાં થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહક પાસેથી મળેલ ચેક તે જ દિવસે બેંકમાં ન ભરવામાં આવે, તો તેને હાથ પરની રોકડ ગણીને રોકડમેળની <b>ઉધાર બાજુએ 'રોકડ' ના ખાનામાં</b> નોંધવામાં આવે છે (અને ત્યારબાદ જ્યારે તે બેંકમાં ભરાય ત્યારે જમાખર્ચી નોંધ થાય છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચેક ઘરે/તિજોરીમાં રાખ્યો = રોકડ ખાનામાં; પછી બેંકમાં ભરો એટલે જમાખર્ચી ('જ')!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "નકરાયેલ ચેક (Dishonoured Cheque) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંકમાં ભરેલો ચેક ખાતામાં અપૂરતી સિલક, સહીમાં ફેરફાર કે અન્ય કોઈ તકનીકી ખામીને કારણે બેંક દ્વારા <b>ચૂકવ્યા વગર પરત</b> કરવામાં આવે, તો તેને <b>નકરાયેલ ચેક (Dishonoured Cheque)</b> કહેવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકે ચેક પાછો મોકલ્યો (બાઉન્સ થયો) = નકરાયેલ ચેક!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "ગ્રાહકનો બેંકમાં ભરેલો ચેક નકરાય ત્યારે રોકડમેળમાં તેની નોંધ કઈ બાજુ અને કયા ખાનામાં થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહકનો બેંકમાં ભરેલો ચેક નકરાય ત્યારે રોકડમેળની <b>જમા બાજુએ 'બેંક' ના ખાનામાં</b> તે ગ્રાહકના ખાતે નોંધવામાં આવે છે (અને જો અગાઉ વટાવ આપ્યો હોય તો તે પણ રદ કરવો પડે છે).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચેક ભર્યો ત્યારે ઉધાર બેંક, તો નકરાય ત્યારે ઊલટું = જમા બાજુ બેંક ખાનામાં!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "બેંક ચાર્જીસ અને બેંક વ્યાજ (બેંકે જમા કરેલ) ની નોંધ રોકડમેળમાં કઈ બાજુ થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>બેંક ચાર્જીસ</b> એ ખર્ચ હોવાથી રોકડમેળની <b>જમા બાજુએ બેંક ખાનામાં</b> નોંધાય છે, જ્યારે <b>બેંકે જમા કરેલ વ્યાજ</b> એ આવક હોવાથી <b>ઉધાર બાજુએ બેંક ખાનામાં</b> નોંધાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક સિલક વધે (બેંક વ્યાજ) તો ઉધાર, બેંક સિલક ઘટે (બેંક ચાર્જીસ) તો જમા!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "રોકડમેળમાં 'પહોંચ નંબર' (Receipt No.) અને 'વાઉચર નંબર' (Voucher No.) ના ખાના કઈ બાજુએ હોય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળની ઉધાર બાજુએ (આવક બાજુ) <b>પહોંચ નંબર (Receipt No.)</b> નું ખાનું અને જમા બાજુએ (જાવક બાજુ) <b>વાઉચર નંબર (Voucher No.)</b> નું ખાનું રાખવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નાણાં આવે ત્યારે પહોંચ આપીએ (ઉધાર = પહોંચ નં.), નાણાં ચૂકવીએ ત્યારે વાઉચર લઈએ (જમા = વાઉચર નં.).</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "પેટા રોકડમેળ (Petty Cash Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ધંધાના રોજબરોજના <b>નાના-નાના પરચૂરણ ખર્ચાઓ</b> (જેમ કે ચા-પાણી, સ્ટેશનરી, ટપાલ, રિક્ષા ભાડું વગેરે) ની નોંધ રાખવા માટે મુખ્ય રોકડમેળ ઉપરાંત જે અલગ ચોપડો રાખવામાં આવે છે, તેને <b>પેટા રોકડમેળ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મોટો રોકડમેળ મોટા વ્યવહારો માટે, અને પેટા રોકડમેળ 'ચિલ્લર/પરચૂરણ' ખર્ચાઓ માટે!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "પેટા રોકડમેળ તૈયાર કરવાની મુખ્ય બે પદ્ધતિઓ કઈ કઈ છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>પેટા રોકડમેળ તૈયાર કરવાની મુખ્ય બે પદ્ધતિઓ છે: (૧) <b>સાદી પેટા રોકડમેળ પદ્ધતિ</b> (અને ખાનાવાળી/વિશ્લેષણાત્મક પદ્ધતિ) તથા (૨) <b>અનામત પદ્ધતિ (Imprest System)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સાદી' અને 'અનામત (Imprest)' — પરીક્ષામાં અનામત પદ્ધતિ મોસ્ટ આઈએમપી છે!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "પેટા રોકડમેળની અનામત પદ્ધતિ (Imprest System) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>અનામત પદ્ધતિમાં મુખ્ય કેશિયર દ્વારા પેટા કેશિયરને મુદતની શરૂઆતમાં એક <b>નિશ્ચિત રકમ (અનામત રકમ)</b> આપવામાં આવે છે અને મુદતના અંતે પેટા કેશિયરે <b>જેટલી રકમ ખર્ચી હોય તેટલી જ રકમ</b> મુખ્ય કેશિયર પાસેથી પાછી મેળવીને અનામત રકમ પૂરી કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેટલું ખૂટે તેટલું ભરપાઈ! દા.ત. ₹૧,૦૦૦ માંથી ₹૮૦૦ વપરાયા, તો નવા મહિને ફરી ₹૮૦૦ મળશે જેથી સિલક ફરી ₹૧,૦૦૦ થાય.</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "વિશ્લેષણાત્મક પેટા રોકડમેળ (Analytical Petty Cash Book) નો મુખ્ય ફાયદો શો છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વિશ્લેષણાત્મક પેટા રોકડમેળમાં દરેક પ્રકારના પરચૂરણ ખર્ચ માટે અલગ-અલગ ખાનું હોવાથી <b>મુખ્ય રોકડમેળ પરનું ભારણ ઘટે છે</b>, ખર્ચ પર <b>અંકુશ રાખી શકાય છે</b> અને ખતવણી સરળ બને છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ખાના પાડો, ખર્ચ ઓળખો' — દરેક ખર્ચનો કુલ સરવાળો એક જ નજરે મળી જાય!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "અનેક હેતુઓ માટે રોકડમેળમાં એક ખાસ સુવિધા હોય છે: જો રોકડમેળમાં 'બેંક' ખાનું બંધ કરતાં જમા બાજુનો સરવાળો વધારે આવે, તો તે તફાવત કઈ બાજુ અને કયા નામે લખાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જો રોકડમેળમાં બેંક ખાનાની જમા બાજુનો સરવાળો ઉધાર બાજુ કરતાં વધુ હોય, તો તે <b>બેંક ઓવરડ્રાફ્ટ</b> દર્શાવે છે અને તફાવતની રકમ <b>ઉધાર બાજુએ 'બા.આ. લઈ ગયા'</b> તરીકે લખીને બીજી મુદતે જમા બાજુએ 'બા.આ. લાવ્યા' તરીકે દર્શાવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે બાજુનો સરવાળો ઓછો હોય તે બાજુ 'બા.આ. લઈ ગયા' લખાય, અને આવતા મહિને તેની વિરુદ્ધ બાજુએ 'બા.આ. લાવ્યા' લખાય!</p></div>"
+      }
+    ]
   }
 };
