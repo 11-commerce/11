@@ -312,5 +312,162 @@ var Std11_Com_Account_Part1_1_Mark = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>બેંક ખાતું</b> એ <b>વ્યક્તિ ખાતું (કાયદેસરની કૃત્રિમ વ્યક્તિ ખાતું)</b> છે, જ્યારે <b>રોકડ ખાતું</b> એ <b>માલ-મિલકત ખાતું (Real Account)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક એક સંસ્થા છે = વ્યક્તિ ખાતું; રોકડ એક મિલકત છે = માલ-મિલકત ખાતું (ક્યારેય કન્ફ્યુઝ થવું નહીં)!</p></div>"
       }
     ]
+  },
+  "3": {
+    "chapter": 3,
+    "chapter_name": "વસ્તુઓ અને સેવાઓ કર (GST) : પરિચય",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "GSTનું પૂરું નામ (Full Form) જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GSTનું અંગ્રેજીમાં પૂરું નામ <b>Goods and Services Tax</b> છે, જેને ગુજરાતીમાં <b>વસ્તુઓ અને સેવાઓ કર (વસેક)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): G = Goods (વસ્તુઓ), S = Services (સેવાઓ), T = Tax (કર) = વસેક.</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "ભારતમાં GST કઈ તારીખથી અમલમાં આવ્યો?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>સમગ્ર ભારતમાં GST <b>૧લી જુલાઈ, ૨૦૧૭ (1st July, 2017)</b> થી અમલમાં આવ્યો છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 01-07-2017 -> 'GST દિવસ' તરીકે ૧લી જુલાઈ યાદ રાખવી!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "CGST એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>CGST એટલે <b>Central Goods and Services Tax (કેન્દ્રીય વસ્તુઓ અને સેવાઓ કર)</b>, જે કેન્દ્ર સરકાર દ્વારા રાજ્યના અંદરના વ્યવહારો પર વસૂલ કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'C' સ્ટેન્ડ્સ ફોર 'Central' (કેન્દ્ર સરકારનો હિસ્સો).</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "SGST એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>SGST એટલે <b>State Goods and Services Tax (રાજ્ય વસ્તુઓ અને સેવાઓ કર)</b>, જે જે-તે રાજ્ય સરકાર દ્વારા પોતાના રાજ્યમાં થતા વ્યવહારો પર વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'S' સ્ટેન્ડ્સ ફોર 'State' (રાજ્ય સરકારનો હિસ્સો).</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "UTGST નું પૂરું નામ લખો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>UTGST નું પૂરું નામ <b>Union Territory Goods and Services Tax (કેન્દ્રશાસિત પ્રદેશ વસ્તુઓ અને સેવાઓ કર)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિધાનસભા વિનાના કેન્દ્રશાસિત પ્રદેશો માટે SGST ના સ્થાને UTGST લાગે.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "IGST એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>IGST એટલે <b>Integrated Goods and Services Tax (સંકલિત વસ્તુઓ અને સેવાઓ કર)</b>, જે આંતર-રાજ્ય (બે જુદાં જુદાં રાજ્યો વચ્ચેના) વ્યવહારો પર કેન્દ્ર સરકાર દ્વારા વસૂલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'I' = Integrated (આંતર-રાજ્ય વેપારમાં માત્ર એક જ ટેક્સ: IGST).</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "રાજ્ય અંતર્ગત પૂર્તિ (Intra-State Supply) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે માલ કે સેવાનો વ્યવહાર <b>પોતાના જ રાજ્ય કે કેન્દ્રશાસિત પ્રદેશની અંદર (રાજ્યના સીમાડામાં)</b> થાય, ત્યારે તેને <b>રાજ્ય અંતર્ગત પૂર્તિ (Intra-State Supply)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Intra-State = રાજ્યની અંદર = CGST + SGST (બે કર અડધા-અડધા વહેંચાય).</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "આંતર-રાજ્ય પૂર્તિ (Inter-State Supply) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે માલ કે સેવાનો વ્યવહાર <b>એક રાજ્યમાંથી બીજા રાજ્યમાં અથવા કેન્દ્રશાસિત પ્રદેશ વચ્ચે</b> થાય, ત્યારે તેને <b>આંતર-રાજ્ય પૂર્તિ (Inter-State Supply)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Inter-State = બે રાજ્યો વચ્ચે = ફક્ત સંકલિત કર (IGST) જ લાગુ પડે.</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "ઇનપુટ ટેક્સ ક્રેડિટ (Input Tax Credit - ITC) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>માલ કે સેવાની ખરીદી વખતે ચૂકવેલ GSTને વેચાણ વખતે વસૂલ કરેલ GST સામે <b>મજરે (બાદ) મેળવવાની સુવિધા</b>ને <b>ઇનપુટ ટેક્સ ક્રેડિટ (ITC)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચોખ્ખો કર = વેચાણનો વસૂલેલ જીએસટી (Output) - ખરીદીનો ચૂકવેલ જીએસટી (Input).</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "આવકપૂર્તિ કેન્દ્રીય વસેક (Input CGST) ક્યારે ઉધાર થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે વેપારી પોતાના જ રાજ્યમાંથી <b>માલ કે સેવાની ખરીદી કરે અથવા ખર્ચ ચૂકવે</b>, ત્યારે ચૂકવેલ કેન્દ્રીય કર માટે <b>આવકપૂર્તિ કેન્દ્રીય વસેક ખાતું (Input CGST A/c) ઉધાર</b> થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી/ખર્ચ = આવકપૂર્તિ (Input) હંમેશા ઉધાર થાય.</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "જાવકપૂર્તિ સંકલિત વસેક (Output IGST) ક્યારે જમા થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે વેપારી પોતાના રાજ્યની બહાર અન્ય રાજ્યમાં <b>માલ કે સેવાનું વેચાણ કરે</b>, ત્યારે ગ્રાહક પાસેથી વસૂલ કરેલ સંકલિત કર પેટે <b>જાવકપૂર્તિ સંકલિત વસેક ખાતું (Output IGST A/c) જમા</b> થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ/આવક = જાવકપૂર્તિ (Output) હંમેશા જમા થાય.</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "GST કાયદા હેઠળ ભારતમાં મુખ્ય સ્લેબ દર (Tax Slabs) કયા કયા છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GST હેઠળ મુખ્યત્વે પાંચ કરના દરો નિર્ધારિત થયેલ છે: <b>0%, 5%, 12%, 18% અને 28%</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST પાંચ આંકડા યાદ રાખો: 0, 5, 12, 18, 28 (વિશેષ દર: સોના/ચાંદી પર 3%).</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "GST માં પૂર્તિ (Supply) શબ્દનો અર્થ શું થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GST કાયદામાં ખરીદ-વેચાણ શબ્દના બદલે વ્યાપક અર્થ ધરાવતો શબ્દ <b>'પૂર્તિ' (Supply)</b> વપરાય છે, જેમાં <b>માલ કે સેવાનું વેચાણ, બદલો, વિનિમય, ભાડે આપવું કે નિકાલ</b>નો સમાવેશ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જૂના કરવેરામાં 'Sale' કહેવાતું, GST માં તેને 'Supply' (પૂર્તિ) કહેવાય છે.</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "GSTIN નું પૂરું નામ લખો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GSTIN નું પૂરું નામ <b>Goods and Services Tax Identification Number (વસ્તુઓ અને સેવાઓ કર ઓળખ નંબર)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેપારીનો ૧૫ આંકડાનો યુનિક જીએસટી નંબર એટલે GSTIN.</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "GSTIN કેટલા અંક (Digits) નો બનેલો હોય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GST નોંધણી નંબર (GSTIN) કુલ <b>૧૫ (15) આંકડા (Alphanumeric Digits)</b> નો બનેલો હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રથમ 2 અંક રાજ્ય કોડ + 10 અંક PAN નંબર + 3 અંક રજિસ્ટ્રેશન કોડ = 15 અંક.</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "HSN Code નું પૂરું નામ જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>HSN નું પૂરું નામ <b>Harmonized System of Nomenclature</b> છે, જે માલસામાનના વર્ગીકરણ માટે વપરાતો આંતરરાષ્ટ્રીય કોડ છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): HSN = વસ્તુઓ/માલ માટેનો વર્ગીકરણ કોડ.</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "SAC Code નું પૂરું નામ આપો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>SAC નું પૂરું નામ <b>Services Accounting Code (સેવા હિસાબી કોડ)</b> છે, જે વિવિધ સેવાઓના વર્ગીકરણ માટે ઉપયોગમાં લેવાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): HSN માલ (Goods) માટે અને SAC સેવાઓ (Services) માટે હોય છે.</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "GST કયા પ્રકારનો કરવેરો છે: પ્રત્યક્ષ કે પરોક્ષ?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GST એ કેન્દ્ર અને રાજ્ય સરકારોના અગાઉના અનેક પરોક્ષ કરવેરાઓને નાબૂદ કરીને લાવવામાં આવેલો <b>પરોક્ષ કર (Indirect Tax)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST કરવેરો અંતિમ ઉપભોક્તા (ગ્રાહક) પર લાગતો અપ્રત્યક્ષ/પરોક્ષ કર છે.</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "GST કાઉન્સિલ (GST Council) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GSTના તમામ નીતિવિષયક નિર્ણયો, કરના દરો અને સુધારા કરવા માટે બંધારણીય રીતે રચાયેલી સર્વોચ્ચ સંસ્થાને <b>GST કાઉન્સિલ (વસેક પરિષદ)</b> કહે છે, જેના અધ્યક્ષ <b>કેન્દ્રીય નાણાંમંત્રી</b> હોય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST Council = અધ્યક્ષ તરીકે દેશના Finance Minister (નાણામંત્રી).</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "GST નો મુખ્ય મુદ્રાલેખ (સૂત્ર) કયો છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GST નો મુખ્ય મુદ્રાલેખ <b>'એક રાષ્ટ્ર, એક કર, એક બજાર' (One Nation, One Tax, One Market)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેશ એક તો કર પણ એક = One Nation, One Tax.</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "રાજ્ય અંતર્ગત વેચાણ વ્યવહારમાં કુલ GST દર ૧૨% હોય, તો CGST અને SGST નો દર કેટલો ગણાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રાજ્ય અંતર્ગત વ્યવહારમાં કુલ GST કર સરખે ભાગે વહેંચાતો હોવાથી <b>CGST ૬% (6%)</b> અને <b>SGST ૬% (6%)</b> થશે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Intra-State કર અડધો-અડધો: CGST = SGST = કુલ દર / 2 = 12% / 2 = 6%.</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "રૂ. ૨૦,૦૦૦ ના માલની ખરીદી પર ૧૮% સંકલિત વસેક (IGST) લાગતો હોય, તો કરની રકમ કેટલી થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>સંકલિત વસેક (IGST) ની રકમ <b>₹ ૩,૬૦૦</b> થાય.<br><b>ગણતરી:</b> ₹ 20,000 ના 18% = ₹ (20,000 × 18 / 100) = ₹ 3,600.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આંતર-રાજ્ય ખરીદી હોવાથી પૂરેપૂરા 18% IGST ખાતે ઉધાર થાય.</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "વેપારી દ્વારા સ્થિર મિલકત (દા.ત. કમ્પ્યુટર) ખરીદવામાં આવે ત્યારે ચૂકવેલ GST કયા ખાતે ઉધાર થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>મિલકત ખરીદતી વખતે ચૂકવેલ કર <b>આવકપૂર્તિ વસેક ખાતા (Input CGST / SGST / IGST A/c)</b> ખાતે ઉધાર થાય છે, મિલકતની કિંમતમાં ઉમેરાતો નથી (જો તેની વેરા શાખ મળવાપાત્ર હોય).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકત ખરીદી પર પણ ITC મળતી હોવાથી GST નું અલગ 'આવકપૂર્તિ' ખાતું ઉધાર થાય.</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "GST હેઠળ કઈ વસ્તુઓને હાલ પૂરતી બહાર (Exempted) રાખવામાં આવી છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>માનવ વપરાશ માટેનો <b>આલ્કોહોલ (દારૂ)</b> અને <b>પેટ્રોલિયમ ઉત્પાદનો (ક્રૂડ ઓઇલ, પેટ્રોલ, ડીઝલ, વિમાનનું બળતણ, કુદરતી ગેસ)</b> ને હાલ GSTના દાયરા બહાર રાખવામાં આવ્યા છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પેટ્રોલિયમ પેદાશો અને શરાબ (દારૂ) પર હાલ જૂની કર પ્રણાલી લાગુ છે.</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "ખરીદ પરત વખતે આવકપૂર્તિ વસેક (Input GST) ખાતું શા માટે જમા કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખરીદી વખતે ઉધાર કરેલ કરવેરાની ક્રેડિટ માલ પરત કરવાથી હવે મળવાપાત્ર રહેતી નથી, તેથી તે <b>રદ કરવા માટે આવકપૂર્તિ વસેક ખાતું જમા</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી વખતે Input GST ઉધાર થાય, તો ખરીદ પરત વખતે Input GST જમા થાય!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "વેચાણ પરત વખતે જાવકપૂર્તિ વસેક (Output GST) ખાતું શા માટે ઉધાર થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહક માલ પરત કરે ત્યારે વેચાણ વખતે ઊભી થયેલી કરની જવાબદારી ઘટે છે, આથી કરની જવાબદારી ઘટાડવા માટે <b>જાવકપૂર્તિ વસેક ખાતું ઉધાર</b> કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ વખતે Output GST જમા થાય, માટે વેચાણ પરતમાં Output GST ઉધાર થાય.</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "કેન્દ્ર સરકારના કયા જૂના પરોક્ષ કરવેરાઓ GST માં સમાવી લેવાયા છે? (કોઈપણ બે)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કેન્દ્ર સરકારના <b>કેન્દ્રીય ઉત્પાદન શુલ્ક (Central Excise Duty)</b> અને <b>સેવા કર (Service Tax)</b> જેવા કરવેરા GST માં સમાવી લેવાયા છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક્સાઇઝ ડ્યુટી, સર્વિસ ટેક્સ અને કસ્ટમ ડ્યુટી (CVD) બધા કેન્દ્રના કરો GST માં વિલીન થયા.</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "રાજ્ય સરકારના કયા જૂના પરોક્ષ કરવેરાઓ GST માં રદ કરવામાં આવ્યા છે? (કોઈપણ બે)",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રાજ્ય સરકારના <b>મૂલ્યવૃદ્ધિ વેરો (VAT - Value Added Tax)</b> અને <b>પ્રવેશ કર / જકાત (Octroi / Entry Tax)</b> GST માં નાબૂદ કરવામાં આવ્યા છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જૂનો સેલ્સ ટેક્સ (VAT) અને મનોરંજન કર હવે GST નો ભાગ બની ગયા છે.</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "GST હેઠળ રિવર્સ ચાર્જ મિકેનિઝમ (RCM) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>સામાન્ય નિયમ મુજબ વેચનાર કર ભરે છે, પરંતુ અમુક સંજોગોમાં માલ કે સેવા <b>મેળવનાર (ખરીદનાર) પોતે સીધો સરકારમાં કર ભરવા જવાબદાર બને</b> તે વ્યવસ્થાને <b>રિવર્સ ચાર્જ (Reverse Charge)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સામાન્ય ચાર્જ = વિક્રેતા કર ભરે; રિવર્સ ચાર્જ (RCM) = ગ્રાહક/ખરીદનાર સીધો સરકારમાં કર ભરે.</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "GST ને કારણે ગ્રાહકો અને વેપારીઓને થતો સૌથી મોટો આર્થિક ફાયદો કયો છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>GST આવવાથી <b>કરો ઉપર કરનો બોજ (Cascading Effect of Taxes / બેવડી કર પદ્ધતિ) નાબૂદ થયો છે</b>, જેના લીધે ભાવ પારદર્શક બન્યા છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ટેક્સ પર ટેક્સ લાગતો બંધ થયો = વસ્તુઓની કિંમતમાં સ્થિરતા અને પારદર્શિતા આવી.</p></div>"
+      }
+    ]
   }
 };
