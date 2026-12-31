@@ -1568,5 +1568,162 @@ var Std11_Com_Account_Part1_1_Mark = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે એક ભૂલની અસર બીજી ભૂલ દ્વારા આપોઆપ <b>નાબૂદ (સરભર)</b> થઈ જાય અને કાચા સરવૈયાના સરવાળા પર કોઈ અસર ન થાય, ત્યારે તેને <b>ક્ષતિપૂરક ભૂલ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાંટાથી કાંટો નીકળે તેમ — ઉધાર બાજુ ₹૧૦૦ વધુ લખાય અને બીજી જગ્યાએ જમા બાજુ પણ ₹૧૦૦ વધુ લખાય તો બંને ભૂલો એકબીજાને ઢાંકી દે છે!</p></div>"
       }
     ]
+  },
+  "11": {
+    "chapter": 11,
+    "chapter_name": "બેંક સિલકમેળ",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "બેંક સિલકમેળ (Bank Reconciliation Statement) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળ મુજબની બેંક સિલક (કે ઓવરડ્રાફ્ટ) અને પાસબુક મુજબની બેંક સિલક (કે ઓવરડ્રાફ્ટ) વચ્ચેનો <b>તફાવત દર્શાવતા અને તે તફાવતનાં કારણો સમજાવતા પત્રકને</b> બેંક સિલકમેળ કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રોકડમેળ અને પાસબુકની બાકીઓ વચ્ચેનો તફાવત મેળાવે તે પત્રક = બેંક સિલકમેળ'!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "બેંક સિલકમેળ કોણ તૈયાર કરે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક સિલકમેળ <b>વેપારી (બેંકના ખાતેદાર/ગ્રાહક)</b> દ્વારા તૈયાર કરવામાં આવે છે, બેંક દ્વારા નહીં.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળ વેપારી રાખે છે, તેથી બંને ચોપડાની સરખામણી પણ વેપારી જ કરે છે!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "બેંક સિલકમેળ ક્યારે તૈયાર કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક સિલકમેળ કોઈ <b>ચોક્કસ તારીખે</b> (સામાન્ય રીતે માસના અંતે, ત્રિમાસિક અંતે કે હિસાબી વર્ષના અંતે) તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાકા સરવૈયાની જેમ બેંક સિલકમેળ પણ 'ચોક્કસ તારીખનું' પત્રક છે!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "બેંક સિલકમેળ એ ખાતું છે કે પત્રક?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક સિલકમેળ એ ખાતું નથી, પરંતુ એક <b>પત્રક (Statement)</b> છે અને તે દ્વિ-નોંધી નામા પદ્ધતિનો ભાગ નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): English નામ BRS માં 'S' એટલે Statement (પત્રક) — તેથી તે ખાતું નથી!</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "રોકડમેળ મુજબ બેંક સિલક એટલે કઈ બાકી?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળના બેંક ખાનાની <b>ઉધાર બાકી (Debit Balance)</b> ને રોકડમેળ મુજબ બેંક સિલક કહે છે, જે વેપારીની બેંકમાં જમા પડેલી રકમ (મિલકત) દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળમાં 'ઉધાર = સિલક' અને 'જમા = ઓવરડ્રાફ્ટ'!</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "પાસબુક મુજબ બેંક સિલક એટલે કઈ બાકી?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>પાસબુકની <b>જમા બાકી (Credit Balance)</b> ને પાસબુક મુજબ બેંક સિલક કહે છે, કારણ કે બેંક માટે ગ્રાહકની જમા રકમ એ દેવું ગણાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાસબુક રોકડમેળથી બિલકુલ ઊલટી ચાલે — પાસબુકમાં 'જમા = સિલક' અને 'ઉધાર = ઓવરડ્રાફ્ટ'!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "બેંક ઓવરડ્રાફ્ટ (Bank Overdraft) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે વેપારી પોતાના ચાલુ ખાતામાં જમા રહેલી રકમ કરતાં <b>વધુ રકમ બેંકમાંથી ઉપાડે</b> (અથવા ચૂકવે), ત્યારે તે વધારાની ઉપાડેલી રકમને <b>બેંક ઓવરડ્રાફ્ટ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Over + Draft = ખાતામાં હોય તેનાથી 'ઉપર' ઉપાડેલા પૈસા (ચાલુ દેવું)!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "રોકડમેળ મુજબ બેંક ઓવરડ્રાફ્ટ કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળ મુજબ બેંક ઓવરડ્રાફ્ટ રોકડમેળના બેંક ખાનાની <b>જમા બાકી (Credit Balance)</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળમાં જમા બાકી = વેપારીએ બેંકને ચૂકવવાની રકમ = બેંક ઓવરડ્રાફ્ટ!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "પાસબુક મુજબ બેંક ઓવરડ્રાફ્ટ કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>પાસબુક મુજબ બેંક ઓવરડ્રાફ્ટ પાસબુકની <b>ઉધાર બાકી (Debit Balance)</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકની દ્રષ્ટિએ ગ્રાહક દેવાદાર બને, તેથી પાસબુકમાં ઓવરડ્રાફ્ટ હંમેશા 'ઉધાર બાકી' હોય!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "પાસબુક (Pass Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>પાસબુક</b> એ બેંકે પોતાના ચોપડે રાખેલા ગ્રાહકના ખાતાની <b>નકલ</b> છે, જેમાં બેંક સાથે થયેલા તમામ વ્યવહારોની નોંધ બેંક દ્વારા કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકના ચોપડે ગ્રાહકના ખાતાની ઝેરોક્ષ નકલ = પાસબુક!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "બેંક સ્ટેટમેન્ટ (Bank Statement) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક દ્વારા પોતાના ચાલુ ખાતાધારક (વેપારી) ને ચોક્કસ સમયગાળાના બેંક વ્યવહારો અને બાકીની વિગતો દર્શાવતું જે <b>કમ્પ્યુટરાઇઝ્ડ પત્રક</b> આપવામાં આવે છે, તેને <b>બેંક સ્ટેટમેન્ટ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચાલુ ખાતા માટે પાસબુકનું આધુનિક ડિજિટલ/પ્રિન્ટેડ સ્વરૂપ = બેંક સ્ટેટમેન્ટ!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "રોકડમેળ અને પાસબુકની બાકી વચ્ચે તફાવત ઉદ્ભવવાના મુખ્ય કારણો કયા છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળ અને પાસબુકની બાકી વચ્ચે તફાવત ઉદ્ભવવાના મુખ્ય બે કારણો છે: (1) <b>વ્યવહારોની નોંધવાના સમયનો તફાવત (Timing Difference)</b> અને (2) <b>વેપારી કે બેંક દ્વારા થતી હિસાબી ભૂલો (Errors)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તફાવતના માત્ર 2 માસ્ટર કારણો: 'સમયનો ગેપ' અને 'ભૂલ'!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "બેંક સિલકમેળ તૈયાર કરવાનો મુખ્ય હેતુ શું છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક સિલકમેળ તૈયાર કરવાનો મુખ્ય હેતુ રોકડમેળ અને પાસબુકની બાકી વચ્ચેના <b>તફાવતનાં કારણો શોધી</b>, બંને ચોપડામાં થયેલી ભૂલો સુધારી અને <b>સાચી બેંક સિલક જાણવાનો</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તફાવતનાં કારણો + ભૂલોની શોધ + સાચી સિલક = BRS નો હેતુ!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "ભરેલા પરંતુ બેંકમાં જમા ન થયેલા ચેક એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વેપારીએ બેંકમાં <b>વસૂલાત માટે ભરેલા ચેક</b>, જેની નોંધ રોકડમેળમાં ઉધાર બાજુ થઈ ગઈ હોય પરંતુ ચોક્કસ તારીખ સુધી બેંકે પાસબુકમાં જમા કર્યા ન હોય, તેને <b>ભરેલા પરંતુ જમા ન થયેલા ચેક</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેપારીએ રોકડમેળમાં રકમ ઉધારી (વધારી) દીધી, પણ બેંકે હજી જમા કરી નથી!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "લખેલા પરંતુ ચુકવણી માટે રજૂ ન થયેલા ચેક એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વેપારીએ લેણદારોને <b>ચુકવણી માટે લખી આપેલા ચેક</b>, જેની નોંધ રોકડમેળમાં જમા બાજુ થઈ ગઈ હોય પરંતુ ચોક્કસ તારીખ સુધી લેણદારે બેંકમાં રજૂ ન કર્યા હોવાથી પાસબુકમાં ઉધાર થયા ન હોય, તેને <b>લખેલા પરંતુ રજૂ ન થયેલા ચેક</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેપારીએ રોકડમેળમાં જમા (બાદ) કરી દીધા, પણ બેંકમાંથી પૈસા હજી ઉપડ્યા નથી!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "બેંકે આપેલા વ્યાજ (Bank Interest Allowed) ની નોંધ બેંક પાસબુકમાં કઈ બાજુ કરે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક દ્વારા ગ્રાહકની જમા રકમ પર આપવામાં આવેલા વ્યાજની નોંધ બેંક પાસબુકમાં <b>જમા (Credit) બાજુ</b> કરે છે, જેનાથી પાસબુકની સિલક વધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતામાં પૈસા વધે તો પાસબુકમાં 'જમા' (Credit) થાય — Bank Interest Credited!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "બેંકે વસૂલ કરેલા બેંક ચાર્જીસ (Bank Charges) ની નોંધ પાસબુકમાં કઈ બાજુ થાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક દ્વારા ગ્રાહકને આપેલી સેવાઓ બદલ વસૂલ કરાતા <b>બેંક ચાર્જીસની નોંધ પાસબુકમાં ઉધાર (Debit) બાજુ</b> થાય છે, જેનાથી પાસબુકની સિલક ઘટે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતામાંથી પૈસા કપાય તો પાસબુકમાં 'ઉધાર' (Debit) થાય — Bank Charges Debited!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "નકરાયેલ ચેક (Dishonoured Cheque) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ખાતામાં અપૂરતી સિલક, સહીમાં ફેરફાર કે અન્ય ટેકનિકલ કારણોસર બેંક દ્વારા જે ચેકની <b>ચુકવણી કે વસૂલાત કરવાનો ઇનકાર કરવામાં આવે</b> (ચેક પરત આવે), તેને <b>નકરાયેલ ચેક</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંકે પાસ કર્યા વગર પાછો મોકલેલો (બાઉન્સ થયેલો) ચેક = નકરાયેલ ચેક!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "ભરેલો ચેક નકરાય ત્યારે બેંક પાસબુકમાં કઈ બાજુ અસર આપે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વેપારીએ બેંકમાં ભરેલો ચેક નકરાય ત્યારે બેંક પાસબુકમાં તેની નોંધ <b>ઉધાર બાજુ</b> કરે છે (અથવા જમા કરતી નથી), જેનાથી રોકડમેળ કરતાં પાસબુકની સિલક <b>ઓછી</b> રહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચેક બાઉન્સ થાય તો રોકડમેળમાં જમા બાજુ (બહાર) અને પાસબુકમાં ઉધાર બાજુ અસર આવે!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "બેંક ગ્રાહક વતી સીધી રકમ (જેમ કે વીમા પ્રીમિયમ) કયા આધારે ચૂકવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક ગ્રાહક વતી વીમા પ્રીમિયમ કે લોનના હપ્તા જેવી સીધી ચુકવણી ગ્રાહકે અગાઉ આપેલી <b>સ્થાયી સૂચના (Standing Instructions)</b> ના આધારે કરે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગ્રાહકની કાયમી આજ્ઞા = સ્થાયી સૂચના (Standing Instructions)!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "ગ્રાહકે સીધા બેંકમાં જમા કરાવેલ રકમની અસર રોકડમેળ અને પાસબુકમાં ક્યારે સરખી થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ગ્રાહકે સીધા બેંકમાં જમા કરાવેલ રકમ પાસબુકમાં જમા હોય છે; જ્યારે વેપારીને તેની જાણ થાય અને તે <b>રોકડમેળમાં ઉધાર બાજુ</b> નોંધ કરે ત્યારે બંનેની અસર સરખી થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાસબુકમાં જમા થઈ ગઈ હોય તો રોકડમેળમાં 'ઉધાર' કરીને મેળ બેસાડો!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "રોકડમેળ મુજબ બેંક સિલક (ઉધાર બાકી) આપેલ હોય અને બેંકે વ્યાજ જમા કર્યું હોય, તો બેંક સિલકમેળમાં શું કરશો?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળ મુજબ બેંક સિલકથી શરૂઆત કરતાં, બેંકે જમા કરેલ વ્યાજ પાસબુકમાં વધુ હોવાથી રોકડમેળની સિલકમાં <b>ઉમેરવામાં (Add)</b> આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શરૂઆત રોકડમેળ સિલકથી હોય ત્યારે પાસબુકમાં વધી હોય તે રકમ 'ઉમેરો'!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "રોકડમેળ મુજબ બેંક સિલક (ઉધાર બાકી) આપેલ હોય અને બેંક ચાર્જીસ રોકડમેળમાં ન નોંધાયા હોય, તો બેંક સિલકમેળમાં શું કરશો?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળ મુજબ બેંક સિલકથી શરૂઆત કરતાં, બેંક ચાર્જીસ પાસબુકમાંથી ઘટેલ હોવાથી રોકડમેળની સિલકમાંથી <b>બાદ કરવામાં (Less)</b> આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શરૂઆત રોકડમેળ સિલકથી હોય ત્યારે પાસબુકમાં ઘટી હોય તે રકમ 'બાદ કરો'!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "બેંક સિલકમેળ તૈયાર કરવાની મુખ્ય પદ્ધતિઓ (સ્વરૂપો) કઈ કઈ છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક સિલકમેળ તૈયાર કરવાની મુખ્ય બે પદ્ધતિઓ છે: (1) <b>ઉમેરો-બાદ પદ્ધતિ (સરવાળા-બાદબાકી પદ્ધતિ)</b> અને (2) <b>ઉધાર-જમા પદ્ધતિ (ખાતા સ્વરૂપ પદ્ધતિ)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): BRS બનાવવાના 2 રસ્તા: (+ / -) પદ્ધતિ અથવા (ઉધાર / જમા) પદ્ધતિ!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "સુધારેલ રોકડમેળ (Adjusted Cash Book) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળમાં <b>ન નોંધાયેલા બેંક વ્યવહારો</b> (જેમ કે બેંક વ્યાજ, બેંક ચાર્જીસ, નકરાયેલા ચેક) અને રોકડમેળની ભૂલોની નોંધ કરીને રોકડમેળની સાચી બેંક બાકી શોધવા માટે તૈયાર કરાતા રોકડમેળને <b>સુધારેલ રોકડમેળ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રોકડમેળની બાકીને સાચી બનાવવા પાસબુકની વિગતો અને ભૂલો સુધારીને બનતો રોકડમેળ = સુધારેલ રોકડમેળ!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "સુધારેલ રોકડમેળમાં કયા વ્યવહારોની નોંધ કરવામાં આવતી નથી?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>સુધારેલ રોકડમેળમાં <b>સમયના તફાવતવાળા વ્યવહારો</b> (જેમ કે ભરેલા પણ જમા ન થયેલા ચેક અને લખેલા પણ રજૂ ન થયેલા ચેક) તેમજ બેંકની ભૂલોની નોંધ કરવામાં આવતી નથી.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે ચેક રોકડમેળમાં પહેલેથી સાચા નોંધાઈ ગયા હોય, તે ફરી સુધારેલ રોકડમેળમાં ન આવે!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "રોકડમેળની આય બાજુ (ઉધાર બાજુ) નો સરવાળો ભૂલથી ₹ 500 ઓછો ગણાયો હોય, તો બેંક સિલક પર શું અસર થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળની ઉધાર બાજુનો સરવાળો ₹ 500 ઓછો ગણાવાથી રોકડમેળ મુજબની બેંક સિલક પાસબુકની સરખામણીમાં <b>₹ 500 ઓછી</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આય બાજુ એટલે વધારો — વધારો ઓછો ગણાય તો સિલક પણ ઓછી જ દેખાય!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "રોકડમેળની વ્યય બાજુ (જમા બાજુ) નો સરવાળો ભૂલથી ₹ 1,000 વધુ ગણાયો હોય, તો રોકડમેળની બેંક સિલક પર શું અસર થાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડમેળની વ્યય બાજુનો સરવાળો ₹ 1,000 વધુ ગણાવાથી ખર્ચ વધુ બાદ થશે, પરિણામે રોકડમેળ મુજબની બેંક સિલક <b>₹ 1,000 ઓછી</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખર્ચ બાજુ વધુ લખાય તો સિલક ઘટે; તેથી સાચી સિલક મેળવવા ₹ 1,000 ઉમેરવા પડે!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "બેંકમાં વટાવેલી લેણીહૂંડી પાકતી તારીખે નકરાય ત્યારે બેંક પાસબુકમાં શું અસર આપે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંકમાં વટાવેલી લેણીહૂંડી પાકતી તારીખે નકરાય ત્યારે બેંક હૂંડીની રકમ (અને નકરામણી ખર્ચ) ખાતામાંથી કાપીને પાસબુકમાં <b>ઉધાર બાજુ</b> નોંધે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વટાવેલી હૂંડી નકરાય એટલે બેંક ખાતામાંથી પૈસા કાપે = પાસબુકમાં 'ઉધાર'!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "પાસબુક મુજબ બેંક ઓવરડ્રાફ્ટ (ઉધાર બાકી) આપેલ હોય અને બેંકે ઓવરડ્રાફ્ટ પર વ્યાજ ઉધાર્યું હોય, તો તે ઓવરડ્રાફ્ટની રકમ વધે કે ઘટે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંકે ઓવરડ્રાફ્ટ પર વ્યાજ ઉધારવાથી બેંકને ચૂકવવાની રકમમાં વધારો થાય છે, તેથી પાસબુક મુજબ બેંક ઓવરડ્રાફ્ટની રકમ <b>વધે છે</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દેવું (ઉધાર બાકી) + વ્યાજ (ઉધાર) = દેવું હંમેશા 'વધે'!</p></div>"
+      }
+    ]
   }
 };
