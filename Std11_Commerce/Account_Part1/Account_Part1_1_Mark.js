@@ -1411,5 +1411,162 @@ var Std11_Com_Account_Part1_1_Mark = {
         "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું <b>ખાતાવહી (Ledger)</b> માં આવેલાં તમામ ખાતાંઓની ઉધાર અને જમા બાકીઓ (અથવા સરવાળા) ની મદદથી તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નામાની સાંકળ યાદ રાખો — આમનોંધ/પેટાનોંધ -> ખાતાવહી (ખતવણી) -> કાચું સરવૈયું -> વાર્ષિક હિસાબો!</p></div>"
       }
     ]
+  },
+  "10": {
+    "chapter": 10,
+    "chapter_name": "કાચું સરવૈયું",
+    "marks": 1,
+    "qa_list": [
+      {
+        "id": 1,
+        "q": "કાચું સરવૈયું (Trial Balance) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>નિશ્ચિત સમયના અંતે ખાતાવહીનાં તમામ ખાતાંઓની <b>ઉધાર અને જમા બાકીઓ અથવા સરવાળા</b> દર્શાવતા તૈયાર કરવામાં આવતા પત્રકને <b>કાચું સરવૈયું (Trial Balance)</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખાતાવહીનાં બધાં ખાતાંઓનો હિસાબી સારાંશ (Summary) એટલે જ કાચું સરવૈયું!</p></div>"
+      },
+      {
+        "id": 2,
+        "q": "કાચું સરવૈયું એ ખાતું છે કે પત્રક?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું એ કોઈ ખાતું નથી, પરંતુ ખાતાવહીની ગાણિતિક ચોકસાઈ ચકાસવા માટે તૈયાર કરવામાં આવતું એક <b>પત્રક (Statement)</b> છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સરવૈયું' શબ્દ આવે એટલે યાદ રાખવું — કાચું સરવૈયું અને પાકું સરવૈયું બંને 'પત્રક' છે, 'ખાતું' નહીં!</p></div>"
+      },
+      {
+        "id": 3,
+        "q": "કાચું સરવૈયું ક્યારે તૈયાર કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું સામાન્ય રીતે <b>હિસાબી વર્ષના અંતે</b> અથવા વેપારીની જરૂરિયાત મુજબ કોઈપણ <b>નિશ્ચિત તારીખે</b> તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાચું સરવૈયું હંમેશાં કોઈ ચોક્કસ તારીખના રોજ ('ના રોજનું') તૈયાર થાય છે!</p></div>"
+      },
+      {
+        "id": 4,
+        "q": "કાચું સરવૈયું તૈયાર કરવાનો મુખ્ય હેતુ કયો છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું તૈયાર કરવાનો મુખ્ય હેતુ પેટાનોંધો અને ખાતાવહીમાં થયેલી નોંધોની <b>ગાણિતિક ચોકસાઈ (Arithmetical Accuracy)</b> ચકાસવાનો છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર = જમા થાય છે કે નહીં તેની ગણિતિક તપાસ એ જ કાચા સરવૈયાનો પ્રાણ છે!</p></div>"
+      },
+      {
+        "id": 5,
+        "q": "કાચું સરવૈયું કયા ચોપડાના આધારે તૈયાર કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું <b>ખાતાવહી (Ledger)</b> માંથી દરેક ખાતાની બાકીઓ અથવા સરવાળા મેળવીને તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિસાબી ક્રમ યાદ રાખો — આમનોંધ/પેટાનોંધ ➔ ખાતાવહી ➔ કાચું સરવૈયું ➔ વાર્ષિક હિસાબો.</p></div>"
+      },
+      {
+        "id": 6,
+        "q": "કાચા સરવૈયાના આધારે કયા હિસાબો તૈયાર કરવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયાના આધારે ધંધાના <b>વાર્ષિક હિસાબો (Final Accounts)</b> એટલે કે વેપાર ખાતું, નફા-નુકસાન ખાતું અને પાકું સરવૈયું તૈયાર કરવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાચું સરવૈયું એ 'વાર્ષિક હિસાબોનું પ્રવેશદ્વાર (Gateway)' છે!</p></div>"
+      },
+      {
+        "id": 7,
+        "q": "કાચું સરવૈયું તૈયાર કરવાની મુખ્ય બે પદ્ધતિઓ કઈ છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું તૈયાર કરવાની મુખ્ય બે પદ્ધતિઓ છે: (૧) <b>સરવાળાની પદ્ધતિ (Total Method)</b> અને (૨) <b>બાકીઓની પદ્ધતિ (Balance Method)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સ' અને 'બા' યાદ રાખો — સરવાળાની પદ્ધતિ અને બાકીઓની પદ્ધતિ!</p></div>"
+      },
+      {
+        "id": 8,
+        "q": "કાચું સરવૈયું તૈયાર કરવાની 'સરવાળાની પદ્ધતિ' (Total Method) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે પદ્ધતિમાં ખાતાવહીના દરેક ખાતાની ઉધાર બાજુનો સરવાળો ઉધાર ખાનામાં અને જમા બાજુનો સરવાળો જમા ખાનામાં લખીને કાચું સરવૈયું તૈયાર કરવામાં આવે તેને <b>સરવાળાની પદ્ધતિ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ પદ્ધતિમાં બાકી કાઢવાની જરૂર નથી, સીધેસીધો બંને બાજુનો કુલ સરવાળો જ લખી દેવાય છે!</p></div>"
+      },
+      {
+        "id": 9,
+        "q": "કાચું સરવૈયું તૈયાર કરવાની 'બાકીઓની પદ્ધતિ' (Balance Method) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જે પદ્ધતિમાં ખાતાવહીના દરેક ખાતાની માત્ર ચોખ્ખી <b>ઉધાર બાકી કે જમા બાકી</b> દર્શાવીને કાચું સરવૈયું તૈયાર કરવામાં આવે તેને <b>બાકીઓની પદ્ધતિ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે ખાતાની બાકી '૦' (સરભર) હોય તે ખાતું બાકીઓની પદ્ધતિમાં લખાતું નથી!</p></div>"
+      },
+      {
+        "id": 10,
+        "q": "વ્યવહારમાં કાચું સરવૈયું તૈયાર કરવા માટે કઈ પદ્ધતિ સૌથી વધુ પ્રચલિત છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>વ્યવહારમાં કાચું સરવૈયું તૈયાર કરવા માટે <b>બાકીઓની પદ્ધતિ (Balance Method)</b> સૌથી વધુ પ્રચલિત અને ઉપયોગી છે, કારણ કે તે વાર્ષિક હિસાબો તૈયાર કરવામાં સીધી મદદરૂપ થાય છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બોર્ડની પરીક્ષા અને વાસ્તવિક ધંધામાં ૯૯% 'બાકીઓની પદ્ધતિ' જ વપરાય છે!</p></div>"
+      },
+      {
+        "id": 11,
+        "q": "કાચા સરવૈયામાં કયા બે સ્વરૂપ જોવા મળે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચું સરવૈયું તૈયાર કરવાનાં બે સ્વરૂપો છે: (૧) <b>પત્રક સ્વરૂપ (Statement Form)</b> અને (૨) <b>ખાતા સ્વરૂપ (Account Form)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઊભા ખાનાં (ઉધાર-જમા સાથે) હોય તો પત્રક સ્વરૂપ, અને T-આકારમાં સામસામે હોય તો ખાતા સ્વરૂપ!</p></div>"
+      },
+      {
+        "id": 12,
+        "q": "ઉપલક ખાતું (Suspense Account) ક્યારે ખોલવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે કાચા સરવૈયાની ઉધાર અને જમા બાજુનો સરવાળો ન મળે અને તાત્કાલિક ભૂલ શોધી ન શકાય ત્યારે તફાવતની રકમ દર્શાવી કાચું સરવૈયું મેળવવા માટે <b>ઉપલક ખાતું (Suspense Account)</b> ખોલવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉધાર ≠ જમા થાય ત્યારે તફાવત પૂરવા માટેનું કામચલાઉ ખાતું એટલે 'ઉપલક ખાતું'!</p></div>"
+      },
+      {
+        "id": 13,
+        "q": "ઉપલક ખાતું કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયાની જે બાજુનો સરવાળો ઓછો પડતો હોય તે બાજુ ઉપલક ખાતું લખાતું હોવાથી, તે <b>ઉધાર અથવા જમા બંનેમાંથી કોઈપણ બાકી</b> દર્શાવી શકે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યાં રકમ ઘટે ત્યાં ઉપલક લખવું — ઉધાર ઘટે તો ઉધાર બાકી, જમા ઘટે તો જમા બાકી!</p></div>"
+      },
+      {
+        "id": 14,
+        "q": "કાચા સરવૈયામાં મિલકતો (Assets) અને ખર્ચાઓ (Expenses) ની કઈ બાકી દર્શાવાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયામાં ધંધાની તમામ <b>મિલકતો (Assets) અને ખર્ચાઓ/નુકસાન (Expenses/Losses)</b> ની હંમેશાં <b>ઉધાર બાકી (Debit Balance)</b> દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન રૂલ — 'મિલકત, ખર્ચ, નુકસાન = હંમેશાં ઉધાર'!</p></div>"
+      },
+      {
+        "id": 15,
+        "q": "કાચા સરવૈયામાં મૂડી (Capital), દેવાં (Liabilities) અને ઉપજ (Income) ની કઈ બાકી દર્શાવાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયામાં ધંધાની <b>મૂડી (Capital), દેવાં (Liabilities) અને ઉપજ/આવક (Income/Gains)</b> ની હંમેશાં <b>જમા બાકી (Credit Balance)</b> દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગોલ્ડન રૂલ — 'મૂડી, દેવું, ઉપજ, નફો = હંમેશાં જમા'!</p></div>"
+      },
+      {
+        "id": 16,
+        "q": "કાચા સરવૈયામાં 'આખર માલનો સ્ટોક' (Closing Stock) ક્યારે દર્શાવવામાં આવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>સામાન્ય રીતે આખર માલનો સ્ટોક કાચા સરવૈયામાં દર્શાવાતો નથી, પરંતુ જો કાચા સરવૈયામાં <b>સમાયોજિત ખરીદી (Adjusted Purchase)</b> આપી હોય તો જ આખર માલનો સ્ટોક ઉધાર બાજુ દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો — 'સાદી ખરીદી હોય તો આખર સ્ટોક બહાર (નીચે), સમાયોજિત ખરીદી હોય તો આખર સ્ટોક અંદર (ઉધાર)'!</p></div>"
+      },
+      {
+        "id": 17,
+        "q": "સમાયોજિત ખરીદી (Adjusted Purchase) શોધવાનું સૂત્ર જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>સમાયોજિત ખરીદી = શરૂઆતનો સ્ટોક + ચોખ્ખી ખરીદી − આખર માલનો સ્ટોક</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'શરૂ + ખરીદી − આખર = સમાયોજિત ખરીદી' (અને જો સમાયોજિત ખરીદી આપી હોય તો શરૂનો સ્ટોક કાચા સરવૈયામાં ન આવે)!</p></div>"
+      },
+      {
+        "id": 18,
+        "q": "ખરીદ ખાતું અને ખરીદ પરત ખાતું કાચા સરવૈયામાં કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયામાં <b>ખરીદ ખાતું (Purchase Account) ઉધાર બાકી</b> અને <b>ખરીદ પરત ખાતું (Purchase Return Account) જમા બાકી</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખરીદી = ઉધાર, તો ખરીદ પરત તેની વિરુદ્ધ = જમા!</p></div>"
+      },
+      {
+        "id": 19,
+        "q": "વેચાણ ખાતું અને વેચાણ પરત ખાતું કાચા સરવૈયામાં કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયામાં <b>વેચાણ ખાતું (Sales Account) જમા બાકી</b> અને <b>વેચાણ પરત ખાતું (Sales Return Account) ઉધાર બાકી</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેચાણ = જમા, તો વેચાણ પરત તેની વિરુદ્ધ = ઉધાર!</p></div>"
+      },
+      {
+        "id": 20,
+        "q": "રોકડ ખાતું (Cash Account) હંમેશાં કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>રોકડ ખાતું માલ-મિલકત પ્રકારનું ખાતું હોવાથી અને ધંધામાં રોકડ આવક કરતાં જાવક વધુ ન હોઈ શકે તે કારણસર રોકડ ખાતું હંમેશાં <b>ઉધાર બાકી (Debit Balance)</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગલ્લામાં હોય તેના કરતાં વધુ રોકડ ક્યારેય ન ચૂકવાય, તેથી 'રોકડ = હંમેશાં ઉધાર'!</p></div>"
+      },
+      {
+        "id": 21,
+        "q": "બેંક ઓવરડ્રાફ્ટ (Bank Overdraft) કાચા સરવૈયામાં કઈ બાજુ દર્શાવાય છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>બેંક ઓવરડ્રાફ્ટ એ ધંધાનું ચાલુ દેવું (Current Liability) હોવાથી તે કાચા સરવૈયામાં <b>જમા બાજુ (Credit Side)</b> દર્શાવવામાં આવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેંક સિલક = મિલકત (ઉધાર), જ્યારે બેંક ઓવરડ્રાફ્ટ = દેવું (જમા)!</p></div>"
+      },
+      {
+        "id": 22,
+        "q": "ઉપાડ ખાતું (Drawings Account) કાચા સરવૈયામાં કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>ઉપાડ ખાતું માલિક દ્વારા ધંધામાંથી અંગત વપરાશ માટે લીધેલી રકમ કે માલ દર્શાવતું હોવાથી તે મૂડીમાં ઘટાડો કરે છે, તેથી તે હંમેશાં <b>ઉધાર બાકી (Debit Balance)</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂડી = જમા, તો મૂડીનો દુશ્મન 'ઉપાડ' = હંમેશાં ઉધાર!</p></div>"
+      },
+      {
+        "id": 23,
+        "q": "લેણીહૂંડી (Bills Receivable) અને દેવીહૂંડી (Bills Payable) કાચા સરવૈયામાં કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયામાં <b>લેણીહૂંડી મિલકત હોવાથી ઉધાર બાકી</b> અને <b>દેવીહૂંડી દેવું હોવાથી જમા બાકી</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'લે' એટલે લેવાનું (દેવાદાર/લેણીહૂંડી = ઉધાર) અને 'દે' એટલે દેવાનું (લેણદાર/દેવીહૂંડી = જમા)!</p></div>"
+      },
+      {
+        "id": 24,
+        "q": "ઘાલખાધ (Bad Debts) અને ઘાલખાધ અનામત (Bad Debts Reserve) કાચા સરવૈયામાં કઈ બાકી દર્શાવે છે?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ઘાલખાધ</b> એ ધંધાનું નુકસાન હોવાથી <b>ઉધાર બાકી</b> દર્શાવે છે, જ્યારે <b>ઘાલખાધ અનામત</b> એ જોગવાઈ/અનામત હોવાથી <b>જમા બાકી</b> દર્શાવે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈપણ 'નુકસાન' ઉધાર હોય, અને કોઈપણ 'અનામત' કે 'જોગવાઈ' હંમેશાં જમા હોય!</p></div>"
+      },
+      {
+        "id": 25,
+        "q": "શું કાચા સરવૈયાનો સરવાળો મળી જાય એટલે હિસાબોમાં કોઈ ભૂલ નથી એમ માની શકાય?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'><b>ના</b>, કાચા સરવૈયાનો સરવાળો મળી જાય તો પણ હિસાબોમાં એવી કેટલીક ભૂલો (જેમ કે વિસર્જનની ભૂલ, સિદ્ધાંતની ભૂલ કે ક્ષતિપૂરક ભૂલ) હોઈ શકે છે જે <b>કાચા સરવૈયાને અસર કરતી નથી</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાચું સરવૈયું મળી જવું એ ગાણિતિક ચોકસાઈની નિશાની છે, ૧૦૦% ભૂલરહિત હિસાબોનો અંતિમ પુરાવો નહીં!</p></div>"
+      },
+      {
+        "id": 26,
+        "q": "કાચા સરવૈયાને અસર ન કરતી કોઈપણ બે ભૂલોનાં નામ જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયાને અસર ન કરતી બે ભૂલો: (૧) <b>સંપૂર્ણ વિસર્જનની ભૂલ (Error of Complete Omission)</b> અને (૨) <b>સિદ્ધાંતની ભૂલ (Error of Principle)</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચાવી 'વિ-સિ-ક્ષ-ખો' — વિસર્જનની ભૂલ, સિદ્ધાંતની ભૂલ, ક્ષતિપૂરક ભૂલ, ખોટા ખાતે પણ સાચી બાજુ ખતવણીની ભૂલ!</p></div>"
+      },
+      {
+        "id": 27,
+        "q": "કાચા સરવૈયાને અસર કરતી કોઈપણ બે ભૂલોનાં નામ જણાવો.",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>કાચા સરવૈયાને અસર કરતી બે ભૂલો: (૧) <b>એકબાજુની ખતવણી રહી જવાની ભૂલ</b> અને (૨) <b>ખાતાની બાકી ખોટી કાઢવાની કે સરવાળાની ભૂલ</b>.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે ભૂલથી માત્ર ઉધાર અથવા માત્ર જમા બાજુમાં ફેર પડે, તે તરત જ કાચા સરવૈયાને અસર કરે છે!</p></div>"
+      },
+      {
+        "id": 28,
+        "q": "'સંપૂર્ણ વિસર્જનની ભૂલ' (Error of Complete Omission) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે કોઈ વ્યવહારની નોંધ આમનોંધ કે પેટાનોંધમાં લખવાની <b>સંપૂર્ણપણે રહી જાય</b> અથવા બંને બાજુ ખતવણી કરવાની રહી જાય, ત્યારે તેને <b>સંપૂર્ણ વિસર્જનની ભૂલ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વિસર્જન' એટલે ભૂલી જવું — ઉધાર અને જમા બંને લખવાનું ભૂલી જઈએ તો કાચું સરવૈયું તો મળી જ જાય!</p></div>"
+      },
+      {
+        "id": 29,
+        "q": "'સિદ્ધાંતની ભૂલ' (Error of Principle) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે નામાના મૂળભૂત સિદ્ધાંતો વિરુદ્ધ <b>મૂડી-ખર્ચને મહેસૂલી ખર્ચ</b> કે <b>મહેસૂલી ખર્ચને મૂડી-ખર્ચ</b> તરીકે નોંધવામાં આવે, ત્યારે તેને <b>સિદ્ધાંતની ભૂલ</b> કહે છે (દા.ત., યંત્રની ખરીદી ખરીદ ખાતે ઉધારવી).<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મિલકતની જગ્યાએ ખર્ચ લખાઈ જાય (બંને ઉધાર જ હોય) તો રકમ તો મળી જાય, પણ નામાનો સિદ્ધાંત તૂટે!</p></div>"
+      },
+      {
+        "id": 30,
+        "q": "'ક્ષતિપૂરક ભૂલ' (Compensating Error) એટલે શું?",
+        "answer": "<div style='background-color:#f0f8ff; padding:16px; border-left:5px solid #0f766e; border-radius:8px; line-height:1.75;'>જ્યારે એક ભૂલની અસર બીજી ભૂલ દ્વારા આપોઆપ <b>નાબૂદ (સરભર)</b> થઈ જાય અને કાચા સરવૈયાના સરવાળા પર કોઈ અસર ન થાય, ત્યારે તેને <b>ક્ષતિપૂરક ભૂલ</b> કહે છે.<hr style='border:0; border-top:1px dashed #94a3b8; margin:12px 0;'><p style='color:#d32f2f; font-weight:bold; margin:0;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાંટાથી કાંટો નીકળે તેમ — ઉધાર બાજુ ₹૧૦૦ વધુ લખાય અને બીજી જગ્યાએ જમા બાજુ પણ ₹૧૦૦ વધુ લખાય તો બંને ભૂલો એકબીજાને ઢાંકી દે છે!</p></div>"
+      }
+    ]
   }
 };
