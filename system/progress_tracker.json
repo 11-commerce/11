@@ -1,10 +1,10 @@
 {
   "current_subject_index": 0,
   "current_type_index": 7,
-  "current_chapter": 1,
+  "current_chapter": 2,
   "status": "in_progress",
-  "total_chapters_generated": 77,
-  "last_completed_task": "Account_Part1 | 3_Marks | Chapter 11",
+  "total_chapters_generated": 78,
+  "last_completed_task": "Account_Part1 | 4_Marks | Chapter 1",
   "last_model_used": "gemini-4-hydrogen",
-  "last_updated_utc": "2027-01-02T11:22:06.907729+00:00"
+  "last_updated_utc": "2027-01-02T13:36:47.947407+00:00"
 }
